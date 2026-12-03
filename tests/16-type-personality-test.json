@@ -1,0 +1,686 @@
+{
+  "slug": "16-type-personality-test",
+  "title": "16-Type Personality Test",
+  "description": "This 16 personality test uses 56 statements to find your four-letter type and show exactly where you sit on each of its four scales.",
+  "url": "https://ioquiz.com/tests/16-type-personality-test",
+  "category": "Personality",
+  "itemCount": 56,
+  "license": {
+    "id": "Public-Domain",
+    "name": "Public domain (International Personality Item Pool)",
+    "note": "Cite Goldberg et al. and the IPIP."
+  },
+  "itemSource": {
+    "kind": "public_domain",
+    "name": "IPIP-NEO-120 facet items (Johnson, 2014) and IPIP Big-Five Factor Markers (Goldberg, 1992)",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP; commercial use permitted)",
+    "itemRange": "40 items from IPIP-NEO-120 facets E1–E3, O1, O4, O5, A1, A3, A6, C1, C2, C5, plus 16 IPIP-50 marker items (4 per domain)",
+    "note": "All 56 statements are verbatim public-domain IPIP items with their original keying, prefixed with \"I\" to read as sentences. No items were rewritten. Type nicknames and descriptions are original."
+  },
+  "howToScore": "Each statement belongs to one axis. Reverse-keyed items are flipped. Each axis score is the mean of its items, rescaled to 0-100 between its two ends.",
+  "scoring": {
+    "kind": "likert_axes",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "axes": [
+      {
+        "id": "energy",
+        "label": "Energy",
+        "lowLabel": "Introverted (I)",
+        "highLabel": "Extraverted (E)",
+        "lowCode": "I",
+        "highCode": "E"
+      },
+      {
+        "id": "information",
+        "label": "Information",
+        "lowLabel": "Sensing (S)",
+        "highLabel": "Intuitive (N)",
+        "lowCode": "S",
+        "highCode": "N"
+      },
+      {
+        "id": "decisions",
+        "label": "Decisions",
+        "lowLabel": "Thinking (T)",
+        "highLabel": "Feeling (F)",
+        "lowCode": "T",
+        "highCode": "F"
+      },
+      {
+        "id": "structure",
+        "label": "Structure",
+        "lowLabel": "Perceiving (P)",
+        "highLabel": "Judging (J)",
+        "lowCode": "P",
+        "highCode": "J"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "I make friends easily.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:1"
+      }
+    },
+    {
+      "id": "i1",
+      "type": "likert",
+      "prompt": "I have a vivid imagination.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O1:1"
+      }
+    },
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I love to help others.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:2"
+      }
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I am always prepared.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C5:1"
+      }
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I avoid contacts with others.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:m1"
+      }
+    },
+    {
+      "id": "i2",
+      "type": "likert",
+      "prompt": "I prefer to stick with things that I know.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O4:m1"
+      }
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I am indifferent to the feelings of others.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:m1"
+      }
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I often forget to put things back in their proper place.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C2:m1"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I love large parties.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:1"
+      }
+    },
+    {
+      "id": "i3",
+      "type": "likert",
+      "prompt": "I love to read challenging material.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O5:1"
+      }
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I trust others.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:1"
+      }
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I like to tidy up.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C2:1"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "I prefer to be alone.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:m1"
+      }
+    },
+    {
+      "id": "i4",
+      "type": "likert",
+      "prompt": "I dislike changes.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O4:m2"
+      }
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I am not interested in other people's problems.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:m1"
+      }
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I waste my time.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C5:m1"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I feel comfortable around people.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:2"
+      }
+    },
+    {
+      "id": "i5",
+      "type": "likert",
+      "prompt": "I love to daydream.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O1:3"
+      }
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I feel sympathy for those who are worse off than myself.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:2"
+      }
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I carry out my plans.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C5:2"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I keep others at a distance.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:m2"
+      }
+    },
+    {
+      "id": "i6",
+      "type": "likert",
+      "prompt": "I avoid philosophical discussions.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O5:m1"
+      }
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I distrust people.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:m1"
+      }
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I leave a mess in my room.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C2:m2"
+      }
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I talk to a lot of different people at parties.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:2"
+      }
+    },
+    {
+      "id": "i7",
+      "type": "likert",
+      "prompt": "I prefer variety to routine.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O4:1"
+      }
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I am concerned about others.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:1"
+      }
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I know how to get things done.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C1:4"
+      }
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "I avoid crowds.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:m2"
+      }
+    },
+    {
+      "id": "i8",
+      "type": "likert",
+      "prompt": "I am attached to conventional ways.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O4:m3"
+      }
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I try not to think about the needy.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:m2"
+      }
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I have difficulty starting tasks.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C5:m2"
+      }
+    },
+    {
+      "id": "e9",
+      "type": "likert",
+      "prompt": "I take charge.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:1"
+      }
+    },
+    {
+      "id": "i9",
+      "type": "likert",
+      "prompt": "I like to get lost in thought.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O1:4"
+      }
+    },
+    {
+      "id": "d9",
+      "type": "likert",
+      "prompt": "I sympathize with the homeless.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:1"
+      }
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I handle tasks smoothly.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C1:3"
+      }
+    },
+    {
+      "id": "e10",
+      "type": "likert",
+      "prompt": "I wait for others to lead the way.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:m1"
+      }
+    },
+    {
+      "id": "i10",
+      "type": "likert",
+      "prompt": "I have difficulty understanding abstract ideas.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O5:m2"
+      }
+    },
+    {
+      "id": "d10",
+      "type": "likert",
+      "prompt": "I take no time for others.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:m2"
+      }
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "I leave my belongings around.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C2:m3"
+      }
+    },
+    {
+      "id": "e11",
+      "type": "likert",
+      "prompt": "I am the life of the party.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:plus1"
+      }
+    },
+    {
+      "id": "i11",
+      "type": "likert",
+      "prompt": "I have excellent ideas.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:plus3"
+      }
+    },
+    {
+      "id": "d11",
+      "type": "likert",
+      "prompt": "I sympathize with others' feelings.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:plus2"
+      }
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "I follow a schedule.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:plus5"
+      }
+    },
+    {
+      "id": "e13",
+      "type": "likert",
+      "prompt": "I keep in the background.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:minus2"
+      }
+    },
+    {
+      "id": "i13",
+      "type": "likert",
+      "prompt": "I am not interested in abstract ideas.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:minus2"
+      }
+    },
+    {
+      "id": "d13",
+      "type": "likert",
+      "prompt": "I feel little concern for others.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:minus4"
+      }
+    },
+    {
+      "id": "s13",
+      "type": "likert",
+      "prompt": "I make a mess of things.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:minus2"
+      }
+    },
+    {
+      "id": "e12",
+      "type": "likert",
+      "prompt": "I start conversations.",
+      "dimension": "energy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:plus3"
+      }
+    },
+    {
+      "id": "i12",
+      "type": "likert",
+      "prompt": "I spend time reflecting on things.",
+      "dimension": "information",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:plus6"
+      }
+    },
+    {
+      "id": "d12",
+      "type": "likert",
+      "prompt": "I make people feel at ease.",
+      "dimension": "decisions",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:plus6"
+      }
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "I like order.",
+      "dimension": "structure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:plus4"
+      }
+    },
+    {
+      "id": "e14",
+      "type": "likert",
+      "prompt": "I am quiet around strangers.",
+      "dimension": "energy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:minus5"
+      }
+    },
+    {
+      "id": "i14",
+      "type": "likert",
+      "prompt": "I do not have a good imagination.",
+      "dimension": "information",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:minus3"
+      }
+    },
+    {
+      "id": "d14",
+      "type": "likert",
+      "prompt": "I am not really interested in others.",
+      "dimension": "decisions",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:minus1"
+      }
+    },
+    {
+      "id": "s14",
+      "type": "likert",
+      "prompt": "I shirk my duties.",
+      "dimension": "structure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:minus4"
+      }
+    }
+  ]
+}

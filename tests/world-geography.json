@@ -1,0 +1,1105 @@
+{
+  "slug": "world-geography",
+  "title": "World Geography Quiz",
+  "description": "This geography quiz tests what you know about world capitals, borders, rivers and record-breaking places.",
+  "url": "https://ioquiz.com/tests/world-geography",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "What is the capital of Canada?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "b",
+          "label": "Ottawa",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Toronto",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Vancouver",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Montreal",
+          "value": 0
+        }
+      ],
+      "explanation": "Ottawa was chosen as a compromise between English-speaking Ontario and French-speaking Quebec. Toronto is the largest city and Montreal was the largest in 1857, which is why both feel right."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Which country is completely surrounded by South Africa?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Eswatini",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Namibia",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Botswana",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lesotho",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Lesotho is entirely surrounded by South Africa. Eswatini borders both South Africa and Mozambique, so it is the answer for anyone who remembers it as the other small southern African kingdom."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Which is the largest hot desert in the world?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Gobi",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Kalahari",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Arabian Desert",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Sahara",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Sahara is the largest hot desert at about 9.2 million square kilometres. The Gobi and Kalahari are cold-winter or southern deserts, and the Arabian is roughly a quarter of the size, so none are close."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Which strait separates Europe from Africa?",
+      "topic": "Seas and waterways",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Strait of Gibraltar",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Strait of Hormuz",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Dardanelles",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Bosporus",
+          "value": 0
+        }
+      ],
+      "explanation": "The Strait of Gibraltar separates Spain from Morocco and connects the Atlantic to the Mediterranean. The Bosporus and the Dardanelles are both in Turkey, which is why they appear together as plausible options."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Which continent contains the most countries?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "c",
+          "label": "Europe",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Asia",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Africa",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "South America",
+          "value": 0
+        }
+      ],
+      "explanation": "Africa has 54 recognized sovereign states, more than Asia's 49. The answer surprises people because Asia is larger in both area and population, but the count of countries is what the question asks."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Which mountain range is conventionally treated as the boundary between Europe and Asia?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Caucasus",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Altai",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Carpathians",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Urals",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Urals are the conventional divide between Europe and Asia, running north to south through Russia. The Caucasus is the alternative used for the southern section, which makes it the defensible-looking wrong answer."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Machu Picchu is in which country?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bolivia",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Ecuador",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Chile",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Peru",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Machu Picchu sits above the Urubamba valley in Peru, northwest of Cusco. Bolivia, Ecuador and Chile all contain Inca and pre-Inca sites, so the distractors are neighboring countries rather than random ones."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Which is the smallest sovereign state in the world by area?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Monaco",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Nauru",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "San Marino",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Vatican City",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Vatican City is about 0.49 square kilometres, making it the smallest sovereign state by area. Monaco is the second smallest at roughly 2 square kilometres, so it is close enough to be the common error."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "Which river flows through Baghdad?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Euphrates",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Tigris",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Jordan",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Karun",
+          "value": 0
+        }
+      ],
+      "explanation": "Baghdad stands on the Tigris. The Euphrates runs roughly parallel about 40 kilometres west and also crosses Iraq, which is why the two are so often swapped."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "The Bosporus connects the Black Sea to which body of water?",
+      "topic": "Seas and waterways",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Aegean Sea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Sea of Marmara",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Caspian Sea",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Mediterranean",
+          "value": 0
+        }
+      ],
+      "explanation": "The Bosporus runs through Istanbul into the Sea of Marmara, which then connects to the Aegean through the Dardanelles. The two straits are a single route, so the answer is the intermediate sea rather than either end."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "What is the capital of New Zealand?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wellington",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Auckland",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Christchurch",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Dunedin",
+          "value": 0
+        }
+      ],
+      "explanation": "Wellington has been New Zealand's capital since 1865, when the seat of government was moved south from Auckland. Auckland is by far the largest city and the most common wrong answer for exactly that reason, the capital-versus-largest-city distinction this quiz is deliberately built around."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "The Danube empties into which body of water?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "b",
+          "label": "The Black Sea",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The North Sea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Aegean Sea",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The Baltic Sea",
+          "value": 0
+        }
+      ],
+      "explanation": "The Danube runs east across central and southeastern Europe and reaches the Black Sea through a wide delta in Romania and Ukraine. The North Sea is the strongest distractor because that is where the Rhine, the other great European river, ends, and the two rivers are routinely swapped."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Which strait separates Asia from North America?",
+      "topic": "Seas and waterways",
+      "options": [
+        {
+          "id": "b",
+          "label": "The Strait of Gibraltar",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Bering Strait",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "The Strait of Malacca",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Bass Strait",
+          "value": 0
+        }
+      ],
+      "explanation": "The Bering Strait separates the Chukchi Peninsula of Russia from Alaska and links the Arctic Ocean with the Pacific, narrowing to roughly 80 kilometres. Gibraltar is the tempting reuse because it is the famous continental-divide strait from this same quiz, yet it separates Europe from Africa instead."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Mont Blanc is the highest summit of which mountain range?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "b",
+          "label": "The Pyrenees",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Apennines",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The Alps",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Carpathians",
+          "value": 0
+        }
+      ],
+      "explanation": "Mont Blanc is the highest peak in the Alps, standing on the border between France and Italy. The Pyrenees are the most tempting wrong answer because they form another famous French border, but they divide France from Spain and lie hundreds of kilometres away from Mont Blanc."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "What is the capital of Turkey?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Istanbul",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Izmir",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ankara",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Antalya",
+          "value": 0
+        }
+      ],
+      "explanation": "Ankara became the capital of the Republic of Turkey in 1923. Istanbul is the classic trap: it is by far the largest city and served as the imperial capital, first as Constantinople and later under the Ottomans, but the new republic deliberately placed its capital in central Anatolia instead."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Which is the largest enclosed inland body of water in the world by area?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Aral Sea",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Dead Sea",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Caspian Sea",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Lake Superior",
+          "value": 0
+        }
+      ],
+      "explanation": "The Caspian Sea is the largest landlocked body of water on Earth by surface area, with no outlet to any ocean. Lake Superior is the trap because it is the largest freshwater lake, and people recall the phrase largest lake without noticing that the salty Caspian is considerably bigger."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "The Andes run down the western edge of which continent?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "c",
+          "label": "Africa",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "North America",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "South America",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Asia",
+          "value": 0
+        }
+      ],
+      "explanation": "The Andes stretch roughly 7,000 kilometres along the western coast of South America, the longest mountain range on a continent. North America is the most common wrong answer because the Rockies form a comparable western chain there, which is the natural comparison people reach for first."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "The Suez Canal links the Mediterranean Sea to which body of water?",
+      "topic": "Seas and waterways",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Black Sea",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Red Sea",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Persian Gulf",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Arabian Sea",
+          "value": 0
+        }
+      ],
+      "explanation": "The Suez Canal cuts across Egypt to join the Mediterranean to the Red Sea by way of the Gulf of Suez, letting ships avoid the voyage around Africa. The Persian Gulf is the most tempting distractor because it is the other famous Middle Eastern shipping waterway, but it lies beyond the Arabian Peninsula."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Which tiny European state lies between France and Spain in the Pyrenees?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "c",
+          "label": "Andorra",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Switzerland",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Portugal",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Monaco",
+          "value": 0
+        }
+      ],
+      "explanation": "Andorra sits high in the eastern Pyrenees, bounded by France to the north and Spain to the south. Monaco is the strongest distractor because it is another very small European state closely associated with France, yet it borders only France and the Mediterranean Sea, never Spain."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "The ancient rock-cut city of Petra is in which country?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Egypt",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Jordan",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Israel",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Saudi Arabia",
+          "value": 0
+        }
+      ],
+      "explanation": "Petra lies in southern Jordan, carved into sandstone cliffs by the Nabataeans and entered through the narrow gorge called the Siq. Egypt is the most common wrong answer because monumental rock-cut tombs immediately suggest the Nile valley, but Petra sits east of the Jordan Rift Valley."
+    },
+    {
+      "id": "g21",
+      "type": "single_choice",
+      "prompt": "What is the capital of Brazil?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rio de Janeiro",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "São Paulo",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Salvador",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Brasília",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Brasilia became Brazil's capital in 1960, built inland to draw development away from the coast. Rio de Janeiro was the capital before it and Sao Paulo is the largest city, which makes both the natural wrong answers; Salvador was an early colonial capital."
+    },
+    {
+      "id": "g22",
+      "type": "single_choice",
+      "prompt": "Which country has the longest coastline?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Australia",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Canada",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Russia",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Indonesia",
+          "value": 0
+        }
+      ],
+      "explanation": "Canada has the longest coastline of any country once its Arctic archipelago is counted. Australia, Russia and Indonesia all have very long coasts, but none matches the total length of Canada's deeply indented northern islands."
+    },
+    {
+      "id": "g23",
+      "type": "single_choice",
+      "prompt": "Which lake is famous for being too salty to sink in?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lake Victoria",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Caspian Sea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Dead Sea",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Lake Baikal",
+          "value": 0
+        }
+      ],
+      "explanation": "The Dead Sea is so saline that its dense water makes sinking difficult. Lake Victoria is freshwater, Lake Baikal is the deepest freshwater lake, and the Caspian Sea is salty but far less concentrated, so only one of these fits the description."
+    },
+    {
+      "id": "g24",
+      "type": "single_choice",
+      "prompt": "The Geiranger fjord is in which country?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Norway",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Sweden",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Iceland",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Finland",
+          "value": 0
+        }
+      ],
+      "explanation": "Geirangerfjord lies in western Norway and is a UNESCO World Heritage site. Sweden, Iceland and Finland are all Nordic and have striking coasts, but the classic deep, steep-sided fjords are cut into Norway's Atlantic shore."
+    },
+    {
+      "id": "g25",
+      "type": "single_choice",
+      "prompt": "What is the capital of Kenya?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kampala",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Addis Ababa",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Nairobi",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Mombasa",
+          "value": 0
+        }
+      ],
+      "explanation": "Nairobi is Kenya's capital and its largest city. Mombasa is the country's main Indian Ocean port and the strongest trap, while Kampala belongs to Uganda and Addis Ababa to Ethiopia; both are East African capitals."
+    },
+    {
+      "id": "g26",
+      "type": "single_choice",
+      "prompt": "Which country has the largest population?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "India",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "China",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The United States",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Indonesia",
+          "value": 0
+        }
+      ],
+      "explanation": "India overtook China as the world's most populous country in 2023, according to UN estimates. China is now second, with the United States and Indonesia well behind. Answers naming China usually come from an older atlas or an outdated dataset."
+    },
+    {
+      "id": "g27",
+      "type": "single_choice",
+      "prompt": "Which desert covers much of southern Mongolia?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Kalahari",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Atacama",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Thar",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Gobi",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Gobi spreads across southern Mongolia and northern China, a cold desert of gravel and bare rock. The Kalahari is in southern Africa, the Atacama runs along Chile's coast, and the Thar sits between India and Pakistan."
+    },
+    {
+      "id": "g28",
+      "type": "single_choice",
+      "prompt": "What is the capital of Argentina?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buenos Aires",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Montevideo",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Santiago",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Lima",
+          "value": 0
+        }
+      ],
+      "explanation": "Buenos Aires is Argentina's capital and its main port on the River Plate. Montevideo is Uruguay's capital, Santiago Chile's and Lima Peru's; all four are South American capitals, so knowing the region alone will not separate them."
+    },
+    {
+      "id": "g29",
+      "type": "single_choice",
+      "prompt": "Which African country borders both the Atlantic and the Indian Ocean?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kenya",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Morocco",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "South Africa",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Egypt",
+          "value": 0
+        }
+      ],
+      "explanation": "South Africa's coastline meets the Atlantic on the west and the Indian Ocean on the east, meeting near Cape Agulhas. Kenya faces only the Indian Ocean, Morocco the Atlantic and Mediterranean, and Egypt the Mediterranean and Red Sea."
+    },
+    {
+      "id": "g30",
+      "type": "single_choice",
+      "prompt": "Which lake is the deepest in the world?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Caspian Sea",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lake Baikal",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Lake Superior",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Lake Tanganyika",
+          "value": 0
+        }
+      ],
+      "explanation": "Lake Baikal in Siberia is the world's deepest lake, at over 1,600 meters, and holds about a fifth of unfrozen surface fresh water. The Caspian is largest by area, Lake Superior largest freshwater lake by area, and Tanganyika the second deepest."
+    },
+    {
+      "id": "g31",
+      "type": "single_choice",
+      "prompt": "The Great Barrier Reef lies off the coast of which country?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fiji",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Australia",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Indonesia",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Philippines",
+          "value": 0
+        }
+      ],
+      "explanation": "The Great Barrier Reef runs for roughly 2,300 km off Queensland in north-eastern Australia. Fiji, Indonesia and the Philippines all have rich coral reefs, which is why they are plausible, but none hosts this single vast reef system."
+    },
+    {
+      "id": "g32",
+      "type": "single_choice",
+      "prompt": "Which country is a long narrow strip along the Pacific coast of South America?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ecuador",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Bolivia",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Chile",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Peru",
+          "value": 0
+        }
+      ],
+      "explanation": "Chile stretches about 4,300 km down South America's Pacific edge while averaging well under 200 km in width. Peru and Ecuador also face the Pacific but are far broader, and Bolivia lost its coastline and is now landlocked."
+    },
+    {
+      "id": "g33",
+      "type": "single_choice",
+      "prompt": "What is the capital of Iceland?",
+      "topic": "Capitals",
+      "options": [
+        {
+          "id": "a",
+          "label": "Helsinki",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Copenhagen",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Reykjavik",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Oslo",
+          "value": 0
+        }
+      ],
+      "explanation": "Reykjavik is Iceland's capital and the northernmost capital of a sovereign state. Helsinki, Copenhagen and Oslo are the capitals of Finland, Denmark and Norway, the other Nordic states that are easiest to confuse with it."
+    },
+    {
+      "id": "g34",
+      "type": "single_choice",
+      "prompt": "Which African river is the longest?",
+      "topic": "Rivers, lakes and mountains",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Niger",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Zambezi",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Nile",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Congo",
+          "value": 0
+        }
+      ],
+      "explanation": "The Nile is Africa's longest river, running north from the Great Lakes and Ethiopian highlands to the Mediterranean. The Congo is deeper and second longest, the Niger curves through West Africa, and the Zambezi is famous for Victoria Falls."
+    },
+    {
+      "id": "g35",
+      "type": "single_choice",
+      "prompt": "Marrakesh is in which country?",
+      "topic": "Countries and borders",
+      "options": [
+        {
+          "id": "a",
+          "label": "Egypt",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Morocco",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Algeria",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Tunisia",
+          "value": 0
+        }
+      ],
+      "explanation": "Marrakesh sits in Morocco at the foot of the Atlas Mountains and was one of the country's historic imperial capitals. Egypt, Algeria and Tunisia are North African neighbors, whose best-known historic cities are Cairo, Algiers and Tunis."
+    },
+    {
+      "id": "g36",
+      "type": "single_choice",
+      "prompt": "Which sea separates Italy from the Balkans?",
+      "topic": "Seas and waterways",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Adriatic Sea",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Aegean Sea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Tyrrhenian Sea",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Ligurian Sea",
+          "value": 0
+        }
+      ],
+      "explanation": "The Adriatic Sea lies between Italy's eastern coast and the Balkan peninsula. The Tyrrhenian and the Ligurian are on Italy's western side, and the Aegean sits between Greece and Turkey."
+    }
+  ]
+}

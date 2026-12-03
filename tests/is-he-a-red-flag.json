@@ -1,0 +1,233 @@
+{
+  "slug": "is-he-a-red-flag",
+  "title": "Is He a Red Flag?",
+  "description": "This is he a red flag test looks at how he treats you and other people and gives a plain answer: red flag, green flag or in between.",
+  "url": "https://ioquiz.com/tests/is-he-a-red-flag",
+  "category": "Love & Relationships",
+  "itemCount": 28,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Red flag and green flag behavior list",
+    "license": "Original items",
+    "note": "The behaviors are drawn from published research on conflict and coercive control and from widely shared lists of dating red flags. All statements and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does this describe him?",
+    "lowLabel": "Red flags",
+    "highLabel": "Green flags",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "gf1",
+      "type": "likert",
+      "prompt": "He apologizes for the specific thing he did, without adding excuses.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf1",
+      "type": "likert",
+      "prompt": "He love-bombed me at the start, with intense messages and big promises very quickly.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf2",
+      "type": "likert",
+      "prompt": "He respects a no, and does not sulk or push back when I set a boundary.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf2",
+      "type": "likert",
+      "prompt": "He runs hot and cold: very attentive one week, distant and vague the next.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf3",
+      "type": "likert",
+      "prompt": "He does what he says he will do, including the small things.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf3",
+      "type": "likert",
+      "prompt": "He gets upset or sulks when I spend time with my friends or family.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf4",
+      "type": "likert",
+      "prompt": "He asks how I am really doing, and remembers what I told him.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf4",
+      "type": "likert",
+      "prompt": "He goes through my phone, or expects my passwords and my location at all times.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf5",
+      "type": "likert",
+      "prompt": "He is supportive of my friends, work and goals, and happy when good things happen to me.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf5",
+      "type": "likert",
+      "prompt": "He makes jokes at my expense, then says I am too sensitive when I object.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf6",
+      "type": "likert",
+      "prompt": "He talks problems through calmly, instead of going quiet or blowing up.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf6",
+      "type": "likert",
+      "prompt": "He blames every ex for how things ended, and calls them crazy or toxic.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf7",
+      "type": "likert",
+      "prompt": "He is kind to people who can do nothing for him, such as waiters and drivers.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf7",
+      "type": "likert",
+      "prompt": "He pushes past a no, whether it is about plans, sex or how fast things move.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf8",
+      "type": "likert",
+      "prompt": "He speaks about his exes fairly, and owns his part in how things ended.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf8",
+      "type": "likert",
+      "prompt": "He lies about small things, so I often find out later that the story changed.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf9",
+      "type": "likert",
+      "prompt": "He is clear about what he wants and where we stand, so I do not have to guess.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf9",
+      "type": "likert",
+      "prompt": "He gives me the silent treatment when angry, sometimes for days.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf10",
+      "type": "likert",
+      "prompt": "He is the same person with me in private and in front of his friends.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf10",
+      "type": "likert",
+      "prompt": "He tells me what to wear, who to see or how to spend my money.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf11",
+      "type": "likert",
+      "prompt": "He is happy for me to have my own life, with time apart, hobbies and friends.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf11",
+      "type": "likert",
+      "prompt": "He twistes what happened until I end up apologizing for something that was not my fault.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf12",
+      "type": "likert",
+      "prompt": "He takes responsibility for his own moods, and does not make them my job.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf12",
+      "type": "likert",
+      "prompt": "He never apologizes properly, or apologizes with a \"sorry, but\" and a reason.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf13",
+      "type": "likert",
+      "prompt": "He introduces me to the people in his life, and does not keep me hidden.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf13",
+      "type": "likert",
+      "prompt": "He loses his temper in a way that makes me careful about what I say.",
+      "dimension": "total",
+      "reverse": true
+    },
+    {
+      "id": "gf14",
+      "type": "likert",
+      "prompt": "He is honest even when the truth is uncomfortable.",
+      "dimension": "total",
+      "reverse": false
+    },
+    {
+      "id": "rf14",
+      "type": "likert",
+      "prompt": "He compares me with other people, or criticizes my body, job or family.",
+      "dimension": "total",
+      "reverse": true
+    }
+  ]
+}

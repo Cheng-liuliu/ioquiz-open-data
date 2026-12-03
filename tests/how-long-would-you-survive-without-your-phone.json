@@ -1,0 +1,1033 @@
+{
+  "slug": "how-long-would-you-survive-without-your-phone",
+  "title": "How Long Would You Survive Without Your Phone?",
+  "description": "This quiz reads how you act in everyday situations to show how attached you are to your phone and how long you would last without it.",
+  "url": "https://ioquiz.com/tests/how-long-would-you-survive-without-your-phone",
+  "category": "Fun Quizzes",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz phone situations on the four nomophobia factors",
+    "license": "Site original content",
+    "note": "Original situations and answers written by ioquiz for the four factors of the Nomophobia Questionnaire; no NMP-Q item wording is reproduced."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "hours"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Your phone dies on the way to meet a friend. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Carry on, you agreed a place and time",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Hope they wait if you are late",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Borrow a phone to text them",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Turn around to charge it first",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Someone has not answered your text for two hours. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Assume they are busy",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Check whether it was delivered",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Send a follow-up and keep checking",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Do not notice",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Your phone is on silent in another room for an evening. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Go and check it a couple of times",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Cannot relax until it is with you",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Forget about it until morning",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Check it before bed",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Your family cannot reach you for a day. How do you feel?",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Very anxious, something could happen",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Fine, they know I am okay",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A bit guilty",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Uneasy all day",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "You hear a buzz but cannot find your phone. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find it later",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Look once",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Search until you find it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Feel a jolt of panic until it turns up",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "A group chat is going while you are at dinner. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Glance at it after dinner",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Check it between courses",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Keep it face up on the table",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Catch up tomorrow",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Your phone runs out of data abroad. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buy a data pass straight away",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Feel cut off until you are connected",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Enjoy being offline",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Use wifi when you find it",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Someone calls when you are busy. You...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Always answer, whatever you are doing",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Call back later",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Text that you will call back",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Answer quickly then hang up",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "You leave your phone at home by mistake. Your first thought is...",
+      "topic": "Staying in touch",
+      "options": [
+        {
+          "id": "a",
+          "label": "Peace and quiet",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Hope nothing urgent comes up",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "What if someone needs me?",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Go back for it, even if you will be late",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "How often do you check social media on a normal day?",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Once or twice",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Several times an hour",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Constantly, it is always open",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Rarely or never",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "You post something and get no reactions for an hour. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check a few times",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Check every few minutes",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Do not check",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Check later",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "You are at a concert. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Post stories throughout",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Leave the phone in your pocket",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Take one photo",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Film a few songs",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Your friends are online and you are not. You feel...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing in particular",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A bit out of the loop",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Left out",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Anxious about what you are missing",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "You see a beautiful sunset. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Watch it, maybe take one photo",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Take photos for later",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Post it right away",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Just watch it",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "How long could you go without checking any social app?",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "A day at most",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "A couple of hours",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Weeks, easily",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A few days",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "You are waiting in a short line. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Were already on your phone before you joined the line",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Look around",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Think about your day",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Pull out your phone",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "A notification pops up while you are talking to someone. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ignore it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Look later",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Glance at it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Read it and reply",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "Your streak or daily login is about to break. You...",
+      "topic": "Feeling connected",
+      "options": [
+        {
+          "id": "a",
+          "label": "Let it go",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Open the app to save it",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Would never let it break",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Do not have any",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "You cannot remember an actor's name. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look it up after the conversation",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Look it up right now",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Let it go",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Try to remember later",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "You need directions in a city you know a little. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Follow the phone turn by turn",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Ask someone or follow signs",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Check a map before you go",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Use the map for parts of it",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "Breaking news is happening. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hear about it later",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Check once that evening",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Check a few times",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Refresh for updates all day",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "The wifi goes down at home for a day. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Read a book",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Use mobile data",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Feel lost without it",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Barely notice",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "You are in a restaurant without your phone. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wish you could check reviews",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Feel uneasy choosing without reviews",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Order from the menu",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Ask the server what is good",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "Someone asks you a question you do not know. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Search it on the spot",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Say you do not know",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Make a guess",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Say you will check later",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "You are watching a movie at home. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Just watch the movie",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Check something once",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Look up the cast halfway through",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Scroll on your phone the whole time",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "Your battery is at 10% in the afternoon. You...",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Turn on low power mode",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Look for a charger",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Panic and stop everything to find a charger",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Do not mind",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "How often do you check the weather or the news app?",
+      "topic": "Looking things up",
+      "options": [
+        {
+          "id": "a",
+          "label": "Several times a day",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Every time I unlock my phone",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Rarely",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Once a day",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "Your phone is how you pay. You leave it at home. You...",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cannot go anywhere without it",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Use your card or cash",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Find another way to pay",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Go back home for it",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "Where is your phone at night?",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "In another room",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "On a dresser across the room",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "On the nightstand",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "In my hand or under my pillow",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "What is the first thing you do when you wake up?",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make coffee",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Check the time on my phone",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Check every app before getting up",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Get up",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "You take your phone to the bathroom...",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Often",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Always",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Never",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Rarely",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "Your phone needs a two-day repair. You...",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pay for express repair or buy a new one",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Manage fine",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Use a computer for messages",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Borrow an old phone",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "How do you wake up in the morning?",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Naturally or an alarm clock",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A phone alarm, then put it down",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A phone alarm, then a quick scroll",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "A phone alarm, then scroll in bed",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "You are at the gym or out for a walk. You...",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Take it for emergencies",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Use it for music",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Use it for music, tracking and messages",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "Leave the phone behind",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "Your screen time last week was...",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Three to six hours a day",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "More than six hours a day",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Under an hour a day",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "One to three hours a day",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "How would a week without a phone feel?",
+      "topic": "Everyday convenience",
+      "options": [
+        {
+          "id": "a",
+          "label": "Impossible",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Like a vacation",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Odd for a day, then fine",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Hard but doable",
+          "value": 2
+        }
+      ]
+    }
+  ]
+}

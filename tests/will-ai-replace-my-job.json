@@ -1,0 +1,666 @@
+{
+  "slug": "will-ai-replace-my-job",
+  "title": "Will AI Replace My Job?",
+  "description": "This will AI replace my job quiz looks at what your week is made of and shows which part AI can already do and which part is left to you.",
+  "url": "https://ioquiz.com/tests/will-ai-replace-my-job",
+  "category": "Career & Work",
+  "itemCount": 20,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original task-mix items",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All twenty questions are original to ioquiz. The five kinds of work are our own grouping, informed by the task-based literature, and are not an official classification."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "make",
+        "label": "Producing"
+      },
+      {
+        "id": "process",
+        "label": "Processing"
+      },
+      {
+        "id": "hands",
+        "label": "Hands-on"
+      },
+      {
+        "id": "people",
+        "label": "People"
+      },
+      {
+        "id": "decide",
+        "label": "Deciding"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "ai1",
+      "type": "single_choice",
+      "prompt": "Think about last Tuesday. Which of these took the biggest slice of your day?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Entering, checking or moving information between places",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "b",
+          "label": "Doing something physical in a setting that was never quite the same twice",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "c",
+          "label": "Talking to someone to persuade, teach, calm or sell",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "d",
+          "label": "Making a call where nobody could tell me the right answer",
+          "value": 1,
+          "dimension": "decide"
+        }
+      ]
+    },
+    {
+      "id": "ai2",
+      "type": "single_choice",
+      "prompt": "Which part of your week runs on autopilot, almost without thinking?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Physical routines my hands already know",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "b",
+          "label": "Small talk and keeping relationships warm",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "c",
+          "label": "Approving, declining or choosing between familiar options",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "d",
+          "label": "Producing the usual kind of document, reply or design",
+          "value": 1,
+          "dimension": "make"
+        }
+      ]
+    },
+    {
+      "id": "ai3",
+      "type": "single_choice",
+      "prompt": "What do people most often thank you for?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Being there, listening or explaining",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "b",
+          "label": "Making the call when they could not",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "c",
+          "label": "The thing I made for them",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "d",
+          "label": "Getting it all done correctly and on time",
+          "value": 1,
+          "dimension": "process"
+        }
+      ]
+    },
+    {
+      "id": "ai4",
+      "type": "single_choice",
+      "prompt": "If your calendar were colored by activity, the biggest block would be:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reviews and sign-offs where I choose",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "b",
+          "label": "Focused time making something",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "c",
+          "label": "Admin, forms, spreadsheets and systems",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "d",
+          "label": "Time on site, on the floor or on the road",
+          "value": 1,
+          "dimension": "hands"
+        }
+      ]
+    },
+    {
+      "id": "ai5",
+      "type": "single_choice",
+      "prompt": "At the end of a good day, what are you proudest of?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Something I made that is good",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "b",
+          "label": "A clean list: everything checked, nothing missed",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "c",
+          "label": "Something real that works because of my hands",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "d",
+          "label": "Someone who left better off after talking to me",
+          "value": 1,
+          "dimension": "people"
+        }
+      ]
+    },
+    {
+      "id": "ai6",
+      "type": "single_choice",
+      "prompt": "A new colleague starts on Monday. What would you hand them first?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A tour of the site and a tool to start with",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "b",
+          "label": "An introduction to the people who matter",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "c",
+          "label": "The decisions I keep getting pulled into",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "d",
+          "label": "The routine tasks and the system logins",
+          "value": 1,
+          "dimension": "process"
+        }
+      ]
+    },
+    {
+      "id": "ai7",
+      "type": "single_choice",
+      "prompt": "What does your boss or client notice when you are away?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A relationship goes quiet",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "b",
+          "label": "A decision sits waiting",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "c",
+          "label": "The output slows down",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "d",
+          "label": "Something physical stays broken or undone",
+          "value": 1,
+          "dimension": "hands"
+        }
+      ]
+    },
+    {
+      "id": "ai8",
+      "type": "single_choice",
+      "prompt": "You have one hour, and it has to count. What do you do with it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Settle the question that is still open",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "b",
+          "label": "Finish the draft or the design",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "c",
+          "label": "Clear the backlog",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "d",
+          "label": "Have the one conversation that matters",
+          "value": 1,
+          "dimension": "people"
+        }
+      ]
+    },
+    {
+      "id": "ai9",
+      "type": "single_choice",
+      "prompt": "What would a stranger watching you for a day see you doing most?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Typing, drawing or building on a screen",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "b",
+          "label": "Clicking through records and forms",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "c",
+          "label": "Moving around, lifting, handling things",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "d",
+          "label": "Reading, weighing up, then choosing",
+          "value": 1,
+          "dimension": "decide"
+        }
+      ]
+    },
+    {
+      "id": "ai10",
+      "type": "single_choice",
+      "prompt": "Your busiest week is coming. What takes the extra hours?",
+      "options": [
+        {
+          "id": "a",
+          "label": "More to process and chase",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "b",
+          "label": "More jobs to physically get through",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "c",
+          "label": "More people who need me",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "d",
+          "label": "More to produce",
+          "value": 1,
+          "dimension": "make"
+        }
+      ]
+    },
+    {
+      "id": "ai11",
+      "type": "single_choice",
+      "prompt": "Which mistake would cost the most in your job?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Losing someone's trust",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "b",
+          "label": "Making the wrong call",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "c",
+          "label": "A wrong number or a missed item",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "d",
+          "label": "Someone getting hurt or something breaking",
+          "value": 1,
+          "dimension": "hands"
+        }
+      ]
+    },
+    {
+      "id": "ai12",
+      "type": "single_choice",
+      "prompt": "What did you have to learn first when you started this kind of work?",
+      "options": [
+        {
+          "id": "a",
+          "label": "How to decide when it is unclear",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "b",
+          "label": "How to make the thing well",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "c",
+          "label": "How to do it safely and properly",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "d",
+          "label": "How to read and handle people",
+          "value": 1,
+          "dimension": "people"
+        }
+      ]
+    },
+    {
+      "id": "ai13",
+      "type": "single_choice",
+      "prompt": "When you are stuck, what do you usually do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make a rough version and look at it",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "b",
+          "label": "Look up the rule or the last similar case",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "c",
+          "label": "Ask someone or talk it through",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "d",
+          "label": "Sleep on it and pick a direction",
+          "value": 1,
+          "dimension": "decide"
+        }
+      ]
+    },
+    {
+      "id": "ai14",
+      "type": "single_choice",
+      "prompt": "Over the last month, the work that took up the most hours was:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Processing and checking",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "b",
+          "label": "Hands-on jobs",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "c",
+          "label": "Deciding and approving",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "d",
+          "label": "Creating and revising",
+          "value": 1,
+          "dimension": "make"
+        }
+      ]
+    },
+    {
+      "id": "ai15",
+      "type": "single_choice",
+      "prompt": "What does your inbox or message queue mostly ask of you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "To turn up and sort something out in person",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "b",
+          "label": "To talk, reassure or follow up with someone",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "c",
+          "label": "To produce or revise something",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "d",
+          "label": "To check, confirm, update or send a record",
+          "value": 1,
+          "dimension": "process"
+        }
+      ]
+    },
+    {
+      "id": "ai16",
+      "type": "single_choice",
+      "prompt": "How do other people experience your work?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They wait for my answer",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "b",
+          "label": "They rely on me to keep things in order",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "c",
+          "label": "They see the job done in front of them",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "d",
+          "label": "They deal with me directly",
+          "value": 1,
+          "dimension": "people"
+        }
+      ]
+    },
+    {
+      "id": "ai17",
+      "type": "single_choice",
+      "prompt": "In a team of five, you would naturally be the one who:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Produces the main thing",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "b",
+          "label": "Goes and does the physical part",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "c",
+          "label": "Talks to the client or customer",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "d",
+          "label": "Has the final say",
+          "value": 1,
+          "dimension": "decide"
+        }
+      ]
+    },
+    {
+      "id": "ai18",
+      "type": "single_choice",
+      "prompt": "What takes up most of the first two hours of your day?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Working through the queue",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "b",
+          "label": "Calls, check-ins and greetings",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "c",
+          "label": "Triage: choosing what to do today",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "d",
+          "label": "Getting something drafted",
+          "value": 1,
+          "dimension": "make"
+        }
+      ]
+    },
+    {
+      "id": "ai19",
+      "type": "single_choice",
+      "prompt": "A good week at work is one where:",
+      "options": [
+        {
+          "id": "a",
+          "label": "I got the physical jobs done",
+          "value": 1,
+          "dimension": "hands"
+        },
+        {
+          "id": "b",
+          "label": "The big calls were right",
+          "value": 1,
+          "dimension": "decide"
+        },
+        {
+          "id": "c",
+          "label": "I made a lot",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "d",
+          "label": "Nothing slipped",
+          "value": 1,
+          "dimension": "process"
+        }
+      ]
+    },
+    {
+      "id": "ai20",
+      "type": "single_choice",
+      "prompt": "Which sentence is closest to what you are paid for?",
+      "options": [
+        {
+          "id": "a",
+          "label": "For my relationships and how I handle people",
+          "value": 1,
+          "dimension": "people"
+        },
+        {
+          "id": "b",
+          "label": "For what I make",
+          "value": 1,
+          "dimension": "make"
+        },
+        {
+          "id": "c",
+          "label": "For being accurate and reliable with information",
+          "value": 1,
+          "dimension": "process"
+        },
+        {
+          "id": "d",
+          "label": "For being there and doing the physical work",
+          "value": 1,
+          "dimension": "hands"
+        }
+      ]
+    }
+  ]
+}

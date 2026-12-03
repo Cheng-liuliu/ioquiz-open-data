@@ -1,0 +1,252 @@
+{
+  "slug": "anxiety-test",
+  "title": "Anxiety Test (GAD-7)",
+  "description": "The GAD-7 is the seven-question anxiety questionnaire doctors use. Answer it privately and get your score out of 21 with what it means.",
+  "url": "https://ioquiz.com/tests/anxiety-test",
+  "category": "Mental Health",
+  "itemCount": 7,
+  "license": {
+    "id": "Pfizer-free-use",
+    "name": "Copyright Pfizer Inc.; no permission required to reproduce, translate, display or distribute",
+    "note": "Not covered by this repository's CC BY license. Cite the original authors."
+  },
+  "itemSource": {
+    "kind": "public_domain",
+    "name": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006), Pfizer Inc.",
+    "url": "https://doi.org/10.1001/archinte.166.10.1092",
+    "license": "No permission required to reproduce, translate, display or distribute (Pfizer Inc.)",
+    "itemRange": "GAD-7 items 1–7 (the unscored difficulty question is omitted)",
+    "note": "All seven items are reproduced word for word from the GAD-7 form, with the standard response options and 0 to 3 scoring. Nothing was rewritten. Copyright Pfizer Inc.; free use without permission per Pfizer."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "out of 21"
+  },
+  "questions": [
+    {
+      "id": "g1",
+      "type": "single_choice",
+      "prompt": "Feeling nervous, anxious, or on edge",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g1-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g1-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g1-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g1-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:1"
+      }
+    },
+    {
+      "id": "g2",
+      "type": "single_choice",
+      "prompt": "Not being able to stop or control worrying",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g2-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g2-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g2-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g2-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:2"
+      }
+    },
+    {
+      "id": "g3",
+      "type": "single_choice",
+      "prompt": "Worrying too much about different things",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g3-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g3-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g3-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g3-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:3"
+      }
+    },
+    {
+      "id": "g4",
+      "type": "single_choice",
+      "prompt": "Trouble relaxing",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g4-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g4-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g4-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g4-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:4"
+      }
+    },
+    {
+      "id": "g5",
+      "type": "single_choice",
+      "prompt": "Being so restless that it is hard to sit still",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g5-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g5-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g5-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g5-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:5"
+      }
+    },
+    {
+      "id": "g6",
+      "type": "single_choice",
+      "prompt": "Becoming easily annoyed or irritable",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g6-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g6-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g6-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g6-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:6"
+      }
+    },
+    {
+      "id": "g7",
+      "type": "single_choice",
+      "prompt": "Feeling afraid, as if something awful might happen",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "g7-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "g7-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "g7-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "g7-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "GAD-7 (Spitzer, Kroenke, Williams & Löwe, 2006)",
+        "itemId": "GAD-7:7"
+      }
+    }
+  ]
+}

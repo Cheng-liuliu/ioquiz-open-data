@@ -1,0 +1,746 @@
+{
+  "slug": "enneagram-test",
+  "title": "Enneagram Test",
+  "description": "This Enneagram test weighs every one of the nine types against every other in quick either-or choices to find your type.",
+  "url": "https://ioquiz.com/tests/enneagram-test",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Enneagram of personality: nine core motivations",
+    "license": "Original items; construct descriptions widely published",
+    "note": "Inspired by the construct of the nine Enneagram types. All 36 situations and responses are original, and this is not the validated RHETI or any other licensed Enneagram instrument."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "type1",
+        "label": "Type 1 · The Reformer"
+      },
+      {
+        "id": "type2",
+        "label": "Type 2 · The Helper"
+      },
+      {
+        "id": "type3",
+        "label": "Type 3 · The Achiever"
+      },
+      {
+        "id": "type4",
+        "label": "Type 4 · The Individualist"
+      },
+      {
+        "id": "type5",
+        "label": "Type 5 · The Investigator"
+      },
+      {
+        "id": "type6",
+        "label": "Type 6 · The Loyalist"
+      },
+      {
+        "id": "type7",
+        "label": "Type 7 · The Enthusiast"
+      },
+      {
+        "id": "type8",
+        "label": "Type 8 · The Challenger"
+      },
+      {
+        "id": "type9",
+        "label": "Type 9 · The Peacemaker"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "A friend asks for help moving apartments. You are the one who…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Makes sure the boxes are packed and labeled properly.",
+          "value": 1,
+          "dimension": "type1"
+        },
+        {
+          "id": "b",
+          "label": "Shows up early and stays until they feel settled in.",
+          "value": 1,
+          "dimension": "type2"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "With a new boss, your first instinct is to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make sure they know you will not be pushed around.",
+          "value": 1,
+          "dimension": "type8"
+        },
+        {
+          "id": "b",
+          "label": "Watch carefully to see whether they can be trusted.",
+          "value": 1,
+          "dimension": "type6"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "You hear about a new health risk in the news. You tend to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Research it until you understand it properly.",
+          "value": 1,
+          "dimension": "type5"
+        },
+        {
+          "id": "b",
+          "label": "Think through how it could affect you and your family.",
+          "value": 1,
+          "dimension": "type6"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "In a long conversation, you are drawn to talking about…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Feelings, meaning and what makes people tick.",
+          "value": 1,
+          "dimension": "type4"
+        },
+        {
+          "id": "b",
+          "label": "Ideas, facts and how things actually work.",
+          "value": 1,
+          "dimension": "type5"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Faced with a brand-new skill to learn, you prefer to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start practicing right away and track your progress.",
+          "value": 1,
+          "dimension": "type3"
+        },
+        {
+          "id": "b",
+          "label": "Understand the theory thoroughly before you begin.",
+          "value": 1,
+          "dimension": "type5"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "In a close friendship, what you value most is…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Knowing they will be there when it really counts.",
+          "value": 1,
+          "dimension": "type6"
+        },
+        {
+          "id": "b",
+          "label": "Knowing you make a real difference in their life.",
+          "value": 1,
+          "dimension": "type2"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Someone in a meeting is being treated unfairly. You tend to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Point out calmly that this is not how it should be done.",
+          "value": 1,
+          "dimension": "type1"
+        },
+        {
+          "id": "b",
+          "label": "Step in forcefully and shut the behavior down.",
+          "value": 1,
+          "dimension": "type8"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "When a project at work wraps up, what matters most to you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "That it succeeded and people noticed the result.",
+          "value": 1,
+          "dimension": "type3"
+        },
+        {
+          "id": "b",
+          "label": "That it was done correctly, with no corners cut.",
+          "value": 1,
+          "dimension": "type1"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "Your group is split over a decision. You…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for a middle ground everyone can live with.",
+          "value": 1,
+          "dimension": "type9"
+        },
+        {
+          "id": "b",
+          "label": "Want to hear the risks of each option before committing.",
+          "value": 1,
+          "dimension": "type6"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "When you have a burst of energy, you would rather spend it…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Trying out several new things at once.",
+          "value": 1,
+          "dimension": "type7"
+        },
+        {
+          "id": "b",
+          "label": "Going deep into a single subject.",
+          "value": 1,
+          "dimension": "type5"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "When you feel misunderstood, you usually…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pull inward and feel that no one quite gets you.",
+          "value": 1,
+          "dimension": "type4"
+        },
+        {
+          "id": "b",
+          "label": "Start wondering whether you can still trust the people involved.",
+          "value": 1,
+          "dimension": "type6"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "When you set a goal for the year, you…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Plan for setbacks so nothing catches you off guard.",
+          "value": 1,
+          "dimension": "type6"
+        },
+        {
+          "id": "b",
+          "label": "Aim high and picture what success will look like.",
+          "value": 1,
+          "dimension": "type3"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Planning a weekend away with friends, you focus on…",
+      "options": [
+        {
+          "id": "a",
+          "label": "What everyone else would enjoy.",
+          "value": 1,
+          "dimension": "type2"
+        },
+        {
+          "id": "b",
+          "label": "Packing in as many fun experiences as possible.",
+          "value": 1,
+          "dimension": "type7"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Someone else did a household chore badly. You…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Let it go, because it is not worth the friction.",
+          "value": 1,
+          "dimension": "type9"
+        },
+        {
+          "id": "b",
+          "label": "Redo it, because leaving it wrong bothers you.",
+          "value": 1,
+          "dimension": "type1"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "Getting dressed for an important day, you aim to look…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Neat, appropriate and well put together.",
+          "value": 1,
+          "dimension": "type1"
+        },
+        {
+          "id": "b",
+          "label": "Like yourself, even if that is a little unusual.",
+          "value": 1,
+          "dimension": "type4"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "On a free Saturday, you would rather…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Take on something difficult that really tests you.",
+          "value": 1,
+          "dimension": "type8"
+        },
+        {
+          "id": "b",
+          "label": "Explore somewhere new on a whim.",
+          "value": 1,
+          "dimension": "type7"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "In a disagreement, your style is closer to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stepping back to observe and analyze before saying much.",
+          "value": 1,
+          "dimension": "type5"
+        },
+        {
+          "id": "b",
+          "label": "Saying exactly what you think, directly and right away.",
+          "value": 1,
+          "dimension": "type8"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "When something sad happens, you are more likely to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for something to lift your mood and move on.",
+          "value": 1,
+          "dimension": "type7"
+        },
+        {
+          "id": "b",
+          "label": "Let yourself feel it fully, even if it hurts.",
+          "value": 1,
+          "dimension": "type4"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "What tends to keep you motivated over time?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clear targets and the satisfaction of hitting them.",
+          "value": 1,
+          "dimension": "type3"
+        },
+        {
+          "id": "b",
+          "label": "Variety, novelty and something new to look forward to.",
+          "value": 1,
+          "dimension": "type7"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "A coworker is clearly struggling. You are more likely to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quietly offer to take some of their load.",
+          "value": 1,
+          "dimension": "type2"
+        },
+        {
+          "id": "b",
+          "label": "Go to whoever is responsible and demand a fix.",
+          "value": 1,
+          "dimension": "type8"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "At a party, you are more likely to be the person who…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Makes sure everyone has a drink and someone to talk to.",
+          "value": 1,
+          "dimension": "type2"
+        },
+        {
+          "id": "b",
+          "label": "Makes a strong impression and meets useful people.",
+          "value": 1,
+          "dimension": "type3"
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "A rule at a new job seems pointless. You usually…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quietly work out the logic behind it before deciding anything.",
+          "value": 1,
+          "dimension": "type5"
+        },
+        {
+          "id": "b",
+          "label": "Follow it anyway and push to get it fixed properly.",
+          "value": 1,
+          "dimension": "type1"
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "A plan falls through at the last minute. You…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quickly come up with an exciting alternative.",
+          "value": 1,
+          "dimension": "type7"
+        },
+        {
+          "id": "b",
+          "label": "Happily settle for a quiet night in.",
+          "value": 1,
+          "dimension": "type9"
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "When people make demands on your time, you…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Go along with it rather than make a fuss.",
+          "value": 1,
+          "dimension": "type9"
+        },
+        {
+          "id": "b",
+          "label": "Protect your time and energy carefully.",
+          "value": 1,
+          "dimension": "type5"
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "Your personal style is best described as…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Expressive and deeply individual.",
+          "value": 1,
+          "dimension": "type4"
+        },
+        {
+          "id": "b",
+          "label": "Bold, confident and impossible to ignore.",
+          "value": 1,
+          "dimension": "type8"
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "In a group project, you naturally become the one who…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Takes control and makes the hard calls.",
+          "value": 1,
+          "dimension": "type8"
+        },
+        {
+          "id": "b",
+          "label": "Keeps things efficient and focused on the result.",
+          "value": 1,
+          "dimension": "type3"
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "Your friends would most likely describe you as…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Generous and always there for them.",
+          "value": 1,
+          "dimension": "type2"
+        },
+        {
+          "id": "b",
+          "label": "Easygoing and calming to be around.",
+          "value": 1,
+          "dimension": "type9"
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "A friend is going through a hard time. Your instinct is to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sit with them in the feeling without trying to fix it.",
+          "value": 1,
+          "dimension": "type4"
+        },
+        {
+          "id": "b",
+          "label": "Take care of practical things so they do not have to.",
+          "value": 1,
+          "dimension": "type2"
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "Before a big decision, the voice in your head mostly asks…",
+      "options": [
+        {
+          "id": "a",
+          "label": "“What could go wrong, and am I ready for it?”",
+          "value": 1,
+          "dimension": "type6"
+        },
+        {
+          "id": "b",
+          "label": "“What is the right thing to do here?”",
+          "value": 1,
+          "dimension": "type1"
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "Someone crosses a line with you. You are more likely to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the peace and hope it does not happen again.",
+          "value": 1,
+          "dimension": "type9"
+        },
+        {
+          "id": "b",
+          "label": "Confront it directly, even if it gets heated.",
+          "value": 1,
+          "dimension": "type8"
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "Before a trip abroad, you are more likely to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Double-check the documents, the insurance and the backup plans.",
+          "value": 1,
+          "dimension": "type6"
+        },
+        {
+          "id": "b",
+          "label": "Daydream about all the things you will get to do there.",
+          "value": 1,
+          "dimension": "type7"
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "When you imagine your ideal life, it feels…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm, comfortable and free of conflict.",
+          "value": 1,
+          "dimension": "type9"
+        },
+        {
+          "id": "b",
+          "label": "Meaningful, beautiful and authentically yours.",
+          "value": 1,
+          "dimension": "type4"
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "After a long, busy week, you most want to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look back at everything you got done.",
+          "value": 1,
+          "dimension": "type3"
+        },
+        {
+          "id": "b",
+          "label": "Switch off completely and enjoy some peace.",
+          "value": 1,
+          "dimension": "type9"
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "Which compliment would mean more to you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "“There is no one else quite like you.”",
+          "value": 1,
+          "dimension": "type4"
+        },
+        {
+          "id": "b",
+          "label": "“You are incredibly good at what you do.”",
+          "value": 1,
+          "dimension": "type3"
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "With a free evening ahead, you would rather…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Have uninterrupted time to read or dig into a topic.",
+          "value": 1,
+          "dimension": "type5"
+        },
+        {
+          "id": "b",
+          "label": "Check in on people you have not heard from lately.",
+          "value": 1,
+          "dimension": "type2"
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "On a vacation with no fixed schedule, you are more likely to…",
+      "options": [
+        {
+          "id": "a",
+          "label": "Love the freedom to chase whatever looks fun.",
+          "value": 1,
+          "dimension": "type7"
+        },
+        {
+          "id": "b",
+          "label": "Feel uneasy until there is a sensible plan.",
+          "value": 1,
+          "dimension": "type1"
+        }
+      ]
+    }
+  ]
+}

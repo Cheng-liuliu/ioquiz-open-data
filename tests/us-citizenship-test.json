@@ -1,0 +1,3627 @@
+{
+  "slug": "us-citizenship-test",
+  "title": "US Citizenship Test Practice",
+  "description": "This US citizenship practice test asks 20 random questions from the official USCIS 2025 civics list, and 12 correct answers pass.",
+  "url": "https://ioquiz.com/tests/us-citizenship-test",
+  "category": "IQ & Knowledge",
+  "itemCount": 120,
+  "drawPerAttempt": 20,
+  "license": {
+    "id": "CC-BY-4.0 + US-Gov",
+    "name": "Questions: U.S. government work (public domain). Answer options and explanations: CC BY 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "USCIS 2025 civics questions (M-1778) with original multiple-choice options",
+    "url": "https://www.uscis.gov/citizenship/testupdates",
+    "license": "U.S. government work (questions); site original (options and explanations)",
+    "note": "Question prompts follow the official USCIS 2025 list, a U.S. government work. Incorrect options and explanations are original, and every explanation names the answers USCIS accepts so each item can be checked against the official document."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "What is the form of government of the United States?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "A direct democracy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A constitutional monarchy",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A republic",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "A loose alliance of independent states",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: Republic, Constitution-based federal republic, or Representative democracy. Citizens elect representatives instead of voting on every law themselves, which is why direct democracy is not the answer."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "What is the supreme law of the land?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Declaration of Independence",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Articles of Confederation",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Each state's constitution",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The U.S. Constitution",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: the (U.S.) Constitution. The Declaration of Independence announced independence in 1776 but is not a body of law, and federal law outranks state constitutions."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Which of these is one thing the U.S. Constitution does?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sets the federal budget each year",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Defines the powers of government",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Names the members of the Cabinet",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Lists every federal law",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: forms the government, defines powers of government, defines the parts of government, or protects the rights of the people. Budgets and individual laws are passed by Congress, not written into the Constitution."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The thirteen states rule together",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The army protects the nation",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The people govern themselves",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The first president speaks for everyone",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: self-government, popular sovereignty, consent of the governed, people should govern themselves, or an example of a social contract. The phrase says government gets its authority from the people."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "How are changes made to the U.S. Constitution?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "By executive order of the president",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "By a ruling of any federal judge",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "By a vote of the Cabinet",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Through amendments",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: amendments, or the amendment process. Changing the Constitution requires approval by Congress and ratification by the states; a president or a single court cannot rewrite it."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "What does the Bill of Rights protect?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The basic rights of Americans",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The powers of the president",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The borders of the original states",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The rules for electing senators",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: the basic rights of Americans, or the basic rights of people living in the United States. The Bill of Rights is the first ten amendments, ratified in 1791."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "How many amendments does the U.S. Constitution have?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ten (10)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Twenty-three (23)",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Twenty-seven (27)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Thirty-three (33)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: twenty-seven (27). Ten is the number in the Bill of Rights, the first group of amendments; the 27th Amendment was ratified in 1992."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Why is the Declaration of Independence important?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "It created the three branches of government",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "It ended the Civil War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "It set up the first national bank",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It says all people are created equal",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: it says America is free from British control, it says all people are created equal, it identifies inherent rights, or it identifies individual freedoms. The branches of government were created by the Constitution."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What founding document said the American colonies were free from Britain?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The U.S. Constitution",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Articles of Confederation",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Declaration of Independence",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Federalist Papers",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the Declaration of Independence, adopted in 1776. The Constitution was written eleven years later, in 1787, to set up the government."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Which of these is an important idea from the Declaration of Independence and the U.S. Constitution?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rule by a hereditary monarch",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Liberty",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "An official national church",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Titles of nobility",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include equality, liberty, social contract, natural rights, limited government and self-government. The founders rejected monarchy, and the Constitution forbids titles of nobility."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The U.S. Constitution",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Bill of Rights",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Emancipation Proclamation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Declaration of Independence",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: the Declaration of Independence. The phrase lists unalienable rights in its second paragraph; the Constitution's preamble uses different wording."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "What is the economic system of the United States?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Capitalism (a free market economy)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Communism",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Feudalism",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A barter economy",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: capitalism, or free market economy. Private ownership and markets set most prices and production, which distinguishes it from a state-run communist economy."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "What is the rule of law?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The president can set aside any law",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Each state picks which federal laws to follow",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "No one is above the law",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Laws apply only to citizens",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: everyone must follow the law, leaders must obey the law, government must obey the law, or no one is above the law. That includes officials, and laws apply to everyone in the country, not only citizens."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Many documents influenced the U.S. Constitution. Which of these is one?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Emancipation Proclamation",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Gettysburg Address",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Monroe Doctrine",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Articles of Confederation",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include the Declaration of Independence, Articles of Confederation, Federalist and Anti-Federalist Papers, Virginia Declaration of Rights, Fundamental Orders of Connecticut, Mayflower Compact and Iroquois Great Law of Peace. The other options all came after 1787."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "There are three branches of government. Why?",
+      "topic": "Principles of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "So each region gets its own branch",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To give the president three votes",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "So one part does not become too powerful",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Because there were three original colonies",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: so one part does not become too powerful, checks and balances, or separation of powers. There were thirteen original colonies, not three."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Name the three branches of government.",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Federal, state, and local",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Legislative, executive, and judicial",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Senate, House, and Cabinet",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Army, Navy, and Marines",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: legislative, executive, and judicial, or Congress, president, and the courts. Federal, state and local are levels of government, not branches."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "The President of the United States is in charge of which branch of government?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The legislative branch",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The judicial branch",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The executive branch",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "All three branches equally",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the executive branch. The president leads the executive branch; Congress is the legislative branch and the courts are the judicial branch."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What part of the federal government writes laws?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Supreme Court",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The President",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Congress",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Cabinet",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: (U.S.) Congress, (U.S. or national) legislature, or legislative branch. The president signs or vetoes bills but does not write federal law."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "What are the two parts of the U.S. Congress?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Senate and the Supreme Court",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Senate and the House of Representatives",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The House and the Cabinet",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The President and the Vice President",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: Senate and House (of Representatives). Together they form the legislative branch; the Supreme Court and the Cabinet belong to other branches."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "Which of these is a power of the U.S. Congress?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vetoes bills",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Declares war",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Appoints federal judges",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Pardons people convicted of federal crimes",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: writes laws, declares war, or makes the federal budget. Vetoing bills, appointing judges and granting pardons are powers of the president."
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "How many U.S. senators are there?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fifty (50)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Four hundred thirty-five (435)",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Five hundred thirty-eight (538)",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "One hundred (100)",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: one hundred (100), two from each of the 50 states. 435 is the number of voting House members, and 538 is the number of electoral votes."
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "How long is a term for a U.S. senator?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Two (2) years",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Four (4) years",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Six (6) years",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Eight (8) years",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: six (6) years. About one third of the Senate is elected every two years; two years is the term for House members."
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "How many voting members are in the House of Representatives?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "One hundred (100)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Five hundred thirty-eight (538)",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Four hundred thirty-five (435)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Fifty (50)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: four hundred thirty-five (435). Seats are divided among the states by population after each census; 100 is the size of the Senate."
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "How long is a term for a member of the House of Representatives?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Four (4) years",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Six (6) years",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "One (1) year",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Two (2) years",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: two (2) years. Every House seat is up for election every two years, which keeps representatives close to public opinion."
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because they represent the whole country",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To more closely follow public opinion",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "So the president can replace them",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Because the House has fewer members",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: to more closely follow public opinion. The House actually has more members than the Senate, and representatives speak for districts, not the whole country."
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "How many senators does each state have?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "One (1)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Two (2)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "It depends on population",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Four (4)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: two (2). Population decides the number of House seats, but every state has the same two senators."
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "Why does each state have two senators?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because the Constitution has two parts",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To match the two major political parties",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Because each state has two capitals",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Equal representation for small states",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: equal representation (for small states), or the Great Compromise (Connecticut Compromise), which balanced a population-based House with an equal Senate."
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "Who does a U.S. senator represent?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Citizens of their state",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Only voters from their party",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The whole country equally",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Citizens of one congressional district",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: citizens of their state, or people of their state. Representatives in the House are the ones who represent individual districts."
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "Who elects U.S. senators?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Citizens from their state",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The state legislature",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The President",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The House of Representatives",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: citizens from their state. State legislatures chose senators until the 17th Amendment (1913) moved the election to the voters."
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "Who does a member of the House of Representatives represent?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Everyone in their state",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "People in their congressional district",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Only people who voted for them",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Their political party",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: citizens or people in their (congressional) district. Senators represent the whole state; representatives speak for everyone in their district, not just their voters."
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "Who elects members of the House of Representatives?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Citizens from their congressional district",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Senate",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The state's governor",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Electoral College",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: citizens from their (congressional) district. The Electoral College elects only the president and vice president."
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "Some states have more representatives than other states. Why?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "They have more people",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "They are larger in land area",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "They joined the Union earlier",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "They pay more federal taxes",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: because of the state's population, because they have more people, or because some states have more people. Land area does not matter: Alaska is the largest state but has one representative."
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "The President of the United States is elected for how many years?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Two (2) years",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Four (4) years",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Six (6) years",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Eight (8) years",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: four (4) years. Eight years is the usual maximum for two full terms, not the length of one term."
+    },
+    {
+      "id": "q37",
+      "type": "single_choice",
+      "prompt": "The President of the United States can serve only two terms. Why?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because of the 19th Amendment",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Because of a 1800 Supreme Court ruling",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Because of the 22nd Amendment",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Because Congress votes on it every term",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: because of the 22nd Amendment, or to keep the president from becoming too powerful. The 22nd Amendment was ratified in 1951; the 19th gave women the right to vote."
+    },
+    {
+      "id": "q40",
+      "type": "single_choice",
+      "prompt": "If the president can no longer serve, who becomes president?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Speaker of the House",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Chief Justice",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Secretary of State",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Vice President",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: the Vice President (of the United States). The Speaker of the House is next in line after the vice president, which is why it is the most tempting wrong answer."
+    },
+    {
+      "id": "q41",
+      "type": "single_choice",
+      "prompt": "Which of these is a power of the president?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vetoes bills",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Declares war",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Writes federal laws",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Decides whether laws are constitutional",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include signs bills into law, vetoes bills, enforces laws, Commander in Chief, chief diplomat and appoints federal judges. Declaring war and writing laws belong to Congress; reviewing laws belongs to the courts."
+    },
+    {
+      "id": "q42",
+      "type": "single_choice",
+      "prompt": "Who is Commander in Chief of the U.S. military?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Secretary of Defense",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The President",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Speaker of the House",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Chairman of the Joint Chiefs of Staff",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the President (of the United States). Civilian control of the military means the elected president, not a general or Cabinet secretary, is in command."
+    },
+    {
+      "id": "q43",
+      "type": "single_choice",
+      "prompt": "Who signs bills to become laws?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Chief Justice",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Speaker of the House",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The President",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Vice President",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the President (of the United States). After both houses of Congress pass a bill, the president signs it into law or vetoes it."
+    },
+    {
+      "id": "q44",
+      "type": "single_choice",
+      "prompt": "Who vetoes bills?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Senate",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The President",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Supreme Court",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "State governors",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the President (of the United States). Congress can override a presidential veto with a two-thirds vote in both houses."
+    },
+    {
+      "id": "q45",
+      "type": "single_choice",
+      "prompt": "Who appoints federal judges?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Voters in each state",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The President",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Supreme Court",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The House of Representatives",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the President (of the United States). The Senate must confirm the appointments, but the House does not vote on judges."
+    },
+    {
+      "id": "q46",
+      "type": "single_choice",
+      "prompt": "The executive branch has many parts. Which of these is one?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Senate",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Supreme Court",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Cabinet",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The House of Representatives",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: the President, the Cabinet, or federal departments and agencies. The Senate and House are legislative; the Supreme Court is judicial."
+    },
+    {
+      "id": "q47",
+      "type": "single_choice",
+      "prompt": "What does the President's Cabinet do?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Writes federal laws",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Decides court cases",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Elects the President",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Advises the President",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: advises the President (of the United States). Cabinet members lead the executive departments and are appointed by the president."
+    },
+    {
+      "id": "q48",
+      "type": "single_choice",
+      "prompt": "Which of these is a Cabinet-level position?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Speaker of the House",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Chief Justice",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Senate Majority Leader",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Secretary of State",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include the Attorney General, the Secretaries of State, Treasury, Defense and other departments, the Vice President and several agency heads. The other options are in Congress or the courts."
+    },
+    {
+      "id": "q49",
+      "type": "single_choice",
+      "prompt": "Why is the Electoral College important?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "It approves Supreme Court justices",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "It writes constitutional amendments",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "It decides how many senators each state gets",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It decides who is elected president",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: it decides who is elected president, or it provides a compromise between the popular election of the president and congressional selection. The Senate, not the Electoral College, confirms justices."
+    },
+    {
+      "id": "q50",
+      "type": "single_choice",
+      "prompt": "What is one part of the judicial branch?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Cabinet",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Supreme Court",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Congress",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Electoral College",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: Supreme Court, or federal courts. The Cabinet is part of the executive branch and Congress is the legislative branch."
+    },
+    {
+      "id": "q51",
+      "type": "single_choice",
+      "prompt": "What does the judicial branch do?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Writes new laws",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Signs treaties",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Collects federal taxes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Decides if a law goes against the Constitution",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: reviews laws, explains laws, resolves disputes about the law, or decides if a law goes against the (U.S.) Constitution. Writing laws is Congress's job."
+    },
+    {
+      "id": "q52",
+      "type": "single_choice",
+      "prompt": "What is the highest court in the United States?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Supreme Court",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Court of Appeals",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A federal district court",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Court of International Trade",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the Supreme Court. Decisions from district and appeals courts can be reviewed by the Supreme Court, whose rulings are final."
+    },
+    {
+      "id": "q53",
+      "type": "single_choice",
+      "prompt": "How many seats are on the Supreme Court?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seven (7)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Eleven (11)",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Nine (9)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Twelve (12)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: nine (9). The number is set by Congress and has stood at nine since 1869."
+    },
+    {
+      "id": "q54",
+      "type": "single_choice",
+      "prompt": "How many Supreme Court justices are usually needed to decide a case?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nine (9)",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Five (5)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Three (3)",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Seven (7)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: five (5). A case is decided by a majority, and five is a majority of the nine justices; unanimity is not required."
+    },
+    {
+      "id": "q55",
+      "type": "single_choice",
+      "prompt": "How long do Supreme Court justices serve?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ten years",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Until the next president takes office",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "For life",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Twelve years",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: (for) life, lifetime appointment, or (until) retirement. Justices serve during good behavior and can be removed only through impeachment."
+    },
+    {
+      "id": "q56",
+      "type": "single_choice",
+      "prompt": "Supreme Court justices serve for life. Why?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because few people are qualified",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To be independent of politics",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "So presidents cannot nominate new justices",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Because the Constitution says they retire at 70",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: to be independent (of politics), or to limit outside (political) influence. The Constitution sets no retirement age for justices."
+    },
+    {
+      "id": "q58",
+      "type": "single_choice",
+      "prompt": "Which of these is a power that is only for the federal government?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Issue driver's licenses",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Provide public schooling",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Approve zoning and land use",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Print paper money",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include print paper money, mint coins, declare war, create an army, make treaties and set foreign policy. Licenses, schools and zoning are state or local powers."
+    },
+    {
+      "id": "q59",
+      "type": "single_choice",
+      "prompt": "Which of these is a power that is only for the states?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Declare war",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Print paper money",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Give a driver's license",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Make treaties with other countries",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include providing schooling and education, protection (police), safety (fire departments), giving a driver's license and approving zoning and land use. War, money and treaties are federal powers."
+    },
+    {
+      "id": "q60",
+      "type": "single_choice",
+      "prompt": "What is the purpose of the 10th Amendment?",
+      "topic": "System of government",
+      "options": [
+        {
+          "id": "a",
+          "label": "Powers not given to the federal government belong to the states or to the people",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "It guarantees freedom of speech",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "It abolished slavery",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It gave women the right to vote",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: it states that the powers not given to the federal government belong to the states or to the people. Free speech is in the 1st Amendment, abolition in the 13th and women's suffrage in the 19th."
+    },
+    {
+      "id": "q63",
+      "type": "single_choice",
+      "prompt": "There are four amendments to the U.S. Constitution about who can vote. Which of these describes one of them?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only property owners can vote",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Voters must pass a literacy test",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Voters must pay a poll tax",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Citizens eighteen (18) and older can vote",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: citizens 18 and older can vote (26th), you don't have to pay a poll tax (24th), any citizen can vote, women and men (19th), and a male citizen of any race can vote (15th). Poll taxes were banned, not required."
+    },
+    {
+      "id": "q64",
+      "type": "single_choice",
+      "prompt": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lawful permanent residents",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "U.S. citizens",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Anyone who pays taxes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Anyone who has lived here five years",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: citizens, citizens of the United States, or U.S. citizens. Permanent residents share many rights but cannot vote in federal elections or serve on juries."
+    },
+    {
+      "id": "q65",
+      "type": "single_choice",
+      "prompt": "Which of these is a right of everyone living in the United States?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Freedom of speech",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The right to vote in federal elections",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The right to run for federal office",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The right to serve on a federal jury",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include freedom of expression, speech, assembly, religion, the right to petition the government and the right to bear arms. Voting, federal office and jury service are reserved for citizens."
+    },
+    {
+      "id": "q66",
+      "type": "single_choice",
+      "prompt": "What do we show loyalty to when we say the Pledge of Allegiance?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "The United States and the flag",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The President",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Your own state",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The authors of the Constitution",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: the United States, or the flag. The pledge is to the flag and the republic for which it stands, not to any person or office."
+    },
+    {
+      "id": "q67",
+      "type": "single_choice",
+      "prompt": "Which of these is a promise new citizens make in the Oath of Allegiance?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Join a political party",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Vote in every election",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Live in the same state for five years",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Give up loyalty to other countries",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include giving up loyalty to other countries, defending the Constitution, obeying the laws, serving in the military or the nation if needed, and being loyal to the United States. Voting is encouraged but not part of the oath."
+    },
+    {
+      "id": "q68",
+      "type": "single_choice",
+      "prompt": "How can people become United States citizens?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "By living here for one year",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "By buying property",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "By naturalizing",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "By getting a driver's license",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: be born in the United States under the conditions set by the 14th Amendment, naturalize, or derive citizenship under conditions set by Congress. Residence alone does not make someone a citizen."
+    },
+    {
+      "id": "q69",
+      "type": "single_choice",
+      "prompt": "Which of these is an example of civic participation in the United States?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Shopping online",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watching television",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Taking a vacation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Joining a community group",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include voting, running for office, joining a political party, civic or community group, helping with a campaign, contacting elected officials, supporting or opposing a policy and writing to a newspaper."
+    },
+    {
+      "id": "q70",
+      "type": "single_choice",
+      "prompt": "What is one way Americans can serve their country?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ignore elections",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Move abroad permanently",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Avoid paying taxes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Serve in the military",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: vote, pay taxes, obey the law, serve in the military, run for office, or work for local, state or federal government."
+    },
+    {
+      "id": "q71",
+      "type": "single_choice",
+      "prompt": "Why is it important to pay federal taxes?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only if you agree with how the money is spent",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Only citizens over 65 must pay",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "It is required by law",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Taxes are voluntary donations",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: required by law, all people pay to fund the federal government, required by the Constitution (16th Amendment), or civic duty."
+    },
+    {
+      "id": "q72",
+      "type": "single_choice",
+      "prompt": "It is important for all men age 18 through 25 to register for the Selective Service. Why?",
+      "topic": "Rights and responsibilities",
+      "options": [
+        {
+          "id": "a",
+          "label": "It guarantees a government job",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "It is required by law",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "It replaces paying taxes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It automatically enlists you in the army",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: required by law, civic duty, or makes the draft fair, if needed. Registering does not enlist anyone; it only records who could be called if a draft were reinstated."
+    },
+    {
+      "id": "q73",
+      "type": "single_choice",
+      "prompt": "The colonists came to America for many reasons. Which of these is one?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "To escape a war with Mexico",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To join the Confederacy",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "To collect pensions from Britain",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Religious freedom",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include freedom, political liberty, religious freedom, economic opportunity and escaping persecution. Mexico and the Confederacy did not exist when the colonies were founded."
+    },
+    {
+      "id": "q74",
+      "type": "single_choice",
+      "prompt": "Who lived in America before the Europeans arrived?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spanish settlers",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "American Indians (Native Americans)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "British soldiers",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Dutch merchants",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: American Indians, or Native Americans. Spanish, British and Dutch settlers were among the Europeans who arrived later."
+    },
+    {
+      "id": "q75",
+      "type": "single_choice",
+      "prompt": "What group of people was taken and sold as slaves?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dutch merchants",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "French fur traders",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Scandinavian sailors",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Africans",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: Africans, or people from Africa. Millions of Africans were forcibly taken across the Atlantic and enslaved in the Americas."
+    },
+    {
+      "id": "q76",
+      "type": "single_choice",
+      "prompt": "What war did the Americans fight to win independence from Britain?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "The War of 1812",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Civil War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The French and Indian War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The American Revolution",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: American Revolution, the (American) Revolutionary War, or War for (American) Independence. The War of 1812 was a later conflict with Britain."
+    },
+    {
+      "id": "q77",
+      "type": "single_choice",
+      "prompt": "Which of these is a reason the Americans declared independence from Britain?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "To abolish slavery in the colonies",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To gain the right to elect a king",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "To join the Spanish Empire",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Taxation without representation",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers include high taxes, taxation without representation, quartering of British soldiers, lack of self-government, the Boston Massacre and Tea Party, and the Stamp, Sugar, Townshend and Intolerable Acts."
+    },
+    {
+      "id": "q78",
+      "type": "single_choice",
+      "prompt": "Who wrote the Declaration of Independence?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "George Washington",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Thomas Jefferson",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Benjamin Franklin",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "John Adams",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: (Thomas) Jefferson. Franklin and Adams served on the drafting committee and suggested edits, but Jefferson wrote the draft."
+    },
+    {
+      "id": "q79",
+      "type": "single_choice",
+      "prompt": "When was the Declaration of Independence adopted?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "July 4, 1787",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "July 4, 1776",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "September 17, 1787",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "April 19, 1775",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: July 4, 1776. September 17, 1787 is when the Constitution was signed, and April 19, 1775 is the start of the fighting at Lexington and Concord."
+    },
+    {
+      "id": "q80",
+      "type": "single_choice",
+      "prompt": "The American Revolution had many important events. Which of these is one?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Battle of Gettysburg",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The attack on Pearl Harbor",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Battle of Yorktown",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Battle of the Alamo",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include Bunker Hill, the Declaration of Independence, Washington crossing the Delaware (Trenton), Saratoga, Valley Forge and Yorktown. Gettysburg was in the Civil War."
+    },
+    {
+      "id": "q81",
+      "type": "single_choice",
+      "prompt": "There were 13 original states. Which of these was one of them?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vermont",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Maine",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Florida",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Georgia",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The 13 were New Hampshire, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina and Georgia. Vermont became the 14th state in 1791."
+    },
+    {
+      "id": "q82",
+      "type": "single_choice",
+      "prompt": "What founding document was written in 1787?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Declaration of Independence",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The U.S. Constitution",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Articles of Confederation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Bill of Rights",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the (U.S.) Constitution, written at the Constitutional Convention in Philadelphia. The Bill of Rights was added later, in 1791."
+    },
+    {
+      "id": "q83",
+      "type": "single_choice",
+      "prompt": "The Federalist Papers supported the passage of the U.S. Constitution. Who was one of the writers?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Thomas Jefferson",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "George Washington",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "James Madison",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Benjamin Franklin",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: (James) Madison, (Alexander) Hamilton, (John) Jay, or Publius, the pen name they shared. Jefferson was in France at the time."
+    },
+    {
+      "id": "q84",
+      "type": "single_choice",
+      "prompt": "Why were the Federalist Papers important?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "They declared independence from Britain",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "They supported passing the U.S. Constitution",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "They ended the Civil War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "They created the first political parties",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: they helped people understand the (U.S.) Constitution, or they supported passing the (U.S.) Constitution. They were published as newspaper essays in 1787 and 1788."
+    },
+    {
+      "id": "q85",
+      "type": "single_choice",
+      "prompt": "Benjamin Franklin is famous for many things. Which of these is one?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "He was the first president",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "He was the first Postmaster General",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "He wrote the national anthem",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "He commanded the Continental Army",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: founded the first free public libraries, first Postmaster General, helped write the Declaration of Independence, inventor, or U.S. diplomat."
+    },
+    {
+      "id": "q86",
+      "type": "single_choice",
+      "prompt": "What is George Washington known for?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Being the first president of the United States",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Writing the Declaration of Independence",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Buying the Louisiana Territory",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Issuing the Emancipation Proclamation",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: Father of Our Country, first president of the United States, General of the Continental Army, or President of the Constitutional Convention."
+    },
+    {
+      "id": "q87",
+      "type": "single_choice",
+      "prompt": "Which accomplishment belongs to Thomas Jefferson?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Serving as the first Secretary of the Treasury",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Doubling the size of the country with the Louisiana Purchase",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Leading the Union in the Civil War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Writing “The Star-Spangled Banner”",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include writer of the Declaration, third president, the Louisiana Purchase, first Secretary of State, founding the University of Virginia and the Virginia Statute on Religious Freedom. Hamilton was the first Treasury Secretary."
+    },
+    {
+      "id": "q88",
+      "type": "single_choice",
+      "prompt": "James Madison is often called by what title?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Father of Our Country",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Father of the Constitution",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Great Emancipator",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The first Chief Justice",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: Father of the Constitution, fourth president, president during the War of 1812, or one of the writers of the Federalist Papers. Father of Our Country refers to George Washington."
+    },
+    {
+      "id": "q89",
+      "type": "single_choice",
+      "prompt": "What was one of Alexander Hamilton's roles?",
+      "topic": "Colonial period and independence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Third president of the United States",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "First Secretary of the Treasury",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Author of the Declaration of Independence",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Negotiator of the Alaska Purchase",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: first Secretary of the Treasury, Federalist Papers writer, helped establish the First Bank of the United States, aide to General Washington, or member of the Continental Congress."
+    },
+    {
+      "id": "q90",
+      "type": "single_choice",
+      "prompt": "What territory did the United States buy from France in 1803?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "Alaska",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Florida",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Texas",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Louisiana Territory",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: Louisiana Territory, or Louisiana. Alaska was bought from Russia in 1867 and Florida was acquired from Spain."
+    },
+    {
+      "id": "q91",
+      "type": "single_choice",
+      "prompt": "Which of these wars did the United States fight in the 1800s?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "World War I",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Korean War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The French and Indian War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The War of 1812",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: War of 1812, Mexican-American War, Civil War, or Spanish-American War. The French and Indian War ended in 1763, before independence."
+    },
+    {
+      "id": "q92",
+      "type": "single_choice",
+      "prompt": "Name the U.S. war between the North and the South.",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Revolutionary War",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Civil War",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The War of 1812",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Mexican-American War",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the Civil War, fought from 1861 to 1865 between the Union and the Confederate states."
+    },
+    {
+      "id": "q93",
+      "type": "single_choice",
+      "prompt": "The Civil War had many important events. Which of these is one?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Battle of Gettysburg",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Battle of Bunker Hill",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Battle of Yorktown",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The attack on Pearl Harbor",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers include Fort Sumter, the Emancipation Proclamation, Vicksburg, Gettysburg, Sherman's March, Appomattox, Antietam and Lincoln's assassination. Bunker Hill and Yorktown were Revolutionary War battles."
+    },
+    {
+      "id": "q94",
+      "type": "single_choice",
+      "prompt": "Abraham Lincoln is remembered for which of these?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "Serving as the first Secretary of State",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Preserving the Union",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Writing the Federalist Papers",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Buying the Louisiana Territory",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: freed the slaves (Emancipation Proclamation), saved or preserved the Union, led the country during the Civil War, 16th president, or delivered the Gettysburg Address."
+    },
+    {
+      "id": "q95",
+      "type": "single_choice",
+      "prompt": "What did the Emancipation Proclamation do?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gave women the right to vote",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ended World War I",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Declared independence from Britain",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Freed slaves in the Confederate states",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: freed the slaves, freed slaves in the Confederacy, in the Confederate states, or in most Southern states. Slavery was abolished nationwide by the 13th Amendment in 1865."
+    },
+    {
+      "id": "q96",
+      "type": "single_choice",
+      "prompt": "What U.S. war ended slavery?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Revolutionary War",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The War of 1812",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Spanish-American War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Civil War",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: the Civil War. The Union victory in 1865 was followed by the 13th Amendment, which abolished slavery."
+    },
+    {
+      "id": "q97",
+      "type": "single_choice",
+      "prompt": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "The 1st Amendment",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The 14th Amendment",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The 10th Amendment",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The 19th Amendment",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: the 14th Amendment, ratified in 1868 after the Civil War. Its citizenship clause is the basis of birthright citizenship."
+    },
+    {
+      "id": "q98",
+      "type": "single_choice",
+      "prompt": "When did all men get the right to vote?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "In 1776",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "With the 19th Amendment (1920)",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "With the 15th Amendment (1870)",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "With the 26th Amendment (1971)",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: after the Civil War, during Reconstruction, with the 15th Amendment, or 1870. The 19th Amendment was about women, and the 26th lowered the voting age to 18."
+    },
+    {
+      "id": "q99",
+      "type": "single_choice",
+      "prompt": "Who was a leader of the women's rights movement in the 1800s?",
+      "topic": "The 1800s",
+      "options": [
+        {
+          "id": "a",
+          "label": "Eleanor Roosevelt",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Rosa Parks",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Betsy Ross",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Susan B. Anthony",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: Susan B. Anthony, Elizabeth Cady Stanton, Sojourner Truth, Harriet Tubman, Lucretia Mott, or Lucy Stone. Eleanor Roosevelt and Rosa Parks were active in the 1900s."
+    },
+    {
+      "id": "q100",
+      "type": "single_choice",
+      "prompt": "In the twentieth century, the United States fought in which of these wars?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "The War of 1812",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Mexican-American War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Korean War",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Civil War",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: World War I, World War II, the Korean War, the Vietnam War, or the (Persian) Gulf War. The other three options were 1800s wars."
+    },
+    {
+      "id": "q101",
+      "type": "single_choice",
+      "prompt": "Why did the United States enter World War I?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because Japan bombed Pearl Harbor",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To stop the spread of communism",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Because Germany attacked U.S. ships",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "To force Iraq out of Kuwait",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: because Germany attacked U.S. (civilian) ships, to support the Allied Powers, or to oppose the Central Powers. Pearl Harbor brought the U.S. into World War II."
+    },
+    {
+      "id": "q102",
+      "type": "single_choice",
+      "prompt": "In which year did American women win the right to vote nationwide?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "1776, with independence",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1865, after the Civil War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1920, with the 19th Amendment",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "1971, with the 26th Amendment",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: 1920, after World War I, or (with the) 19th Amendment. The 26th Amendment lowered the voting age to 18."
+    },
+    {
+      "id": "q103",
+      "type": "single_choice",
+      "prompt": "What was the Great Depression?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "A war with Spain",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A long drought in the 1800s",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A boom in the stock market",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The longest economic recession in modern history",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: longest economic recession in modern history. It lasted roughly a decade, from 1929 into the late 1930s."
+    },
+    {
+      "id": "q104",
+      "type": "single_choice",
+      "prompt": "When did the Great Depression start?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "With the attack on Pearl Harbor in 1941",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "At the end of the Civil War in 1865",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "With the bank panic of 1907",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "With the stock market crash of 1929",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: the Great Crash (1929), or stock market crash of 1929. The Panic of 1907 was an earlier, much shorter financial crisis."
+    },
+    {
+      "id": "q105",
+      "type": "single_choice",
+      "prompt": "Who was president during the Great Depression and World War II?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Theodore Roosevelt",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Franklin Roosevelt",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Herbert Hoover",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Harry Truman",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: (Franklin) Roosevelt. Hoover was president when the Depression began and Truman took over shortly before the war ended, but only Franklin Roosevelt served through both."
+    },
+    {
+      "id": "q106",
+      "type": "single_choice",
+      "prompt": "What event brought the United States into World War II?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Germany sank the Lusitania",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To stop communism in Korea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Japan attacked Pearl Harbor",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "To force Iraq out of Kuwait",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: (bombing of) Pearl Harbor, Japanese attacked Pearl Harbor, to support the Allied Powers, or to oppose the Axis Powers. The Lusitania sinking (1915) is linked to World War I."
+    },
+    {
+      "id": "q107",
+      "type": "single_choice",
+      "prompt": "Dwight Eisenhower is famous for which of these?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Being a general during World War II",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Being the first president",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Signing the Emancipation Proclamation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Leading troops at Valley Forge",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: general during World War II, president at the end of the Korean War, 34th president, or signing the Federal-Aid Highway Act of 1956, which created the Interstate System."
+    },
+    {
+      "id": "q108",
+      "type": "single_choice",
+      "prompt": "Who was the United States' main rival during the Cold War?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Germany",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Japan",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Mexico",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Soviet Union",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: Soviet Union, USSR, or Russia. The Cold War lasted from the late 1940s until the Soviet Union dissolved in 1991."
+    },
+    {
+      "id": "q109",
+      "type": "single_choice",
+      "prompt": "During the Cold War, what was one main concern of the United States?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Slavery",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "British taxes",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Great Depression",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Communism",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answers: communism, or nuclear war. Both the U.S. and the Soviet Union built large nuclear arsenals during this period."
+    },
+    {
+      "id": "q110",
+      "type": "single_choice",
+      "prompt": "Why did the United States enter the Korean War?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "To stop the spread of communism",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "To free Kuwait from Iraq",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Because Japan attacked Pearl Harbor",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "To win independence from Britain",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: to stop the spread of communism. The U.S. fought with United Nations forces after communist North Korea invaded South Korea in 1950."
+    },
+    {
+      "id": "q111",
+      "type": "single_choice",
+      "prompt": "What was the main reason the United States fought in Vietnam?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "To defend Kuwait",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To stop the spread of communism",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "To respond to the September 11 attacks",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "To win territory in Asia",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: to stop the spread of communism. The U.S. supported South Vietnam against the communist North from the 1950s until 1973."
+    },
+    {
+      "id": "q112",
+      "type": "single_choice",
+      "prompt": "What did the civil rights movement do?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Won independence from Britain",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ended the Great Depression",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Gave women the right to vote",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Fought to end racial discrimination",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Official answer: fought to end racial discrimination. Its victories include the Civil Rights Act of 1964 and the Voting Rights Act of 1965."
+    },
+    {
+      "id": "q113",
+      "type": "single_choice",
+      "prompt": "Martin Luther King, Jr. is famous for which of these?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Issuing the Emancipation Proclamation",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Writing the U.S. Constitution",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Fighting for civil rights",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Leading the Continental Army",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: fought for civil rights, worked for equality for all Americans, or worked to ensure that people would not be judged by the color of their skin, but by the content of their character."
+    },
+    {
+      "id": "q114",
+      "type": "single_choice",
+      "prompt": "Why did the United States enter the Persian Gulf War?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "To stop communism in Vietnam",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "To respond to Pearl Harbor",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "To force the Iraqi military from Kuwait",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "To defend Germany",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: to force the Iraqi military from Kuwait, which Iraq had invaded in 1990. The war was fought in early 1991."
+    },
+    {
+      "id": "q115",
+      "type": "single_choice",
+      "prompt": "What major event happened on September 11, 2001 in the United States?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Terrorists attacked the United States",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The stock market crashed",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Japan attacked Pearl Harbor",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A hurricane struck New York City",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers describe the terrorist attacks: planes crashed into the World Trade Center in New York City, the Pentagon in Arlington, Virginia, and a field in Pennsylvania."
+    },
+    {
+      "id": "q116",
+      "type": "single_choice",
+      "prompt": "Which of these is a U.S. military conflict after the September 11, 2001 attacks?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Korean War",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The War in Afghanistan",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The Vietnam War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Persian Gulf War",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: (Global) War on Terror, War in Afghanistan, or War in Iraq. The other three conflicts all took place before 2001."
+    },
+    {
+      "id": "q117",
+      "type": "single_choice",
+      "prompt": "Which of these is an American Indian tribe in the United States?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "Aztec",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Inca",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Cherokee",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Maya",
+          "value": 0
+        }
+      ],
+      "explanation": "The official list includes the Apache, Cherokee, Cheyenne, Choctaw, Lakota, Navajo, Seminole, Sioux and many more. The Aztec, Inca and Maya were civilizations in Mexico, Central America and South America."
+    },
+    {
+      "id": "q118",
+      "type": "single_choice",
+      "prompt": "Which of these is an example of an American innovation?",
+      "topic": "Recent American history",
+      "options": [
+        {
+          "id": "a",
+          "label": "The airplane",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The printing press",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Gunpowder",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The magnetic compass",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: light bulb, automobile, skyscrapers, airplane, assembly line, landing on the moon, or integrated circuit. The printing press came from Germany, and gunpowder and the compass from China."
+    },
+    {
+      "id": "q119",
+      "type": "single_choice",
+      "prompt": "What is the capital of the United States?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "Washington, D.C.",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "New York City",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Philadelphia",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Boston",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: Washington, D.C. New York City and Philadelphia both served as temporary capitals before the government moved to Washington in 1800."
+    },
+    {
+      "id": "q120",
+      "type": "single_choice",
+      "prompt": "Where is the Statue of Liberty?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "Washington, D.C.",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Boston Harbor",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "New York Harbor, on Liberty Island",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "San Francisco Bay",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: New York (Harbor) or Liberty Island; New Jersey, near New York City, and on the Hudson are also accepted. The statue was a gift from France, dedicated in 1886."
+    },
+    {
+      "id": "q121",
+      "type": "single_choice",
+      "prompt": "Why does the flag have 13 stripes?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "They represent the 13 original colonies",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "They stand for the first 13 amendments",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "They honor 13 early presidents",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "They mark 13 battles of the Revolution",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: because there were 13 original colonies, or because the stripes represent the original colonies."
+    },
+    {
+      "id": "q122",
+      "type": "single_choice",
+      "prompt": "Why does the flag have 50 stars?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "They honor the signers of the Declaration",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "There is one star for each state",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "They mark 50 years of independence",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "There were 50 original colonies",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: one star for each state, each star represents a state, or because there are 50 states. The 50-star flag has been used since Hawaii became a state in 1959."
+    },
+    {
+      "id": "q123",
+      "type": "single_choice",
+      "prompt": "What is the name of the national anthem?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "“America the Beautiful”",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "“My Country, ’Tis of Thee”",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "“The Star-Spangled Banner”",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "“God Bless America”",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: The Star-Spangled Banner, written by Francis Scott Key in 1814 and made the national anthem in 1931. The other songs are patriotic but not the anthem."
+    },
+    {
+      "id": "q124",
+      "type": "single_choice",
+      "prompt": "The nation's first motto was “E Pluribus Unum.” What does that mean?",
+      "topic": "Symbols",
+      "options": [
+        {
+          "id": "a",
+          "label": "Out of many, one",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "In God we trust",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Liberty and justice for all",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "One nation under God",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: out of many, one, or we all become one. “In God We Trust” became the official national motto in 1956."
+    },
+    {
+      "id": "q125",
+      "type": "single_choice",
+      "prompt": "What is Independence Day?",
+      "topic": "Holidays",
+      "options": [
+        {
+          "id": "a",
+          "label": "A holiday to celebrate U.S. independence from Britain",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "A holiday marking the end of the Civil War",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A day to honor soldiers who died in service",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A celebration of the Constitution's signing",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: a holiday to celebrate U.S. independence (from Britain), or the country's birthday, on July 4. Memorial Day honors fallen soldiers and Constitution Day is September 17."
+    },
+    {
+      "id": "q126",
+      "type": "single_choice",
+      "prompt": "Which of these is a national U.S. holiday?",
+      "topic": "Holidays",
+      "options": [
+        {
+          "id": "a",
+          "label": "Juneteenth",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Halloween",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Valentine's Day",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "St. Patrick's Day",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: New Year's Day, Martin Luther King, Jr. Day, Presidents Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving Day and Christmas Day."
+    },
+    {
+      "id": "q127",
+      "type": "single_choice",
+      "prompt": "What is Memorial Day?",
+      "topic": "Holidays",
+      "options": [
+        {
+          "id": "a",
+          "label": "A holiday to honor everyone who has served",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A holiday to honor soldiers who died in military service",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "A celebration of the first Thanksgiving",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A celebration of independence",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answer: a holiday to honor soldiers who died in military service. Honoring everyone who has served, living or dead, is the purpose of Veterans Day."
+    },
+    {
+      "id": "q128",
+      "type": "single_choice",
+      "prompt": "What is Veterans Day?",
+      "topic": "Holidays",
+      "options": [
+        {
+          "id": "a",
+          "label": "A holiday to honor people who have served in the U.S. military",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "A holiday only for soldiers who died in service",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A celebration of the end of the Civil War",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A celebration of the Constitution",
+          "value": 0
+        }
+      ],
+      "explanation": "Official answers: a holiday to honor people in the (U.S.) military, or people who have served. Memorial Day is the holiday specifically for those who died in service."
+    }
+  ]
+}

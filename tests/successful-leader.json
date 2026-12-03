@@ -1,0 +1,304 @@
+{
+  "slug": "successful-leader",
+  "title": "Leadership Quiz",
+  "description": "This leadership quiz finds your leadership style by how you balance results against people and control against letting go.",
+  "url": "https://ioquiz.com/tests/successful-leader",
+  "category": "Career & Work",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original leadership-balance statements",
+    "url": "https://www.apa.org/topics/leadership",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All thirty-six statements are original to ioquiz. The two-axis framing is a reflection device, not a reproduction of a published leadership inventory."
+  },
+  "howToScore": "Each statement belongs to one axis. Reverse-keyed items are flipped. Each axis score is the mean of its items, rescaled to 0-100 between its two ends.",
+  "scoring": {
+    "kind": "likert_axes",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "axes": [
+      {
+        "id": "task_people",
+        "label": "Focus",
+        "lowLabel": "Task first",
+        "highLabel": "People first",
+        "lowCode": "T",
+        "highCode": "P"
+      },
+      {
+        "id": "control_empower",
+        "label": "Control",
+        "lowLabel": "Keeps control",
+        "highLabel": "Empowers",
+        "lowCode": "C",
+        "highCode": "E"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I check how a decision will land with the team before I announce it.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I notice when someone is quiet because they are not convinced.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I adjust a target when it is clearly hurting the team.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I spend time on the relationship before asking for a favor.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I would rather lose an argument than damage a working relationship.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I make room in a meeting for how people are actually doing.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I would rather hit the target and repair the relationship afterwards.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I keep a meeting on the agenda even when the room is uncomfortable.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I judge a decision by the result, not by how it was received.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "I can disappoint someone if the work requires it.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "I find personal check-ins at work mostly inefficient.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "I would trade a little morale for a clearly better outcome.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "s13",
+      "type": "likert",
+      "prompt": "I give someone a goal and let them choose the method.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s14",
+      "type": "likert",
+      "prompt": "I would rather review the outcome than every step.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s15",
+      "type": "likert",
+      "prompt": "I am comfortable with someone doing it differently from how I would.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s16",
+      "type": "likert",
+      "prompt": "I share information early, even before it is tidy.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s17",
+      "type": "likert",
+      "prompt": "I let a decision sit with the person closest to the work.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s18",
+      "type": "likert",
+      "prompt": "I treat a mistake as a cost of someone learning.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "s19",
+      "type": "likert",
+      "prompt": "I check the work before it goes out.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "s20",
+      "type": "likert",
+      "prompt": "I would rather do it myself than explain it twice.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "s21",
+      "type": "likert",
+      "prompt": "I keep the important decisions in a small group.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "s22",
+      "type": "likert",
+      "prompt": "I want to know the details before I sign off.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "s23",
+      "type": "likert",
+      "prompt": "I find delegation slower than doing it myself.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "s24",
+      "type": "likert",
+      "prompt": "I prefer a clear chain of approval.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "sl25",
+      "type": "likert",
+      "prompt": "I ask how someone is doing before I ask what they delivered.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "sl26",
+      "type": "likert",
+      "prompt": "I keep the conversation on output rather than how people feel.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "sl27",
+      "type": "likert",
+      "prompt": "I would rather slow a project than lose someone good.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "sl28",
+      "type": "likert",
+      "prompt": "A team that is unhappy but delivering is still delivering.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "sl29",
+      "type": "likert",
+      "prompt": "I make sure the quiet people in a room get heard.",
+      "dimension": "task_people",
+      "reverse": false
+    },
+    {
+      "id": "sl30",
+      "type": "likert",
+      "prompt": "I treat a personal problem at work as outside my job.",
+      "dimension": "task_people",
+      "reverse": true
+    },
+    {
+      "id": "sl31",
+      "type": "likert",
+      "prompt": "I explain the reason behind a decision and let people apply it their way.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "sl32",
+      "type": "likert",
+      "prompt": "I would rather approve each decision than find out later.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "sl33",
+      "type": "likert",
+      "prompt": "I would rather be surprised by a good result than control every step.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "sl34",
+      "type": "likert",
+      "prompt": "I want to see the work in progress, not just the finished version.",
+      "dimension": "control_empower",
+      "reverse": true
+    },
+    {
+      "id": "sl35",
+      "type": "likert",
+      "prompt": "I let people make a call I would have made differently.",
+      "dimension": "control_empower",
+      "reverse": false
+    },
+    {
+      "id": "sl36",
+      "type": "likert",
+      "prompt": "I keep the important conversations to myself.",
+      "dimension": "control_empower",
+      "reverse": true
+    }
+  ]
+}

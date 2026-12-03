@@ -1,0 +1,1105 @@
+{
+  "slug": "general-knowledge",
+  "title": "General Knowledge Quiz",
+  "description": "This general knowledge quiz tests what you know across science, history, language and culture, with answers that catch the one you almost know.",
+  "url": "https://ioquiz.com/tests/general-knowledge",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "What is the chemical symbol for gold?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ag",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Au",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Gd",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Go",
+          "value": 0
+        }
+      ],
+      "explanation": "Au comes from aurum, the Latin name for gold. Ag is silver (argentum), which is the trap for anyone who remembers that the two soft metals have similar symbols."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Which ocean is the largest by area?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "c",
+          "label": "Pacific",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Atlantic",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Indian",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Southern",
+          "value": 0
+        }
+      ],
+      "explanation": "The Pacific covers about 165 million square kilometres, more than every other ocean combined. The Atlantic is second at roughly 106 million, so the two are not close."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Who wrote Pride and Prejudice?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "b",
+          "label": "Jane Austen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "George Eliot",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Charlotte Brontë",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Virginia Woolf",
+          "value": 0
+        }
+      ],
+      "explanation": "Austen published Pride and Prejudice in 1813. Charlotte Brontë wrote Jane Eyre, George Eliot wrote Middlemarch and Virginia Woolf wrote Mrs Dalloway, so all three distractors are real novelists of the same shelf."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "What is the capital of Australia?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sydney",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Melbourne",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Perth",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Canberra",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Canberra was purpose-built as a compromise between Sydney and Melbourne, both of which wanted the capital. It took over from Melbourne in 1927, which is why the two largest cities are the tempting answers."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "How many bones are in the adult human body?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "b",
+          "label": "206",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "186",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "232",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "270",
+          "value": 0
+        }
+      ],
+      "explanation": "Adults have 206 bones, but babies are born with roughly 270 and many fuse during growth. Both nearby numbers are plausible because the count genuinely changes with age."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "What does HTTP stand for?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "b",
+          "label": "High Transfer Text Process",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "HyperText Transfer Protocol",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "HyperText Transmission Path",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Host Transfer Protocol",
+          "value": 0
+        }
+      ],
+      "explanation": "HTTP is HyperText Transfer Protocol. The middle option reorders the same three words, which is why it reads correctly at a glance and is the most common wrong answer."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Which gas do plants take in for photosynthesis?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oxygen",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Nitrogen",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Carbon dioxide",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Hydrogen",
+          "value": 0
+        }
+      ],
+      "explanation": "Photosynthesis consumes carbon dioxide and water and releases oxygen, the reverse of respiration. Oxygen is the answer people reach for because it is what plants produce, which is exactly why it is the distractor."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "In which year did the Berlin Wall fall?",
+      "topic": "History and society",
+      "options": [
+        {
+          "id": "b",
+          "label": "1989",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1991",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1993",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "1987",
+          "value": 0
+        }
+      ],
+      "explanation": "The Wall opened on 9 November 1989. 1991 is when the Soviet Union dissolved, so it is a real date attached to the wrong event rather than a random year."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What is the largest organ of the human body?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "b",
+          "label": "The lungs",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The liver",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The skin",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The brain",
+          "value": 0
+        }
+      ],
+      "explanation": "The skin is the largest organ by weight and by surface area, roughly 1.5 to 2 square meters in an adult. The liver is the largest internal organ, which is where that answer comes from."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Raphael",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Leonardo da Vinci",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Michelangelo",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Donatello",
+          "value": 0
+        }
+      ],
+      "explanation": "Michelangelo painted the Sistine ceiling between 1508 and 1512. Raphael was working in the same building at the same time, which makes him the plausible wrong answer rather than an obviously unrelated name."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "Which element has the chemical symbol Fe?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fluorine",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Iron",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Iridium",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Fermium",
+          "value": 0
+        }
+      ],
+      "explanation": "Fe is the symbol for iron, taken from the Latin ferrum, the same Latin-root pattern as Au for gold from aurum. Fluorine is the most common wrong pick because its own symbol is F and Fe looks like a two-letter extension of it, but fluorine is a pale reactive halogen gas with nothing to do with iron."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "Who wrote the novel Nineteen Eighty-Four?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "d",
+          "label": "Arthur C. Clarke",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Aldous Huxley",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "George Orwell",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "H. G. Wells",
+          "value": 0
+        }
+      ],
+      "explanation": "George Orwell, the pen name of Eric Blair, published Nineteen Eighty-Four in 1949. Aldous Huxley is the strongest distractor because Brave New World is the other famous English dystopia and the two are routinely paired on the same reading list; Wells and Clarke wrote science fiction of a different kind."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Mount Everest lies on the border between Nepal and which other country?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "India",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Bhutan",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Pakistan",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "China",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The summit of Mount Everest sits on the border between Nepal and the Tibet Autonomous Region of China, so China is the second country. India is the usual wrong answer because Everest is so strongly associated with the Himalayan subcontinent and with the British surveys conducted from India in the nineteenth century."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "How many chambers does the human heart have?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Three",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Five",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Two",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Four",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The human heart has four chambers: two upper atria and two lower ventricles. Three is the tempting answer because amphibians have a three-chambered heart and the count is often half-remembered, while two belongs to fish; mammals and birds consistently have four."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "What is the SI unit of force?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Joule",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watt",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Pascal",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Newton",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The newton is the SI derived unit of force, defined from mass times acceleration. The joule is the most common wrong pick because it is the SI unit of energy and work, which is taught alongside force in the same lessons; the watt measures power and the pascal measures pressure."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "In which year did Christopher Columbus first reach the Americas?",
+      "topic": "History and society",
+      "options": [
+        {
+          "id": "a",
+          "label": "1492",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "1485",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1519",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1607",
+          "value": 0
+        }
+      ],
+      "explanation": "Columbus made landfall in the Caribbean in 1492 while sailing under the Spanish crown. 1519 is the strongest distractor because it is the year Hernan Cortes landed in Mexico and Ferdinand Magellan set out to circumnavigate the globe; 1607 is the founding of Jamestown, the first permanent English settlement."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "Which composer wrote The Four Seasons?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "d",
+          "label": "Joseph Haydn",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Johann Sebastian Bach",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Wolfgang Amadeus Mozart",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Antonio Vivaldi",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Antonio Vivaldi composed The Four Seasons, a set of four violin concertos published in 1725, each prefaced by a sonnet. Bach is the tempting answer because he is the other towering Baroque composer people associate with intricate counterpoint, but these particular concertos are Vivaldi's, not his."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What is the chemical formula of a water molecule?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "CO2",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "H2O",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "NaCl",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "H2O2",
+          "value": 0
+        }
+      ],
+      "explanation": "A water molecule is H2O: two hydrogen atoms bonded to a single oxygen atom. H2O2 is the trap because it contains exactly the same two elements and is hydrogen peroxide, a bleach and disinfectant, not water; CO2 is carbon dioxide and NaCl is ordinary table salt."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Which planet has by far the most extensive ring system?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Jupiter",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Uranus",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Saturn",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Neptune",
+          "value": 0
+        }
+      ],
+      "explanation": "Saturn's rings are the largest and brightest in the Solar System, built mostly from countless particles of water ice and rock. Jupiter is the most common wrong pick because it is the biggest planet and people assume the biggest planet must have the biggest rings, but its own rings are thin and faint."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "Who wrote the novel Moby-Dick?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nathaniel Hawthorne",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Herman Melville",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Mark Twain",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Henry James",
+          "value": 0
+        }
+      ],
+      "explanation": "Herman Melville published Moby-Dick in 1851, a whaling voyage narrated by Ishmael. Mark Twain is the tempting answer because he is the other canonical nineteenth-century American writer strongly linked to boats and rivers through Huckleberry Finn, but that is a Mississippi raft story, not a whaling novel."
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "Which country has the most time zones, counting its overseas territories?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "France",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Russia",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "United States",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "China",
+          "value": 0
+        }
+      ],
+      "explanation": "France spans the most time zones once its overseas territories in the Pacific, Caribbean and Indian Ocean are counted, edging past Russia's eleven contiguous zones. China uses a single official zone despite its width, and the United States counts fewer than either."
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "Which river flows through the Grand Canyon?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Colorado",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Rio Grande",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Columbia",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Hudson",
+          "value": 0
+        }
+      ],
+      "explanation": "The Colorado River carved the Grand Canyon over millions of years. The Rio Grande is a southwestern river but forms the Texas-Mexico border; the Columbia drains the Pacific Northwest; the Hudson is in New York and never reaches the canyon country."
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "Who composed the Ninth Symphony that includes the Ode to Joy?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mozart",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Beethoven",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Bach",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Brahms",
+          "value": 0
+        }
+      ],
+      "explanation": "Beethoven's Ninth Symphony, premiered in 1824, sets Schiller's Ode to Joy in its final movement. Mozart, Bach and Brahms all wrote symphonies, but none attached a choral setting of that poem, and Bach wrote no symphonies in this sense at all."
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "What is the currency of Japan?",
+      "topic": "History and society",
+      "options": [
+        {
+          "id": "a",
+          "label": "Won",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Yuan",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Yen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Ringgit",
+          "value": 0
+        }
+      ],
+      "explanation": "The yen is Japan's currency. Won is used in Korea, yuan in China, and ringgit in Malaysia; the three distractors are all East or Southeast Asian currencies, which is why the question tests recall rather than elimination by region."
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "In which city is the Alhambra palace?",
+      "topic": "History and society",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seville",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Granada",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Córdoba",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Madrid",
+          "value": 0
+        }
+      ],
+      "explanation": "The Alhambra stands on a hill above Granada, the last stronghold of the Nasrid dynasty. Seville has the Alcazar and Cordoba the Mezquita, both famous Moorish buildings, which makes them the strongest traps; Madrid was not a Nasrid capital."
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "Which of these novels was written by Charles Dickens?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Middlemarch",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Great Expectations",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Jane Eyre",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Wuthering Heights",
+          "value": 0
+        }
+      ],
+      "explanation": "Great Expectations was serialised by Charles Dickens in 1860 and 1861. Middlemarch is George Eliot, Jane Eyre is Charlotte Bronte, and Wuthering Heights is Emily Bronte; all four are Victorian novels, so the author rather than the period decides it."
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "What is the smallest country in the world by area?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Monaco",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Vatican City",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "San Marino",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Liechtenstein",
+          "value": 0
+        }
+      ],
+      "explanation": "Vatican City covers under half a square kilometre, making it the smallest sovereign state. Monaco is the second smallest at about two square kilometres, while San Marino and Liechtenstein are larger again; Monaco is the near miss most people choose."
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "Which planet has the Great Red Spot?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mars",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Jupiter",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Saturn",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Neptune",
+          "value": 0
+        }
+      ],
+      "explanation": "The Great Red Spot is a storm in Jupiter's atmosphere that has been observed for centuries. Saturn has banded clouds but no comparable permanent spot; Mars is known for Olympus Mons and its iron-rich color, not for a giant storm."
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "What does the abbreviation UN stand for?",
+      "topic": "History and society",
+      "options": [
+        {
+          "id": "a",
+          "label": "United Nations",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Universal Network",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Union of Nations",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "United Network",
+          "value": 0
+        }
+      ],
+      "explanation": "UN stands for United Nations, the organization founded in 1945 to succeed the League of Nations. 'United Network' and 'Union of Nations' are plausible-sounding inventions; the real expansion is the one that appears in the organization's own charter."
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "Which language has the most native speakers worldwide?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "English",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Spanish",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Mandarin Chinese",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Hindi",
+          "value": 0
+        }
+      ],
+      "explanation": "Mandarin Chinese has the largest number of native speakers. English has more total speakers once second-language use is counted, which is the usual source of confusion; Spanish and Hindi follow Mandarin in the native-speaker ranking."
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "Who painted The Starry Night?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Claude Monet",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Vincent van Gogh",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Paul Cézanne",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Pierre-Auguste Renoir",
+          "value": 0
+        }
+      ],
+      "explanation": "Vincent van Gogh painted The Starry Night in 1889 while at the asylum in Saint-Remy. Monet, Cezanne and Renoir are fellow painters of the same era, but their best-known works are water lilies, still lifes and portraits rather than this swirling night sky."
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "Which ocean lies between Africa and Australia?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Atlantic",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Pacific",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Indian",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Arctic",
+          "value": 0
+        }
+      ],
+      "explanation": "The Indian Ocean lies between Africa to the west and Australia to the east. The Atlantic separates Africa from the Americas, the Pacific sits on Australia's eastern side, and the Arctic is around the North Pole; only one ocean fits both coasts."
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "What is the highest mountain in Africa?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mount Kenya",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Kilimanjaro",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Mount Stanley",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Ras Dashen",
+          "value": 0
+        }
+      ],
+      "explanation": "Kilimanjaro in Tanzania rises to about 5,895 meters and is Africa's highest peak. Mount Kenya is the second highest on the continent, Mount Stanley lies in the Rwenzori range, and Ras Dashen is the highest point in Ethiopia."
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "Which gas makes up most of the Sun?",
+      "topic": "Science and technology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oxygen",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Hydrogen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Helium",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Nitrogen",
+          "value": 0
+        }
+      ],
+      "explanation": "Hydrogen makes up roughly three quarters of the Sun's mass and is the fuel for its fusion; helium is most of the remainder. Oxygen and nitrogen are trace components in the Sun, though they dominate Earth's atmosphere, which is the intuition the distractors exploit."
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "Who wrote The Divine Comedy?",
+      "topic": "Arts and literature",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dante Alighieri",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Petrarch",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Boccaccio",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Virgil",
+          "value": 0
+        }
+      ],
+      "explanation": "Dante Alighieri wrote The Divine Comedy in the early fourteenth century, in Italian rather than Latin. Virgil appears as the poet's guide through Hell and Purgatory, which makes him the most tempting wrong answer; Petrarch and Boccaccio were later Italian writers."
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "Which is the largest desert in the world?",
+      "topic": "Geography",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sahara",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Gobi",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Antarctic Desert",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Arabian",
+          "value": 0
+        }
+      ],
+      "explanation": "A desert is defined by low precipitation, not by heat, so the Antarctic Desert is the world's largest at around 14 million square kilometres. The Sahara is the largest hot desert, and the Gobi and Arabian are smaller than either."
+    }
+  ]
+}

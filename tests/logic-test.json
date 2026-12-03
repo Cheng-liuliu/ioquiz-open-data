@@ -1,0 +1,1105 @@
+{
+  "slug": "logic-test",
+  "title": "Logic Test",
+  "description": "This logic test checks your reasoning with deduction puzzles and sequences where the obvious answer is usually the wrong one.",
+  "url": "https://ioquiz.com/tests/logic-test",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "All Bloops are Razzies. All Razzies are Lazzies. Therefore:",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "c",
+          "label": "Some Lazzies are not Razzies",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "All Lazzies are Bloops",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "All Bloops are Lazzies",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Nothing can be concluded",
+          "value": 0
+        }
+      ],
+      "explanation": "Every Bloop is a Razzie and every Razzie is a Lazzie, so every Bloop is a Lazzie. The converse does not follow: Lazzies can exist that are not Razzies, and nothing here says otherwise."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "What comes next: 2, 6, 18, 54, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "108",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "216",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "162",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "144",
+          "value": 0
+        }
+      ],
+      "explanation": "Each term is multiplied by 3: 2, 6, 18, 54, 162. The distractor 108 comes from adding 54 to itself, which fits the first steps but breaks the pattern."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much is the ball?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "b",
+          "label": "$0.05",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "$0.15",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "$0.10",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "$0.01",
+          "value": 0
+        }
+      ],
+      "explanation": "If the ball costs 5 cents, the bat costs $1.05 and the total is $1.10. The intuitive answer of 10 cents gives a total of $1.20. The question is solved by setting up ball + (ball + 1.00) = 1.10."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Five machines take five minutes to make five widgets. How long do one hundred machines take to make one hundred widgets?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "b",
+          "label": "100 minutes",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "20 minutes",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "5 minutes",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "1 minute",
+          "value": 0
+        }
+      ],
+      "explanation": "Each machine makes one widget in five minutes, so a hundred machines make a hundred widgets in the same five minutes. The intuitive scaling to 100 minutes treats the machines as a queue rather than as parallel workers."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "If it rains, the ground is wet. The ground is not wet. Therefore:",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "It did not rain",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "It may have rained",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Nothing follows",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It will rain later",
+          "value": 0
+        }
+      ],
+      "explanation": "This is modus tollens: if rain implies wet ground, and the ground is not wet, then it did not rain. The invalid form would be denying the antecedent, which is what 'it may have rained' assumes."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Some A are B. All B are C. Which statement must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "b",
+          "label": "All A are C",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Some A are C",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Some C are not A",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "No A are C",
+          "value": 0
+        }
+      ],
+      "explanation": "Some A are B, and all B are C, so those particular A are C. 'All A are C' does not follow, because the A that are not B are unconstrained."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "What comes next: 1, 1, 2, 3, 5, 8, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "11",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "13",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "15",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "16",
+          "value": 0
+        }
+      ],
+      "explanation": "Each term is the sum of the two before it: 5 + 8 = 13. The Fibonacci sequence is the most over-learned pattern in quiz writing, which is why 11 and 15 are offered as plausible near-misses."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Which one does not belong: square, triangle, circle, rectangle?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "Square",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Triangle",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Circle",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Rectangle",
+          "value": 0
+        }
+      ],
+      "explanation": "The circle is the only shape with no straight sides and no corners; the other three are polygons defined by edges. A weaker version of this item would accept 'triangle' on the grounds of having three sides, which is why the explanation matters."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "All Zorks are Morks. No Morks are Norks. Can a Zork be a Nork?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "d",
+          "label": "Cannot be determined",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Yes, always",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Sometimes",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "No, never",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Every Zork is a Mork, and no Mork is a Nork, so no Zork can be a Nork. The two categories are disjoint by definition, which makes 'sometimes' impossible rather than merely unlikely."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Three workers build three walls in three days. How long do nine workers take to build nine walls?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "9 days",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "3 days",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1 day",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "27 days",
+          "value": 0
+        }
+      ],
+      "explanation": "Three workers build three walls in three days, so each worker builds one wall in three days. Nine workers therefore build nine walls in three days. The answer scales with the workers, not with the walls."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "What comes next: 3, 6, 11, 18, 27, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "38",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "36",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "37",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "40",
+          "value": 0
+        }
+      ],
+      "explanation": "Take the successive differences: 6 − 3 = 3, 11 − 6 = 5, 18 − 11 = 7, 27 − 18 = 9. They are consecutive odd numbers, so the next difference is 11 and 27 + 11 = 38. The distractor 36 comes from adding 9 again instead of increasing the step, treating the sequence as a constant jump."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "What comes next: 1, 4, 9, 16, 25, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "49",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "36",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "34",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "30",
+          "value": 0
+        }
+      ],
+      "explanation": "The terms are perfect squares: 1², 2², 3², 4², 5², so the sixth term is 6² = 36. The tempting 49 is 7², which skips one step. Reading the differences (3, 5, 7, 9) confirms the same answer, since the next difference is 11 and 25 + 11 = 36 by either route."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "A plant flowers only if it gets enough light. This plant did not flower. What follows?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "c",
+          "label": "It will flower later",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "It got enough light",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Nothing follows about the light",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "It did not get enough light",
+          "value": 0
+        }
+      ],
+      "explanation": "'Flowers only if enough light' means flowering implies enough light, so light is a necessary condition, not a sufficient one. Not flowering therefore tells us nothing about the light: the plant may have had plenty and failed for another reason. Concluding 'it did not get enough light' is denying the antecedent, the invalid form; valid modus tollens would run the other way."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "In a room of 30 people, 18 drink tea, 15 drink coffee, and 5 drink neither. How many drink both?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "c",
+          "label": "8",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "3",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "5",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "10",
+          "value": 0
+        }
+      ],
+      "explanation": "Adding the three groups counts people who drink both twice: 18 + 15 + 5 = 38, which is 8 more than the 30 people present, so 8 drink both. Check the partition: 10 tea only, 7 coffee only, 8 both and 5 neither sum to 30. Taking the 5 who drink neither or halving a number are the common shortcuts."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "All Flims are Glims. Some Blobs are not Glims. Which statement must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "All Blobs are Flims",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Some Flims are not Blobs",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "No Blobs are Flims",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Some Blobs are not Flims",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "All Flims are Glims means the Flims sit entirely inside the Glims. A Blob that is outside the Glims cannot be inside the Flims either, so the Blobs known to be non-Glims are also non-Flims. 'No Blobs are Flims' overstates this, because only some Blobs are known to be outside the Glims; the rest are unconstrained."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "A patch of lily pads doubles in size every day. It fully covers a pond on day 48. On which day was the pond half covered?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "Day 12",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Day 47",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Day 46",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Day 24",
+          "value": 0
+        }
+      ],
+      "explanation": "Because the patch doubles each day, the day before it is full it must have been exactly half the size, so the answer is day 47. Going backwards one step halves the coverage. The intuitive answer 24 halves the number of days instead, which ignores that the growth is exponential rather than linear and would only fit constant daily growth."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "Exactly one of boxes A, B and C holds a prize. Two clues are given and exactly one clue is true: (1) The prize is in box B. (2) The prize is not in box A. Where is the prize?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "d",
+          "label": "It cannot be determined",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Box A",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Box B",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Box C",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Test each possible location. If the prize is in A, clue 1 is false and clue 2 is false, giving zero true clues. If it is in B, clue 1 is true and clue 2 is true, giving two true clues. If it is in C, clue 1 is false and clue 2 is true, giving exactly one. Only box C satisfies the condition."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "You overtake the runner in second place. What place are you in now?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "b",
+          "label": "Second",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "First",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Third",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Last",
+          "value": 0
+        }
+      ],
+      "explanation": "Overtaking the runner in second place puts you into the position they held, so you are now second; the leader is still ahead of you. The intuitive answer 'first' comes from treating overtaking anyone as taking the lead, but you only passed the person in second. Third would be the result of being overtaken, not overtaking."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Which number does not belong: 8, 27, 64, 100?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "8",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "27",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "64",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "100",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "8 = 2³, 27 = 3³ and 64 = 4³ are perfect cubes of consecutive integers, while 100 = 10² is a perfect square but not a cube, so 100 is the odd one out. Note that 64 is also a square (8²), so being a square does not separate the group; only the cube property gives a clean three-to-one split."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "If the alarm is set, the light is on. If the door is locked, the alarm is set. The light is off. Which must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "d",
+          "label": "Nothing can be concluded",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The door is locked",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The alarm is set",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The door is not locked",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Chain two contrapositives. 'Light is off' combined with 'alarm set implies light on' gives the alarm is not set. Then 'door locked implies alarm set' gives the door is not locked. So a definite conclusion does follow, the alarm is not set, and both 'the door is locked' and 'the alarm is set' are ruled out."
+    },
+    {
+      "id": "l21",
+      "type": "single_choice",
+      "prompt": "All pens are tools. Some tools are red. Which conclusion must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "All red things are pens",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Nothing certain about pens and red",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Some pens are red",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "No pens are red",
+          "value": 0
+        }
+      ],
+      "explanation": "Both premises share only the middle term 'tools'. The red tools need not be pens, and the pens need not be red, so nothing certain connects the two. 'Some pens are red' is possible but not forced; 'All red things are pens' reverses the second premise and claims far more than it gives."
+    },
+    {
+      "id": "l22",
+      "type": "single_choice",
+      "prompt": "Continue the series 3, 9, 27, 81:",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "324",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "243",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "162",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "216",
+          "value": 0
+        }
+      ],
+      "explanation": "Each term is three times the one before it: 3, 9, 27, 81, so the next is 81 times 3, which is 243. The option 162 doubles instead of tripling, and 324 multiplies by four; both keep the right kind of growth but the wrong step."
+    },
+    {
+      "id": "l23",
+      "type": "single_choice",
+      "prompt": "A snail climbs 3 m each day and slips 2 m each night in a 10 m well. On which day does it get out?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "Day 10",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Day 9",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Day 7",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Day 8",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The snail gains one net meter per full day and night. After seven nights it sits at 7 m, so on day 8 it climbs 3 m to 10 m and is out before it can slip back. Day 10 assumes a full meter per day with no final climb; Day 9 adds one unnecessary slip."
+    },
+    {
+      "id": "l24",
+      "type": "single_choice",
+      "prompt": "No reptiles have fur. All snakes are reptiles. Which must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing can be concluded",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Some snakes have fur",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "No snakes have fur",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Some furry animals are reptiles",
+          "value": 0
+        }
+      ],
+      "explanation": "Every snake is a reptile and no reptile has fur, so no snake can have fur. 'Nothing can be concluded' misses that both premises run through 'reptiles', 'Some snakes have fur' contradicts them, and 'Some furry animals are reptiles' contradicts the first premise."
+    },
+    {
+      "id": "l25",
+      "type": "single_choice",
+      "prompt": "Which number does not belong: 2, 3, 5, 7, 9?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "5",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "7",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "9",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "2",
+          "value": 0
+        }
+      ],
+      "explanation": "2, 3, 5 and 7 are prime; 9 is 3 times 3 and so is the odd one out. The option 2 is a deliberate trap because it is the only even number, but evenness is not the property that breaks the set: 2 is still prime."
+    },
+    {
+      "id": "l26",
+      "type": "single_choice",
+      "prompt": "What comes next: 20, 19, 17, 14, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "10",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "11",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "12",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "13",
+          "value": 0
+        }
+      ],
+      "explanation": "The gaps grow by one each step: minus 1, minus 2, minus 3, so the next subtraction is 4 and 14 minus 4 is 10. The answer 11 comes from subtracting 3 a second time, and 12 from subtracting 2; both repeat a step instead of extending the pattern."
+    },
+    {
+      "id": "l27",
+      "type": "single_choice",
+      "prompt": "Five people each shake hands once with every other person. How many handshakes?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "20",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "15",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "5",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "10",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Each handshake joins a pair, so the count is the number of pairs among five people: 5 times 4 divided by 2, which is 10. The option 20 is 5 times 4 and counts every handshake twice, once from each end; 5 counts only the first person's partners."
+    },
+    {
+      "id": "l28",
+      "type": "single_choice",
+      "prompt": "At 3:15, what is the angle between the hour and minute hands?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "7.5 degrees",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "0 degrees",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "30 degrees",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "15 degrees",
+          "value": 0
+        }
+      ],
+      "explanation": "At 3:15 the minute hand is on the 3, which is 90 degrees from 12. The hour hand has moved a quarter of the way from 3 to 4, or 7.5 degrees past 90, so the gap is 7.5 degrees. Zero assumes the hour hand stays frozen on the numeral."
+    },
+    {
+      "id": "l29",
+      "type": "single_choice",
+      "prompt": "No cats like water. Some pets like water. Which must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "No pets are cats",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Some cats like water",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Some pets are not cats",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "All pets are cats",
+          "value": 0
+        }
+      ],
+      "explanation": "Cats never like water, but some pets do. Those water-loving pets therefore cannot be cats, so 'Some pets are not cats' must be true. 'No pets are cats' is stronger than the premises allow, and 'Some cats like water' directly contradicts the first premise."
+    },
+    {
+      "id": "l30",
+      "type": "single_choice",
+      "prompt": "Continue the sequence 4, 6, 9, 13, 18:",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "24",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "22",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "23",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "25",
+          "value": 0
+        }
+      ],
+      "explanation": "The increments rise by one: plus 2, plus 3, plus 4, plus 5, so the next is plus 6 and 18 plus 6 is 24. The answer 23 comes from adding 5 twice, and 22 from adding 4; both keep a constant step where the sequence changes it."
+    },
+    {
+      "id": "l31",
+      "type": "single_choice",
+      "prompt": "A farmer has 17 sheep. All but 9 run away. How many are left?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "17",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "0",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "9",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "8",
+          "value": 0
+        }
+      ],
+      "explanation": "'All but 9 run away' means exactly 9 stayed, so the answer is 9 with no arithmetic needed. The option 8 is the classic misread of the phrase as a subtraction, 17 minus 9, and 17 is what you get by ignoring the words 'all but' entirely."
+    },
+    {
+      "id": "l32",
+      "type": "single_choice",
+      "prompt": "If A is taller than B and B is taller than C, which must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing can be concluded",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A is taller than C",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "C is taller than A",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A and C are the same height",
+          "value": 0
+        }
+      ],
+      "explanation": "Taller-than is transitive: if A exceeds B and B exceeds C, then A exceeds C. 'Nothing can be concluded' throws away that ordering, 'C is taller than A' reverses it, and equal heights would require a premise saying the differences cancel."
+    },
+    {
+      "id": "l33",
+      "type": "single_choice",
+      "prompt": "Two fathers and two sons share three apples, and each gets a whole one. How?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "One person does not eat",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The apples are cut in half",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "One apple is shared",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "They are a grandfather, a father and a son",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Three people can be two fathers and two sons when one of them is both: a grandfather, his son, and his grandson. The father is counted twice, once as a son and once as a father. Cutting or sharing apples changes the puzzle instead of resolving it."
+    },
+    {
+      "id": "l34",
+      "type": "single_choice",
+      "prompt": "What comes next in the series A, C, F, J, ?",
+      "topic": "Number and letter series",
+      "options": [
+        {
+          "id": "a",
+          "label": "L",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "O",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "N",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "P",
+          "value": 0
+        }
+      ],
+      "explanation": "The steps forward grow by one letter: A to C is 2, C to F is 3, F to J is 4, so the next step is 5 and J plus 5 is O. The option N adds 4 again, and P adds 6; both miss the growing step that defines the series."
+    },
+    {
+      "id": "l35",
+      "type": "single_choice",
+      "prompt": "A book has pages numbered 1 to 100. How many digits are printed?",
+      "topic": "Word problems and traps",
+      "options": [
+        {
+          "id": "a",
+          "label": "200",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "191",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "192",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "189",
+          "value": 0
+        }
+      ],
+      "explanation": "Pages 1 to 9 use 9 digits, pages 10 to 99 use 90 times 2, or 180, and page 100 adds 3 more, giving 192. The option 200 treats all hundred pages as two-digit numbers; 191 forgets that 100 contributes a third digit."
+    },
+    {
+      "id": "l36",
+      "type": "single_choice",
+      "prompt": "Some students are athletes. All athletes train daily. Which must be true?",
+      "topic": "Syllogisms and deduction",
+      "options": [
+        {
+          "id": "a",
+          "label": "No students train daily",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "All athletes are students",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Some students train daily",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "All students train daily",
+          "value": 0
+        }
+      ],
+      "explanation": "Some students are athletes, and every athlete trains daily, so those particular students train daily. 'All students train daily' spreads the claim to everyone, and 'All athletes are students' reverses the first premise; neither is guaranteed by what we were told."
+    }
+  ]
+}

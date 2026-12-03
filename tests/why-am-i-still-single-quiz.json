@@ -1,0 +1,350 @@
+{
+  "slug": "why-am-i-still-single-quiz",
+  "title": "Why Am I Still Single? Quiz",
+  "description": "This why am I still single quiz finds which of six common reasons fits you best, from high standards to bad timing.",
+  "url": "https://ioquiz.com/tests/why-am-i-still-single-quiz",
+  "category": "Love & Relationships",
+  "itemCount": 12,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Six common reasons for being single",
+    "license": "Original items",
+    "note": "The six reasons follow themes that recur in published surveys and relationship research. All situations and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "high_standards",
+        "label": "High Standards"
+      },
+      {
+        "id": "guarded_heart",
+        "label": "Guarded Heart"
+      },
+      {
+        "id": "out_of_the_pool",
+        "label": "Out of the Pool"
+      },
+      {
+        "id": "old_wounds",
+        "label": "Old Wounds"
+      },
+      {
+        "id": "bad_timing",
+        "label": "Bad Timing"
+      },
+      {
+        "id": "self_doubt",
+        "label": "Self-Doubt"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "type": "single_choice",
+      "prompt": "Someone you like texts you first. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wonder what they could possibly see in me.",
+          "value": 1,
+          "dimension": "self_doubt"
+        },
+        {
+          "id": "b",
+          "label": "Feel a flutter, then pull back and keep it light.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        },
+        {
+          "id": "c",
+          "label": "Realize I have not met anyone new in months, so this is rare.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "type": "single_choice",
+      "prompt": "After a good first date, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find reasons to cancel the second one.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        },
+        {
+          "id": "b",
+          "label": "Notice three things on my mental checklist that were missing.",
+          "value": 1,
+          "dimension": "high_standards"
+        },
+        {
+          "id": "c",
+          "label": "Compare how it felt to how my last relationship began.",
+          "value": 1,
+          "dimension": "old_wounds"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "type": "single_choice",
+      "prompt": "Your friends ask why you are single. You say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "I am busy with work and life. The right time will come.",
+          "value": 1,
+          "dimension": "bad_timing"
+        },
+        {
+          "id": "b",
+          "label": "I do not really meet people, apart from at work and with friends.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        },
+        {
+          "id": "c",
+          "label": "I know what I want, and I have not met it yet.",
+          "value": 1,
+          "dimension": "high_standards"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "type": "single_choice",
+      "prompt": "A friend sets you up with someone kind and funny. You think:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kind and funny is great, but it is not quite what I picture.",
+          "value": 1,
+          "dimension": "high_standards"
+        },
+        {
+          "id": "b",
+          "label": "They will probably find me boring once they know me.",
+          "value": 1,
+          "dimension": "self_doubt"
+        },
+        {
+          "id": "c",
+          "label": "Not now. I have too much on to start anything.",
+          "value": 1,
+          "dimension": "bad_timing"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "type": "single_choice",
+      "prompt": "When you think about your last relationship ending, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Know I put work first and it slid.",
+          "value": 1,
+          "dimension": "bad_timing"
+        },
+        {
+          "id": "b",
+          "label": "Still wonder what was wrong with me.",
+          "value": 1,
+          "dimension": "self_doubt"
+        },
+        {
+          "id": "c",
+          "label": "Realize I have not really let go. Some of it still hurts.",
+          "value": 1,
+          "dimension": "old_wounds"
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "type": "single_choice",
+      "prompt": "Your weekends are mostly:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Home, or with the same group of friends. I rarely go to new places.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        },
+        {
+          "id": "b",
+          "label": "Full of projects, family and plans, with little free room.",
+          "value": 1,
+          "dimension": "bad_timing"
+        },
+        {
+          "id": "c",
+          "label": "Full of things I do alone, and I like it that way.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "type": "single_choice",
+      "prompt": "Someone says they want to get serious with you. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Brace for the way things went wrong last time.",
+          "value": 1,
+          "dimension": "old_wounds"
+        },
+        {
+          "id": "b",
+          "label": "Check them against my list before I decide.",
+          "value": 1,
+          "dimension": "high_standards"
+        },
+        {
+          "id": "c",
+          "label": "Think it is a bad moment for me.",
+          "value": 1,
+          "dimension": "bad_timing"
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "type": "single_choice",
+      "prompt": "When someone gets close to you, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hide the parts of me I think they will not like.",
+          "value": 1,
+          "dimension": "self_doubt"
+        },
+        {
+          "id": "b",
+          "label": "Wait for the other shoe to drop.",
+          "value": 1,
+          "dimension": "old_wounds"
+        },
+        {
+          "id": "c",
+          "label": "Keep them at arm's length, just in case.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "type": "single_choice",
+      "prompt": "Dating apps feel like:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Too exposing. I would rather keep my private life private.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        },
+        {
+          "id": "b",
+          "label": "One more thing on my to-do list.",
+          "value": 1,
+          "dimension": "bad_timing"
+        },
+        {
+          "id": "c",
+          "label": "Something I downloaded and never really used.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "type": "single_choice",
+      "prompt": "Your last few months of dating have been:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A string of dates that reminded me of someone from before.",
+          "value": 1,
+          "dimension": "old_wounds"
+        },
+        {
+          "id": "b",
+          "label": "What dating? I have hardly been on any.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        },
+        {
+          "id": "c",
+          "label": "A series of disappointments that made me doubt myself.",
+          "value": 1,
+          "dimension": "self_doubt"
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "type": "single_choice",
+      "prompt": "You are most likely to end a connection because:",
+      "options": [
+        {
+          "id": "a",
+          "label": "They did not meet a standard I care about.",
+          "value": 1,
+          "dimension": "high_standards"
+        },
+        {
+          "id": "b",
+          "label": "It got too close, too fast.",
+          "value": 1,
+          "dimension": "guarded_heart"
+        },
+        {
+          "id": "c",
+          "label": "I assume they will lose interest, so I leave first.",
+          "value": 1,
+          "dimension": "self_doubt"
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "type": "single_choice",
+      "prompt": "If a great match walked into your life tomorrow, what would get in the way?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I would probably never cross paths with them.",
+          "value": 1,
+          "dimension": "out_of_the_pool"
+        },
+        {
+          "id": "b",
+          "label": "My old hurt would show up before they did.",
+          "value": 1,
+          "dimension": "old_wounds"
+        },
+        {
+          "id": "c",
+          "label": "I would probably find a dealbreaker.",
+          "value": 1,
+          "dimension": "high_standards"
+        }
+      ]
+    }
+  ]
+}

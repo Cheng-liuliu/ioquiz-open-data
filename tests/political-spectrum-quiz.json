@@ -1,0 +1,304 @@
+{
+  "slug": "political-spectrum-quiz",
+  "title": "Political Spectrum Test",
+  "description": "This political spectrum test places you on an economic and a social axis to show your exact position on a four-quadrant chart.",
+  "url": "https://ioquiz.com/tests/political-spectrum-quiz",
+  "category": "Politics & Values",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original statements on a two-axis political model",
+    "license": "Site original content",
+    "note": "All 36 statements are original, written for this site and balanced six to six per axis. The two-axis framework is long-established in political psychology; no items from any other political quiz or survey are used."
+  },
+  "howToScore": "Each statement belongs to one axis. Reverse-keyed items are flipped. Each axis score is the mean of its items, rescaled to 0-100 between its two ends.",
+  "scoring": {
+    "kind": "likert_axes",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly agree"
+    ],
+    "scaleHint": "How much do you agree with this statement?",
+    "axes": [
+      {
+        "id": "economic",
+        "label": "Economic",
+        "lowLabel": "Left",
+        "highLabel": "Right",
+        "lowCode": "left",
+        "highCode": "right"
+      },
+      {
+        "id": "social",
+        "label": "Social",
+        "lowLabel": "Libertarian",
+        "highLabel": "Authoritarian",
+        "lowCode": "libertarian",
+        "highCode": "authoritarian"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "The government should make sure everyone has health coverage.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "What consenting adults do in private is none of the government's business.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "Lower taxes help ordinary families more than new government programs do.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "Police should have more power to keep neighborhoods safe, even at some cost to privacy.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "A legal wage floor should rise substantially.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "Society works best when people follow shared traditions and moral standards.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "Businesses should face fewer regulations so they can grow and hire.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "Free speech should be protected even when the views expressed are offensive.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "Very large corporations have too much power and need tighter rules.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "In a national crisis, decisive leadership matters more than lengthy debate.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "Free markets usually set fairer prices than the government could.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "Government surveillance of citizens is a bigger danger than the crimes it is meant to stop.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "High earners should pay a larger share of their income in taxes than they do now.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "Recreational drug use should stay illegal.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "Private companies usually run services more efficiently than government agencies.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "People should be free to live by their own values, even if most of their neighbors disagree.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "e9",
+      "type": "likert",
+      "prompt": "Utilities such as water and electricity should be publicly owned.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "Children should be raised to respect authority before they learn to question it.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e10",
+      "type": "likert",
+      "prompt": "People who earn more through their own work should keep most of what they earn.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "Prison sentences in the United States are generally too harsh.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "e11",
+      "type": "likert",
+      "prompt": "Tuition at public colleges should be paid for by taxes rather than by students.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "The government should be able to monitor online messages to prevent terrorism.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "e12",
+      "type": "likert",
+      "prompt": "Unions often do more harm than good to the businesses and workers they cover.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "A healthy democracy needs citizens who regularly challenge those in power.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "ps25",
+      "type": "likert",
+      "prompt": "Government spending should shrink even if some services get smaller.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "ps26",
+      "type": "likert",
+      "prompt": "Housing should be treated as a right rather than a market.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "ps27",
+      "type": "likert",
+      "prompt": "People should be free to keep more of what they earn.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "ps28",
+      "type": "likert",
+      "prompt": "The gap between rich and poor is a problem the government should fix.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "ps29",
+      "type": "likert",
+      "prompt": "A business that fails should be allowed to fail.",
+      "dimension": "economic",
+      "reverse": false
+    },
+    {
+      "id": "ps30",
+      "type": "likert",
+      "prompt": "Public services should be funded properly even if taxes rise.",
+      "dimension": "economic",
+      "reverse": true
+    },
+    {
+      "id": "ps31",
+      "type": "likert",
+      "prompt": "Communities are safer when rules are enforced firmly.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "ps32",
+      "type": "likert",
+      "prompt": "Adults should be allowed to make bad choices with their own lives.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "ps33",
+      "type": "likert",
+      "prompt": "Some ideas are too dangerous to be given a public platform.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "ps34",
+      "type": "likert",
+      "prompt": "Protest is a legitimate response to a government that ignores people.",
+      "dimension": "social",
+      "reverse": true
+    },
+    {
+      "id": "ps35",
+      "type": "likert",
+      "prompt": "Tradition gives a society something worth protecting.",
+      "dimension": "social",
+      "reverse": false
+    },
+    {
+      "id": "ps36",
+      "type": "likert",
+      "prompt": "Religious or moral codes should not shape laws that bind everyone.",
+      "dimension": "social",
+      "reverse": true
+    }
+  ]
+}

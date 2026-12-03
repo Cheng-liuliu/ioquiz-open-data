@@ -1,0 +1,306 @@
+{
+  "slug": "narcissist-test",
+  "title": "Narcissist Test",
+  "description": "This narcissist test measures how many narcissistic traits you have and whether they look grandiose, entitled or fragile.",
+  "url": "https://ioquiz.com/tests/narcissist-test",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on the NPI, HSNS and PNI constructs",
+    "license": "Items are original ioquiz text",
+    "note": "The three factors follow the published structure of grandiose and vulnerable narcissism. All items are original, written by ioquiz, and none is copied from the NPI, HSNS or PNI."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe you?",
+    "dimensions": [
+      {
+        "id": "grandiose",
+        "label": "Grandiose confidence",
+        "lowLabel": "Modest",
+        "highLabel": "Larger than life"
+      },
+      {
+        "id": "entitled",
+        "label": "Entitlement and exploitation",
+        "lowLabel": "Fair-minded",
+        "highLabel": "Takes what is owed"
+      },
+      {
+        "id": "vulnerable",
+        "label": "Fragile self-esteem",
+        "lowLabel": "Steady",
+        "highLabel": "Easily wounded"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "g1",
+      "type": "likert",
+      "prompt": "I know I am more talented than most of the people around me.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "I deserve special treatment because of who I am.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v1",
+      "type": "likert",
+      "prompt": "Criticism stays with me for days, even when it was mild.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g2",
+      "type": "likert",
+      "prompt": "I would rather stay out of the spotlight than be admired.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I think my needs are no more important than anyone else's.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v2",
+      "type": "likert",
+      "prompt": "I can take criticism without it changing how I feel about myself.",
+      "dimension": "vulnerable",
+      "reverse": true
+    },
+    {
+      "id": "g3",
+      "type": "likert",
+      "prompt": "I like being the center of attention when I am in a group.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I get angry when people do not give me the respect I am owed.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v3",
+      "type": "likert",
+      "prompt": "I feel ashamed when I think others can see my flaws.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g4",
+      "type": "likert",
+      "prompt": "I do not think I am any better than the average person.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "I feel uneasy when I take advantage of someone, even a little.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v4",
+      "type": "likert",
+      "prompt": "I feel comfortable with who I am, whether or not anyone notices.",
+      "dimension": "vulnerable",
+      "reverse": true
+    },
+    {
+      "id": "g5",
+      "type": "likert",
+      "prompt": "I am a natural leader, and people should follow my lead.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I will bend the truth if it gets me what I want.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v5",
+      "type": "likert",
+      "prompt": "I keep my real self hidden because I worry people would not accept it.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g6",
+      "type": "likert",
+      "prompt": "I feel embarrassed when people praise me too much.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I enjoy helping people when I get nothing in return.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v6",
+      "type": "likert",
+      "prompt": "I am glad when people around me do well, even if I am not recognized.",
+      "dimension": "vulnerable",
+      "reverse": true
+    },
+    {
+      "id": "g7",
+      "type": "likert",
+      "prompt": "I find it easy to impress people when I want to.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I am good at getting people to do things for me.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v7",
+      "type": "likert",
+      "prompt": "I feel resentful when others get recognition I think I earned.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g8",
+      "type": "likert",
+      "prompt": "I am happy to let someone else take charge.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "I can easily put myself in another person's shoes.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v8",
+      "type": "likert",
+      "prompt": "I shrug off an insult quickly and move on.",
+      "dimension": "vulnerable",
+      "reverse": true
+    },
+    {
+      "id": "g9",
+      "type": "likert",
+      "prompt": "I often picture myself being famous or admired for something great.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e9",
+      "type": "likert",
+      "prompt": "Rules matter less for someone like me than for other people.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v9",
+      "type": "likert",
+      "prompt": "I need other people's approval to feel good about myself.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g10",
+      "type": "likert",
+      "prompt": "Attention from other people does not matter much to me.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e10",
+      "type": "likert",
+      "prompt": "I admit it quickly when I am wrong.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v10",
+      "type": "likert",
+      "prompt": "I rarely compare myself with other people.",
+      "dimension": "vulnerable",
+      "reverse": true
+    },
+    {
+      "id": "g11",
+      "type": "likert",
+      "prompt": "I enjoy showing off my looks or my achievements.",
+      "dimension": "grandiose",
+      "reverse": false
+    },
+    {
+      "id": "e11",
+      "type": "likert",
+      "prompt": "When I am criticized, I usually decide the other person is the problem.",
+      "dimension": "entitled",
+      "reverse": false
+    },
+    {
+      "id": "v11",
+      "type": "likert",
+      "prompt": "I often feel misunderstood, as if others do not see my true value.",
+      "dimension": "vulnerable",
+      "reverse": false
+    },
+    {
+      "id": "g12",
+      "type": "likert",
+      "prompt": "I see my successes as partly luck and partly other people's help.",
+      "dimension": "grandiose",
+      "reverse": true
+    },
+    {
+      "id": "e12",
+      "type": "likert",
+      "prompt": "I do not expect to be treated differently from anyone else.",
+      "dimension": "entitled",
+      "reverse": true
+    },
+    {
+      "id": "v12",
+      "type": "likert",
+      "prompt": "I stay calm when someone disagrees with me in public.",
+      "dimension": "vulnerable",
+      "reverse": true
+    }
+  ]
+}

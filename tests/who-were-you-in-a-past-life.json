@@ -1,0 +1,554 @@
+{
+  "slug": "who-were-you-in-a-past-life",
+  "title": "Who Were You in a Past Life?",
+  "description": "This past life quiz finds who you were in a past life among eight roles, from Warrior to Merchant.",
+  "url": "https://ioquiz.com/tests/who-were-you-in-a-past-life",
+  "category": "Fun Quizzes",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Eight past-life roles",
+    "license": "Original items",
+    "note": "The eight roles are broad, long-standing categories of work and temperament. All questions and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "warrior",
+        "label": "The Warrior"
+      },
+      {
+        "id": "healer",
+        "label": "The Healer"
+      },
+      {
+        "id": "scholar",
+        "label": "The Scholar"
+      },
+      {
+        "id": "explorer",
+        "label": "The Explorer"
+      },
+      {
+        "id": "artisan",
+        "label": "The Artisan"
+      },
+      {
+        "id": "ruler",
+        "label": "The Ruler"
+      },
+      {
+        "id": "mystic",
+        "label": "The Mystic"
+      },
+      {
+        "id": "merchant",
+        "label": "The Merchant"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "single_choice",
+      "prompt": "You have a free day with nothing planned. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spend it reading, or looking something up until it is dark.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "b",
+          "label": "Go for a hard workout or a run, and enjoy being worn out.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "c",
+          "label": "Sit somewhere quiet, light a candle and let my thoughts settle.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "d",
+          "label": "Check in on someone who has had a hard week.",
+          "value": 1,
+          "dimension": "healer"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "single_choice",
+      "prompt": "On a group trip, you naturally become:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The one who makes the decisions and keeps everyone on schedule.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "b",
+          "label": "The one who finds the hidden alley or the best viewpoint.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "c",
+          "label": "The one who carries the heavy bags and watches out for everyone.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "d",
+          "label": "The one who finds the best deal and haggles over a souvenir.",
+          "value": 1,
+          "dimension": "merchant"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "single_choice",
+      "prompt": "A stranger shouts for help on the street. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kneel to check whether they are hurt, and call for help.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "b",
+          "label": "Take charge and tell people what to do.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "c",
+          "label": "Scan the street to work out what happened before anyone moves.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "d",
+          "label": "Rush in to protect them.",
+          "value": 1,
+          "dimension": "warrior"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "single_choice",
+      "prompt": "Which museum room would you stay in longest?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Trade routes, old coins and maps.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "b",
+          "label": "Crowns, palaces and portraits of old rulers.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "c",
+          "label": "Manuscripts and early scientific instruments.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "d",
+          "label": "Temples, sacred objects and carved ritual masks.",
+          "value": 1,
+          "dimension": "mystic"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "single_choice",
+      "prompt": "Your best skill is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Getting people to follow a plan.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "b",
+          "label": "Spotting value and striking a good bargain.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "c",
+          "label": "Understanding how things work.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "d",
+          "label": "Finding my way in unfamiliar places.",
+          "value": 1,
+          "dimension": "explorer"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "single_choice",
+      "prompt": "Which tool would you most like to own?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A sturdy pair of boots and a good pocket knife.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "b",
+          "label": "A set of fine hand tools that fit my grip.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "c",
+          "label": "A big map of everything I am responsible for.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "d",
+          "label": "A library card and a quiet desk.",
+          "value": 1,
+          "dimension": "scholar"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "single_choice",
+      "prompt": "A good day's work feels like:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hard, physical and finished before sunset.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "b",
+          "label": "Calm and meaningful, even if nobody noticed.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "c",
+          "label": "Making something I can hold in my hands.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "d",
+          "label": "A busy day full of deals and conversations.",
+          "value": 1,
+          "dimension": "merchant"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "type": "single_choice",
+      "prompt": "Which long trip would you choose?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A one-way ticket and no plan.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "b",
+          "label": "A tour of old libraries and universities.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "c",
+          "label": "A tough trek that tests my limits.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "d",
+          "label": "A pilgrimage, or a stay in a monastery.",
+          "value": 1,
+          "dimension": "mystic"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "type": "single_choice",
+      "prompt": "Your home would have:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maps, souvenirs and a packed bag by the door.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "b",
+          "label": "A workbench with half-finished projects.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "c",
+          "label": "Candles, incense and a shelf of meaningful objects.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "d",
+          "label": "A big table where everyone gathers and decisions get made.",
+          "value": 1,
+          "dimension": "ruler"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "single_choice",
+      "prompt": "People compliment you on your:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Eye for detail and steady hands.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "b",
+          "label": "Charm and sense of what people want.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "c",
+          "label": "Gentle touch and good listening.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "d",
+          "label": "Courage and endurance.",
+          "value": 1,
+          "dimension": "warrior"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "single_choice",
+      "prompt": "When you are stressed, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look after somebody else, which calms me.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "b",
+          "label": "Read up on the problem until I understand it.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "c",
+          "label": "Make a list and take charge of the plan.",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "d",
+          "label": "Work with my hands, cooking, fixing or making something.",
+          "value": 1,
+          "dimension": "artisan"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "single_choice",
+      "prompt": "A smell that makes you happy is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A busy market, with spices, leather and coffee.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "b",
+          "label": "Incense and candle smoke.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "c",
+          "label": "Sea air and rain on a tent.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "d",
+          "label": "Sawdust, fresh bread or hot metal.",
+          "value": 1,
+          "dimension": "artisan"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "single_choice",
+      "prompt": "When a friend asks you for help, it is usually to:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fix, build or make something.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "b",
+          "label": "Talk through a problem, or feel better.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "c",
+          "label": "Find something they need at a fair price.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "d",
+          "label": "Explain something they do not understand.",
+          "value": 1,
+          "dimension": "scholar"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "single_choice",
+      "prompt": "Which feeling do you chase?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Awe, standing under a night sky or in a silent church.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "b",
+          "label": "The rush of pushing through something hard.",
+          "value": 1,
+          "dimension": "warrior"
+        },
+        {
+          "id": "c",
+          "label": "The quiet pleasure of helping someone get better.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "d",
+          "label": "The thrill of a place nobody I know has seen.",
+          "value": 1,
+          "dimension": "explorer"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "single_choice",
+      "prompt": "In a crisis, other people see you as:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The calm presence who seems to know what is going on.",
+          "value": 1,
+          "dimension": "mystic"
+        },
+        {
+          "id": "b",
+          "label": "The one they want standing next to them.",
+          "value": 1,
+          "dimension": "healer"
+        },
+        {
+          "id": "c",
+          "label": "The one who finds a way to get what is needed.",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "d",
+          "label": "The one in charge.",
+          "value": 1,
+          "dimension": "ruler"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "single_choice",
+      "prompt": "Which hobby fits you best?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reading history or learning a language.",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "b",
+          "label": "Hiking, travel or exploring an unfamiliar neighborhood.",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "c",
+          "label": "Woodwork, pottery, knitting or baking.",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "d",
+          "label": "Gardening, cooking for others or volunteering.",
+          "value": 1,
+          "dimension": "healer"
+        }
+      ]
+    }
+  ]
+}

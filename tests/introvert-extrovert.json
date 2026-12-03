@@ -1,0 +1,313 @@
+{
+  "slug": "introvert-extrovert",
+  "title": "Introvert or Extrovert Test",
+  "description": "This introvert or extrovert test measures where your energy comes from and places you on the axis, ambiverts included.",
+  "url": "https://ioquiz.com/tests/introvert-extrovert",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; the added statements are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source. Original items were not replaced."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Introverted",
+    "highLabel": "Extraverted",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "I get energy from being around other people.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I think better when I talk a problem through out loud.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I will start a conversation with someone I have never met.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "A long stretch of social time leaves me energized rather than drained.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "On a free evening I would rather be with people than on my own.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I speak up early in a meeting rather than waiting.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "I need quiet time alone to recover from a busy day.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "I prefer small groups to large ones.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "Phone calls tire me out more than messages.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I rehearse what I am going to say before I say it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "Being interrupted mid-thought is genuinely uncomfortable for me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "I notice when I have not had any time by myself.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I find it easy to keep several conversations going at once.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "r7",
+      "type": "likert",
+      "prompt": "I leave a party earlier than I planned because I have had enough.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ipip_introvert-extrovert_0_plus",
+      "type": "likert",
+      "prompt": "I love large parties.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:1"
+      }
+    },
+    {
+      "id": "ipip_introvert-extrovert_0_minus",
+      "type": "likert",
+      "prompt": "I prefer to be alone.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:m1"
+      }
+    },
+    {
+      "id": "ipip_introvert-extrovert_1_plus",
+      "type": "likert",
+      "prompt": "I talk to a lot of different people at parties.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:2"
+      }
+    },
+    {
+      "id": "ipip_introvert-extrovert_1_minus",
+      "type": "likert",
+      "prompt": "I avoid crowds.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E2:m2"
+      }
+    },
+    {
+      "id": "ipip_introvert-extrovert_2_plus",
+      "type": "likert",
+      "prompt": "I take control of things.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:3"
+      }
+    },
+    {
+      "id": "ipip_introvert-extrovert_2_minus",
+      "type": "likert",
+      "prompt": "I avoid contacts with others.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:m1"
+      }
+    },
+    {
+      "id": "ie21",
+      "type": "likert",
+      "prompt": "I look forward to events where I will meet new people.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie22",
+      "type": "likert",
+      "prompt": "A day with no conversation is a good day for me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie23",
+      "type": "likert",
+      "prompt": "Talking through an idea helps me know what I think.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie24",
+      "type": "likert",
+      "prompt": "I leave events early even when I am enjoying them.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie25",
+      "type": "likert",
+      "prompt": "I would rather call than message when something matters.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie26",
+      "type": "likert",
+      "prompt": "I prefer written messages because they give me time to think.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie27",
+      "type": "likert",
+      "prompt": "I feel restless after a day with no contact with anyone.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie28",
+      "type": "likert",
+      "prompt": "I need a quiet hour before I can enjoy company.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie29",
+      "type": "likert",
+      "prompt": "I am usually one of the last to leave a gathering.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie30",
+      "type": "likert",
+      "prompt": "Group conversations often move too fast for me to join.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie31",
+      "type": "likert",
+      "prompt": "I enjoy being the person who introduces people to each other.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie32",
+      "type": "likert",
+      "prompt": "I would rather work alone than on a team.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie33",
+      "type": "likert",
+      "prompt": "A room full of strangers is interesting rather than exhausting.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie34",
+      "type": "likert",
+      "prompt": "I find small talk harder than silence.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ie35",
+      "type": "likert",
+      "prompt": "Saying a plan aloud is how I find the holes in it.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "ie36",
+      "type": "likert",
+      "prompt": "I plan recovery time after a social weekend.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

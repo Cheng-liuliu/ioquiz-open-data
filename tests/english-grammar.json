@@ -1,0 +1,1105 @@
+{
+  "slug": "english-grammar",
+  "title": "English Grammar Test",
+  "description": "This English grammar test checks the rules native speakers break most often in writing, with an explanation for every answer.",
+  "url": "https://ioquiz.com/tests/english-grammar",
+  "category": "Language & Words",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "She ___ to the gym every morning before work.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "d",
+          "label": "gone",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "go",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "going",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "goes",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Third person singular takes -s in the present simple: she goes. The bare form 'go' is the error that appears when the subject is separated from the verb by a phrase, which is exactly what 'every morning before work' does here."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "If I ___ known, I would have called you.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "have",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "would have",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "had",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "has",
+          "value": 0
+        }
+      ],
+      "explanation": "This is a third conditional: if + past perfect, then would have + past participle. 'If I have known' fails because the condition is counterfactual and refers to the past, which requires the past perfect."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Neither of the answers ___ correct.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "b",
+          "label": "is",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "were",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "are",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "be",
+          "value": 0
+        }
+      ],
+      "explanation": "Neither is singular, so the verb is 'is'. The plural 'answers' immediately before the gap pulls people toward 'are', which is why this item exists: the verb agrees with the subject, not with the nearest noun."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "The report ___ by the manager before the meeting.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "was written",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "was wrote",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "has wrote",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "wrote",
+          "value": 0
+        }
+      ],
+      "explanation": "The passive is formed with was + past participle: was written. 'Was wrote' mixes the auxiliary with the past simple, and 'has wrote' uses the wrong participle, which should be written."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "I have worked here ___ 2019.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "b",
+          "label": "since",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "for",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "from",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "during",
+          "value": 0
+        }
+      ],
+      "explanation": "Since marks a starting point in time and pairs with a perfect tense: I have worked here since 2019. For marks a duration, so 'for 2019' would mean the whole year rather than the period from then until now."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "He is the person ___ helped me on the first day.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "b",
+          "label": "who",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "which",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "whom",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "whose",
+          "value": 0
+        }
+      ],
+      "explanation": "Who is the subject of 'helped me', so the subject form is required. Whom would be correct if the person were the object, as in 'the person whom I met'. Which cannot refer to a person in standard usage."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "There ___ fewer people than we expected.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "was",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "is",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "were",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "has been",
+          "value": 0
+        }
+      ],
+      "explanation": "In the existential construction 'there were fewer people', the verb agrees with the following noun phrase, which is plural. This is the same agreement rule as item 3 applied in a different structure."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "She said she ___ finish by noon.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "will",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "would",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "has",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "would have",
+          "value": 0
+        }
+      ],
+      "explanation": "Reported speech shifts the tense back: 'I will finish' becomes 'she said she would finish'. 'Would have' would mean she did not finish, which changes the meaning rather than reporting it."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "There is ___ time than we thought.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "d",
+          "label": "few",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "fewer",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "lesser",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "less",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Time is uncountable here, so the comparative is less, not fewer. Fewer is reserved for countable plurals. 'Lesser' exists but means lower in importance, as in 'a lesser offense'."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "I look forward to ___ from you.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "hear",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "be hearing",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "hearing",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "heard",
+          "value": 0
+        }
+      ],
+      "explanation": "'Look forward to' ends in a preposition, so it takes a gerund rather than an infinitive: looking forward to hearing. The same pattern appears in 'used to walking' and 'object to being told'."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "If I ___ you, I would apologize immediately.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "am",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "was",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "will be",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "were",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "For a condition that is contrary to fact, English uses the irrealis 'were' with every subject: 'if I were you, I would...'. The tempting 'was' is the ordinary past form and is common in informal speech, but it is not the form used in formal written English for an unreal condition. 'Am' would turn the clause into a real present fact rather than a hypothetical one."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "I need ___ honest answer, not a polite excuse.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "a",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "a few",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "an",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "some",
+          "value": 0
+        }
+      ],
+      "explanation": "'Honest' begins with a vowel sound because the h is silent, so the correct indefinite article is 'an'. Choosing 'a' is the error that comes from judging by the spelling rather than the pronunciation. 'A few' and 'some' require a plural or an uncountable noun, so neither can precede the singular countable noun 'answer'."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "I ___ her two days ago.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "c",
+          "label": "see",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "have seen",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "saw",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "had seen",
+          "value": 0
+        }
+      ],
+      "explanation": "A finished past time expression such as 'two days ago' requires the past simple, so 'saw' is correct. 'Have seen' is the present perfect, which cannot be combined with a definite finished time; 'see' is present tense and clashes with the past adverbial. 'Had seen' would need a later past event to be relative to, and none is given."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "The number of applicants ___ risen sharply this year.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "have",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "were",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "are",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "has",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The head of the subject is the singular noun 'number', so the auxiliary is 'has', not 'have'. 'Have' is the trap because the plural 'applicants' sits immediately before the verb. Note that 'a number of applicants' would take a plural verb, since there the plural noun is the effective subject; the definite article changes the agreement."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "Whether we go depends ___ the weather.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "c",
+          "label": "from",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "on",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "of",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "in",
+          "value": 0
+        }
+      ],
+      "explanation": "'Depend' takes the fixed preposition 'on' (or the more formal 'upon'): it depends on the weather. 'Depends of' and 'depends from' are direct translations from Romance-language equivalents and are not English. The preposition here is part of the verb's complement, so it cannot be swapped by reasoning about the meaning of the noun that follows."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "The woman ___ laptop was stolen reported it to the police.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "who",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "which",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "who's",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "whose",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'Whose' is the possessive relative pronoun, used for people as well as things: the woman whose laptop was stolen. 'Who' cannot show possession and 'which' does not refer to a person here. 'Who's' is a contraction of 'who is' or 'who has', not a possessive, so it would leave the clause without a grammatical subject."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "There isn't ___ milk left in the fridge.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "d",
+          "label": "much",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "a few",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "several",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "many",
+          "value": 0
+        }
+      ],
+      "explanation": "'Milk' is uncountable, so in a negative sentence the quantifier is 'much'. 'Many', 'a few' and 'several' all modify countable plural nouns; 'many' is the most tempting because it is the direct countable counterpart of much. This is the same mass-versus-count distinction that governs less and fewer, applied to a negative rather than a comparative."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "The second exam was ___ than the first.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "more easier",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "easier",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "easiest",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "more easy",
+          "value": 0
+        }
+      ],
+      "explanation": "Short adjectives such as 'easy' form the comparative with the suffix -er: easier, not 'more easy'. 'More easier' is a double comparative, marking the comparison twice, and 'easiest' is the superlative form, which cannot be used with 'than'. The word 'than' is the signal that a comparative, not a superlative, is required."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "I ___ live near the coast, but I moved inland years ago.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "am used to",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "used to",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "use to",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "was used to",
+          "value": 0
+        }
+      ],
+      "explanation": "'Used to' plus an infinitive describes a past habit or state that no longer holds, which matches 'but I moved inland years ago'. 'Be used to' is a different construction meaning 'be accustomed to' and must be followed by a gerund, as in 'I am used to living', so it cannot take the bare 'live' here. 'Use to' without the -d is simply a spelling error."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "If it ___ tomorrow, we will cancel the trip.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "will rain",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "rains",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "rained",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "would rain",
+          "value": 0
+        }
+      ],
+      "explanation": "In the first conditional a real future condition uses the present simple in the if-clause and 'will' plus an infinitive in the main clause: if it rains, we will cancel. Putting 'will' into the if-clause is the most common error. 'Rained' and 'would rain' belong to hypothetical or counterfactual conditionals and would need 'would cancel' in the main clause."
+    },
+    {
+      "id": "gm21",
+      "type": "single_choice",
+      "prompt": "By the time we arrived, the film ___.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "has started",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "starts",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "was starting",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "had started",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'By the time we arrived' fixes a point in the past, so the event that happened before it takes the past perfect: had started. 'Has started' is present perfect, 'starts' is present, and 'was starting' would place the two events at the same moment."
+    },
+    {
+      "id": "gm22",
+      "type": "single_choice",
+      "prompt": "She is one of the few people who ___ the answer.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "know",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "knows",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "knowing",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "is knowing",
+          "value": 0
+        }
+      ],
+      "explanation": "The relative pronoun 'who' refers to 'the few people', which is plural, so the verb is 'know'. 'Knows' agrees with the nearby singular 'one' and is the trap; 'knowing' and 'is knowing' cannot serve as the finite verb of the clause."
+    },
+    {
+      "id": "gm23",
+      "type": "single_choice",
+      "prompt": "I would rather you ___ tell anyone about this.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "didn't",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "don't",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "won't",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "haven't",
+          "value": 0
+        }
+      ],
+      "explanation": "'Would rather' followed by a person takes a past-form subjunctive, so 'didn't tell' is the standard choice. 'Don't' is present tense, 'won't' refers to future willingness, and 'haven't' would need a past participle after it."
+    },
+    {
+      "id": "gm24",
+      "type": "single_choice",
+      "prompt": "The less we say about it, the ___ it gets.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "worst",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "more bad",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "badly",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "worse",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The correlative pattern 'the less... the worse' requires a comparative in both halves. 'Worse' is the comparative of bad, 'worst' is the superlative, 'more bad' is non-standard, and 'badly' is an adverb rather than an adjective."
+    },
+    {
+      "id": "gm25",
+      "type": "single_choice",
+      "prompt": "He suggested that she ___ a second opinion.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "got",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "getting",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "get",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "gets",
+          "value": 0
+        }
+      ],
+      "explanation": "After 'suggested that', formal English uses the mandative subjunctive: the base form 'get', with no -s. 'Got' and 'gets' add tense or agreement that this construction suppresses, and 'getting' cannot be the finite verb."
+    },
+    {
+      "id": "gm26",
+      "type": "single_choice",
+      "prompt": "Hardly ___ the door when the phone rang.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "I had closed",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "I closed",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "did I close",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "had I closed",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "A negative adverb such as 'Hardly' at the start of a sentence triggers subject-auxiliary inversion, giving 'had I closed'. 'I had closed' keeps normal word order, while 'did I close' inverts but loses the past perfect needed for the earlier event."
+    },
+    {
+      "id": "gm27",
+      "type": "single_choice",
+      "prompt": "This is the restaurant ___ we first met.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "when",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "where",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "which",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "that",
+          "value": 0
+        }
+      ],
+      "explanation": "'Where' is the relative adverb for a place, and 'we first met' is already a complete clause, so no object pronoun is required. 'Which' and 'that' would need a preposition ('in which'), and 'when' refers to time rather than place."
+    },
+    {
+      "id": "gm28",
+      "type": "single_choice",
+      "prompt": "Each of the students ___ a workbook.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "were given",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "has",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "have",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "are having",
+          "value": 0
+        }
+      ],
+      "explanation": "'Each' is singular, so the verb is 'has'. 'Have' agrees with the plural noun 'students' sitting nearby, which is the trap; 'were given' and 'are having' are plural or progressive forms that cannot agree with a singular subject."
+    },
+    {
+      "id": "gm29",
+      "type": "single_choice",
+      "prompt": "She apologized ___ being late.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "for",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "of",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "about",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "to",
+          "value": 0
+        }
+      ],
+      "explanation": "The fixed collocation is 'apologized for' followed by a gerund. 'Of', 'about' and 'to' belong to other patterns such as accuse of, talk about and speak to; only 'for' follows this verb in standard English."
+    },
+    {
+      "id": "gm30",
+      "type": "single_choice",
+      "prompt": "The project will be finished ___ Friday.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "since",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "by",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "until",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "till",
+          "value": 0
+        }
+      ],
+      "explanation": "'By Friday' means no later than Friday, which fits a future completion. 'Since' needs a starting point together with a perfect tense, and 'until' or 'till' would say the work continues right up to Friday rather than finishing before it."
+    },
+    {
+      "id": "gm31",
+      "type": "single_choice",
+      "prompt": "I wish I ___ more time yesterday.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "had had",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "have had",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "had",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "would have",
+          "value": 0
+        }
+      ],
+      "explanation": "A wish about a past situation uses the past perfect: 'I wish I had had more time yesterday'. 'Had' alone is simple past, 'have had' is present perfect, and 'would have' belongs in the result clause of a conditional, not here."
+    },
+    {
+      "id": "gm32",
+      "type": "single_choice",
+      "prompt": "It is essential that he ___ present.",
+      "topic": "Conditionals and subjunctive",
+      "options": [
+        {
+          "id": "a",
+          "label": "being",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "be",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "is",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "will be",
+          "value": 0
+        }
+      ],
+      "explanation": "'It is essential that' takes the mandative subjunctive, so the bare form 'be' is correct. 'Is' is the indicative often heard in casual speech, while 'being' and 'will be' are forms this construction cannot take."
+    },
+    {
+      "id": "gm33",
+      "type": "single_choice",
+      "prompt": "The book, ___ covers were torn, was still readable.",
+      "topic": "Agreement and pronouns",
+      "options": [
+        {
+          "id": "a",
+          "label": "of which",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "whose",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "which",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "that",
+          "value": 0
+        }
+      ],
+      "explanation": "'Whose' is the possessive relative pronoun: the covers belong to the book. 'Of which the covers' would work only with different word order; 'which' and 'that' need a subject or object role, not a possessive one."
+    },
+    {
+      "id": "gm34",
+      "type": "single_choice",
+      "prompt": "We had better ___ now, before it gets dark.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "left",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "leave",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "to leave",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "leaving",
+          "value": 0
+        }
+      ],
+      "explanation": "'Had better' is followed by a bare infinitive, so 'leave' is the only grammatical option. 'To leave', 'left' and 'leaving' each add a form that the construction does not license, despite sounding close in everyday speech."
+    },
+    {
+      "id": "gm35",
+      "type": "single_choice",
+      "prompt": "She has been working here ___ three years.",
+      "topic": "Prepositions, articles and quantifiers",
+      "options": [
+        {
+          "id": "a",
+          "label": "from",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "for",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "since",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "during",
+          "value": 0
+        }
+      ],
+      "explanation": "'For' plus a length of time ('three years') pairs with the present perfect continuous. 'Since' needs a starting point rather than a duration, 'from' needs an end point, and 'during' names an interval instead of measuring one."
+    },
+    {
+      "id": "gm36",
+      "type": "single_choice",
+      "prompt": "No sooner ___ than the lights went out.",
+      "topic": "Verb forms and tense",
+      "options": [
+        {
+          "id": "a",
+          "label": "had he sat down",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "he had sat down",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "did he sit down",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "he sat down",
+          "value": 0
+        }
+      ],
+      "explanation": "'No sooner' at the start requires inversion and the past perfect for the earlier event: 'had he sat down'. 'He had sat down' keeps normal order, and 'did he sit down' inverts correctly but drops the past perfect the pattern needs."
+    }
+  ]
+}

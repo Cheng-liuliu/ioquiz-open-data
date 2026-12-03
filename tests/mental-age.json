@@ -1,0 +1,1213 @@
+{
+  "slug": "mental-age",
+  "title": "Mental Age Test",
+  "description": "This just-for-fun mental age test turns your everyday choices into an age and shows which parts of your life read younger or older.",
+  "url": "https://ioquiz.com/tests/mental-age",
+  "category": "Fun Quizzes",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original lifestyle items",
+    "license": "Site original content",
+    "note": "All 36 questions are original to ioquiz. The concept of mental age is historical (Binet and Simon, 1905) and is cited for context only; no items from any intelligence test are used."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "points"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "It is 11pm on a Friday. What are you actually doing?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "c",
+          "label": "Home with one or two people",
+          "value": 2
+        },
+        {
+          "id": "e",
+          "label": "Asleep, because tomorrow starts early",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "Home alone, happily",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Still out, and not sure where yet",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Out, but at a place I already know",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "A plan falls apart two hours before it starts. What is your first move?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "b",
+          "label": "Text three people and see what happens",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask the group what they want to do instead",
+          "value": 2
+        },
+        {
+          "id": "e",
+          "label": "Move the plan to a date that works",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "Enjoy the free evening",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Find something else to do immediately",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "You get an unexpected payment of about one week's pay. Where does it go?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "c",
+          "label": "Half saved, half spent",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Mostly into savings",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "A trip or a night out",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "The thing I have been putting off fixing",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "Something I have wanted for months",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "How do you feel about a quiet weekend with nothing scheduled?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "d",
+          "label": "Genuinely looking forward to it",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "I would fill it by Saturday morning",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Fine, as long as something happens",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "That sounds like a waste",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "It is already how I plan most weekends",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Your phone breaks and cannot be repaired for a day. How does that go?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "d",
+          "label": "Honestly, a decent break",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "I already have days like that on purpose",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "Annoying, but I would borrow one",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "I would use a laptop and carry on",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "I would not make it to lunch",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Someone disagrees with you in a group chat. What do you do?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "e",
+          "label": "Nothing, I keep most group chats on mute",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "Reply immediately",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Send a joke to defuse it",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Call them instead of typing",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Say my view once, then leave it",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "How does your week usually get planned?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "a",
+          "label": "It does not",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A few fixed things, the rest open",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "A rough idea in my head",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "A paper calendar I check every morning",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "A calendar app I actually look at",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Which sounds most like your ideal vacation?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "c",
+          "label": "A mix of sightseeing and lying down",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "A quiet place with good food",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Somewhere new, nothing booked",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "The same place I go every year",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "A city with friends and late nights",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What is your approach to sleep on a work night?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "a",
+          "label": "Whenever I get tired",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Roughly the same time most nights",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Late, and I regret it",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Consistent, and I protect it",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "Consistent, with a cutoff for screens",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "When you buy something over a hundred dollars, what do you usually do?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "d",
+          "label": "Wait a week to see if I still want it",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Check one review and go",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Research it properly, then buy once",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "Decide in the store",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Compare options for a few days",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "You get home hungry and nothing is ready for dinner. What happens?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "a",
+          "label": "Order the first thing I see",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Snack until I stop being hungry",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Make the meal I planned earlier in the week",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "Throw together whatever is in the fridge",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Cook something simple and sit down to eat",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "Your room has slowly gotten messy over the week. What do you do about it?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "d",
+          "label": "Do a short tidy most evenings",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "Reset it properly on the same day every week",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "Tidy fast when someone is coming over",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Clear it up whenever I notice it",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "Leave it until it gets in the way",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Where do your keys and wallet go when you get home?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "d",
+          "label": "One fixed spot, every time",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "One fixed spot, with a spare key kept somewhere safe",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "Usually the same place",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Somewhere I find again by retracing my steps",
+          "value": 1
+        },
+        {
+          "id": "a",
+          "label": "Wherever I put them down",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "A letter arrives that needs a reply by a certain date. When do you reply?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "d",
+          "label": "The day it arrives",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Sometime that week",
+          "value": 2
+        },
+        {
+          "id": "e",
+          "label": "The day it arrives, and I file a copy",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "The day before it is due, if I remember",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "When the deadline starts to feel close",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "You have to leave early tomorrow morning. How do you get ready?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "a",
+          "label": "I sort everything out in the morning rush",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "I set an alarm and hope for the best",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I pick out what to wear the night before",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "I lay everything out and check the forecast before bed",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "I grab whatever is clean on the way out",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "The sky looks uncertain as you head out. What do you take?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing, I go as I am and hope it holds",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "I check the weather app first",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "A jacket, just in case",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "A coat and an umbrella",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "Nothing, I just walk a bit faster",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "You are stuck in a slow line with nowhere else you need to be. How does it go?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "b",
+          "label": "I text someone to complain about it",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "I settle in and let the time pass",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "I scroll my phone until it moves",
+          "value": 2
+        },
+        {
+          "id": "e",
+          "label": "I chat with whoever is next to me about nothing in particular",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "I give up and come back later",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "You have a free evening and a long list of things to watch. What do you pick?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "a",
+          "label": "I scroll until something grabs me",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The next episode of what I am already following",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Something I left half-watched",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Whatever is newest",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "An old favorite I have seen many times",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "You wake up with a mild headache on a workday. What do you do?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "b",
+          "label": "Push through and mention it to everyone",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Take something and carry on as usual",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Drink water and start the day slower",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Ignore it and grab a coffee",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "Rest first, and see someone if it keeps coming back",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "The music at a get-together is up to you. What do you play?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "c",
+          "label": "Songs from my school days, whenever those were",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Songs from the last couple of years",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Classics everyone over thirty knows",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Whatever is trending this month",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "Something quiet enough to talk over",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "An old friend you have not seen in years messages out of the blue. How do you reply?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "d",
+          "label": "Suggest coffee on a quiet morning",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Suggest a night out this week",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Catch up over text for a while",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Send a run of voice notes",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Put a date in the calendar a month ahead",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "A friend is upset about something you said. What do you do?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "b",
+          "label": "Send a long message at midnight",
+          "value": 1
+        },
+        {
+          "id": "a",
+          "label": "Say nothing and wait for them to bring it up",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "Let it settle, then call for a proper talk",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "Talk it through the next day",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Arrange to talk it over face to face",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "There is money left over at the end of the month. What happens to it?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "b",
+          "label": "I buy something I have wanted",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "It goes toward a bill",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "It goes on a night out",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "I save half of it",
+          "value": 2
+        },
+        {
+          "id": "e",
+          "label": "It moves to savings automatically",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "A cousin you barely know invites you to a wedding. How do you respond?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "a",
+          "label": "Decide the week before",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Go for the party",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Reply by mail that week and book a room",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "Go and stay for the ceremony",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Send a gift and a note",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "Something important is happening tomorrow and you feel nervous. How do you handle tonight?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "d",
+          "label": "Run through it once and get an early night",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Talk about it all evening",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Nothing special, I keep my usual bedtime",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "Prepare a little, then put on a show",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "Distract myself until it is over",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "You are planning a vacation with friends. What is your role?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "c",
+          "label": "Split the planning with everyone",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Agree on a budget first",
+          "value": 3
+        },
+        {
+          "id": "a",
+          "label": "Book flights the week before",
+          "value": 0
+        },
+        {
+          "id": "e",
+          "label": "Book early and confirm everything",
+          "value": 4
+        },
+        {
+          "id": "b",
+          "label": "Pick a city and figure it out there",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "How do you prefer to sort out a disagreement?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "e",
+          "label": "By letting it go, most things are not worth an argument",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "With a calm phone call later",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "In person, the same day",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "Right now, over text",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "With a run of voice notes",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "It is Sunday evening. Where are you, usually?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "b",
+          "label": "Recovering from the weekend",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "In bed by ten",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "Cooking and planning the week",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Getting things ready for Monday",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "Still out",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "Something about your health worries you. What do you do?",
+      "topic": "Rest and self-care",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ignore it and hope it passes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Book an appointment",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Mention it to someone close",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Search online late at night",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "Get it checked properly and keep the records",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "You are about to make an expensive purchase. How do you decide?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "d",
+          "label": "Wait a week",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "Budget for it first",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "Buy on impulse",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Read the reviews",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Compare for a day",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "A friend calls at 1am with a problem. What do you do?",
+      "topic": "Conflict and feelings",
+      "options": [
+        {
+          "id": "c",
+          "label": "Pick up if they try twice",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Call them back first thing in the morning",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "I find out at breakfast, my phone is off at night",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "Pick up, I was awake anyway",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Text back and forth until they feel better",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "How would you describe your daily routine?",
+      "topic": "Home and routine",
+      "options": [
+        {
+          "id": "a",
+          "label": "Different every day",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Mostly the same",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Fixed mornings",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "A loose shape",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "The same times, morning and night",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "You arrive at a party where you know nobody. How does it go?",
+      "topic": "Social life",
+      "options": [
+        {
+          "id": "b",
+          "label": "I look for the loudest group",
+          "value": 1
+        },
+        {
+          "id": "e",
+          "label": "I would have sent my regrets",
+          "value": 4
+        },
+        {
+          "id": "a",
+          "label": "I stay until it closes and leave with new friends",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "I find one person and stick with them",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I stay about an hour, then say goodbye quietly",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "A tax form arrives. When does it get done?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "c",
+          "label": "In one sitting, soon after",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "When someone helps me",
+          "value": 1
+        },
+        {
+          "id": "a",
+          "label": "The night of the deadline",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Early, well before the deadline",
+          "value": 3
+        },
+        {
+          "id": "e",
+          "label": "Early, from records I keep through the year",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "How do you shop for clothes?",
+      "topic": "Money",
+      "options": [
+        {
+          "id": "e",
+          "label": "A small wardrobe I rarely change",
+          "value": 4
+        },
+        {
+          "id": "c",
+          "label": "I replace what wears out",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "Whatever catches my eye",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A few new things every month",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Fewer, better things",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "Where do you see yourself in five years?",
+      "topic": "Plans and time",
+      "options": [
+        {
+          "id": "e",
+          "label": "Working less and living slower",
+          "value": 4
+        },
+        {
+          "id": "d",
+          "label": "Doing much the same, by choice",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Somewhere completely different",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "With more responsibility",
+          "value": 2
+        },
+        {
+          "id": "a",
+          "label": "No idea yet",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

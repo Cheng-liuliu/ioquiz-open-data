@@ -1,0 +1,1105 @@
+{
+  "slug": "science-quiz",
+  "title": "Science Quiz",
+  "description": "This science quiz tests school-level knowledge of the atmosphere, cells, forces, light and more, with every answer explained.",
+  "url": "https://ioquiz.com/tests/science-quiz",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Which gas is most abundant in Earth's atmosphere?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oxygen",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Nitrogen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Carbon dioxide",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Argon",
+          "value": 0
+        }
+      ],
+      "explanation": "Nitrogen is about 78 per cent of the atmosphere by volume and oxygen about 21. Oxygen is the gas animals consume, so it feels like the important one, but abundance and importance are different questions."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Which force keeps the planets in orbit around the Sun?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "a",
+          "label": "Magnetism",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Centrifugal force",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Gravity",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Friction",
+          "value": 0
+        }
+      ],
+      "explanation": "Gravity provides the centripetal force that keeps planets in curved paths. 'Centrifugal force' describes the same motion from inside the rotating frame, which is why it sounds correct and is not the force acting on the planet."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "What is the pH of pure water at room temperature?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "a",
+          "label": "0",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "7",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "14",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "10",
+          "value": 0
+        }
+      ],
+      "explanation": "Pure water is neutral at pH 7 at 25°C. The value shifts slightly with temperature, which is why the question specifies room temperature rather than leaving it as a general rule."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Which cell structure is known as the powerhouse of the cell?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "The nucleus",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The cell wall",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The mitochondrion",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The ribosome",
+          "value": 0
+        }
+      ],
+      "explanation": "The mitochondrion generates most of the cell's ATP. The nucleus holds the DNA and the ribosome builds proteins, so both are real organelles doing something else."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Roughly how fast does light travel in a vacuum?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "d",
+          "label": "300 km per second",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "3,000 km per second",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "30 million km per second",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "300,000 km per second",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Light travels at about 300,000 kilometres per second in a vacuum. The options differ by factors of a hundred and a thousand, so the question is whether you know the order of magnitude, not the exact digits."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Which blood type is the universal donor for red blood cells?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "AB positive",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A negative",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "B positive",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "O negative",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "O negative red cells carry neither A nor B antigens nor the RhD antigen, so they can be given to anyone. AB positive is the universal recipient, which is the answer people most often mix it up with."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "What does DNA stand for?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "b",
+          "label": "Dinucleic acid",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Deoxyribose nucleotide",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Deoxyribonucleic acid",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Double nucleic acid",
+          "value": 0
+        }
+      ],
+      "explanation": "DNA is deoxyribonucleic acid. The distractors rearrange the same components, which is why they read fluently and are the standard error for anyone recalling the shape of the word rather than the words."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Which planet is closest to the Sun?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "b",
+          "label": "Mercury",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Mars",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Venus",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Earth",
+          "value": 0
+        }
+      ],
+      "explanation": "Mercury orbits closest to the Sun at about 58 million kilometres. Venus is the hottest planet, which is a different claim and the usual source of confusion."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What is the hardest naturally occurring substance?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quartz",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Granite",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Steel",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Diamond",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Diamond is the hardest naturally occurring mineral, scoring 10 on the Mohs scale. Quartz is 7, which is hard enough to feel like the right answer if you are thinking of common minerals."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Photosynthesis converts light energy into which kind of energy?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "d",
+          "label": "Nuclear energy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Kinetic energy",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Electrical energy",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Chemical energy",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Photosynthesis stores light energy as chemical bonds in glucose. The other options are real energy forms, which is why the question tests whether you know where the energy ends up rather than whether you recognize the terms."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "How many protons are in the nucleus of a carbon atom?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "c",
+          "label": "6",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "8",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "4",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "12",
+          "value": 0
+        }
+      ],
+      "explanation": "Carbon has atomic number 6, which by definition means every carbon nucleus holds six protons. 12 is the trap because it is the mass number of the common isotope carbon-12, six protons plus six neutrons, so people recall the right number from the same fact but apply it to the wrong quantity."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "At standard atmospheric pressure, at what temperature does pure water boil?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "d",
+          "label": "100°C",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "0°C",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "90°C",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "50°C",
+          "value": 0
+        }
+      ],
+      "explanation": "Pure water boils at 100 degrees Celsius at one atmosphere of pressure. 0°C is the most common wrong answer because it is water's freezing point, the other famous number on the Celsius scale; boiling drops below 100°C at higher altitudes, which is exactly why the question fixes the pressure."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Which organ produces the hormone insulin in the human body?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "d",
+          "label": "The thyroid",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The pancreas",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The kidneys",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The liver",
+          "value": 0
+        }
+      ],
+      "explanation": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas. The liver is the usual wrong answer because it is the organ most associated with managing blood sugar, but it stores and releases glucose in response to insulin rather than manufacturing the hormone itself."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Which element makes up the largest share of the Earth's crust by mass?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "Silicon",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Oxygen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Iron",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Aluminum",
+          "value": 0
+        }
+      ],
+      "explanation": "Oxygen accounts for roughly 46 per cent of the Earth's crust by mass, almost entirely bound up in silicate and oxide minerals rather than as a gas. Silicon is second at about 28 per cent and is the tempting answer because sand and most rocks are silicates, so people assume silicon must dominate."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "Which planet is known as the Red Planet?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "d",
+          "label": "Mercury",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Jupiter",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Venus",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Mars",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Mars appears reddish because its surface dust is rich in iron oxide, essentially rust. Venus is the most common wrong pick because it is Earth's nearest neighbor and is frequently muddled with Mars in general knowledge, yet Venus is the hottest planet and shines brilliant white, not red."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "How many pairs of chromosomes are in a normal human body cell?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "b",
+          "label": "24 pairs",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "23 pairs",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "46 pairs",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "22 pairs",
+          "value": 0
+        }
+      ],
+      "explanation": "A typical human somatic cell carries 23 pairs of chromosomes, 46 in total, one set from each parent. Choosing 46 pairs is the trap: 46 is the total chromosome count, so doubling it would give 92; it is the word pairs that catches people who remember the number but not what it counts."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "Which type of chemical bond involves atoms sharing pairs of electrons?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "a",
+          "label": "Covalent bond",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Ionic bond",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Hydrogen bond",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Metallic bond",
+          "value": 0
+        }
+      ],
+      "explanation": "A covalent bond forms when two atoms share one or more pairs of valence electrons, as in a water molecule. The ionic bond is the strongest distractor because it is the other principal way atoms combine, but there electrons are transferred from one atom to another rather than shared between them."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What kind of energy does an object possess because it is moving?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "b",
+          "label": "Kinetic energy",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Thermal energy",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Potential energy",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Chemical energy",
+          "value": 0
+        }
+      ],
+      "explanation": "Kinetic energy is the energy of motion, proportional to an object's mass and to the square of its speed. Potential energy is the tempting opposite because the two are introduced together as a pair, yet potential energy is stored energy of position or configuration, not energy of movement."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Which protein carries oxygen inside red blood cells?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Myoglobin",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Hemoglobin",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Insulin",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Albumin",
+          "value": 0
+        }
+      ],
+      "explanation": "Hemoglobin is the iron-containing protein in red blood cells that binds oxygen in the lungs and releases it to the tissues. Myoglobin is the most confusing distractor because it too binds oxygen through a heme group, but it stores oxygen within muscle cells instead of transporting it through the bloodstream."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "Which of the following is a noble gas?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hydrogen",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Nitrogen",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Chlorine",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Neon",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Neon sits in Group 18 of the periodic table, with a full outer electron shell that makes it almost entirely inert and gives it its famous glow in discharge tubes. Nitrogen is the usual wrong pick because it is also a fairly unreactive gas, but it is diatomic N2 and is not a noble gas."
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "What is the most abundant element in the universe?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "b",
+          "label": "Hydrogen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Oxygen",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Carbon",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Helium",
+          "value": 0
+        }
+      ],
+      "explanation": "Hydrogen accounts for roughly three quarters of ordinary matter in the universe and was formed in the Big Bang. Helium is second; carbon and oxygen were made much later inside stars, which is why they feel abundant on Earth but are rare cosmically."
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "Which part of the eye controls how much light enters?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cornea",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Retina",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Iris",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Lens",
+          "value": 0
+        }
+      ],
+      "explanation": "The iris is the colored ring of muscle that changes pupil size to regulate incoming light. The cornea is the transparent outer window, the lens focuses light, and the retina converts it to nerve signals; each has a job, but only the iris adjusts the aperture."
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "What is the study of fossils called?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "b",
+          "label": "Archaeology",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Paleontology",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Geology",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Anthropology",
+          "value": 0
+        }
+      ],
+      "explanation": "Paleontology is the study of fossilised remains and ancient life. Archaeology studies human material culture, geology studies rocks and Earth processes that often contain the fossils, and anthropology studies humans; the overlap is why geology is the closest distractor."
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "What is the boiling point of water at sea level in Fahrenheit?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "a",
+          "label": "180°F",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "240°F",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "100°F",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "212°F",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Water boils at 100 degrees Celsius, which converts to 212 degrees Fahrenheit at sea level. The option 100°F is a hot summer day, 180°F is a common cooking temperature, and 240°F overshoots; only 212 sits at the Celsius-to-Fahrenheit crossover."
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "Which vitamin is produced when skin is exposed to sunlight?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vitamin A",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Vitamin B12",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Vitamin D",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Vitamin C",
+          "value": 0
+        }
+      ],
+      "explanation": "UVB light triggers vitamin D synthesis in the skin. Vitamin C cannot be made by the human body at all and must come from diet, vitamin B12 comes from animal foods, and vitamin A is linked to vision; none is produced by sunlight on skin."
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "What force opposes motion between two surfaces in contact?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gravity",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Friction",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Tension",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Buoyancy",
+          "value": 0
+        }
+      ],
+      "explanation": "Friction is the force resisting sliding between two surfaces in contact. Gravity is an attraction between masses, tension is a pulling force through a rope or cable, and buoyancy is the upward push of a fluid; none specifically opposes surface-on-surface motion."
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "Which organs filter waste from the blood?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "b",
+          "label": "Kidneys",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Liver",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Spleen",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Pancreas",
+          "value": 0
+        }
+      ],
+      "explanation": "The kidneys filter urea, excess salts and water from the blood to make urine. The liver detoxifies and produces bile, the spleen removes old red blood cells, and the pancreas makes digestive enzymes and insulin; all are abdominal organs with different filtering roles."
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "A solution with a high concentration of hydrogen ions is:",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "a",
+          "label": "Neutral",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Basic",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Alkaline",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Acidic",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "A high concentration of hydrogen ions means a low pH, which is acidic. Basic and alkaline mean the same thing, the opposite condition, so both are wrong here; neutral means hydrogen and hydroxide ions are balanced at pH 7."
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "Which type of rock forms from cooled lava?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sedimentary",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Metamorphic",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Igneous",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Limestone",
+          "value": 0
+        }
+      ],
+      "explanation": "Igneous rock forms when magma or lava cools and solidifies, as with granite and basalt. Sedimentary rock builds from deposited layers, metamorphic rock from heat and pressure, and limestone is a sedimentary rock rather than a fourth category."
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "How many moons does Mars have?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "One",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Four",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Two",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "None",
+          "value": 0
+        }
+      ],
+      "explanation": "Mars has two small irregular moons, Phobos and Deimos. One is Earth's count, four is the number of Jupiter's large Galilean moons, and 'none' forgets both; the two Martian moons were only discovered in 1877, which is why they are easy to overlook."
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "What is the process called when a liquid becomes a gas?",
+      "topic": "Chemistry",
+      "options": [
+        {
+          "id": "a",
+          "label": "Condensation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Precipitation",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Sublimation",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Evaporation",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Evaporation is the change from liquid to gas at a liquid's surface. Condensation is the reverse, gas to liquid; sublimation skips the liquid state entirely, solid to gas; and precipitation is water falling from clouds rather than a phase change."
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "Which part of a plant absorbs water from the soil?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "c",
+          "label": "Roots",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Stem",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Leaves",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Flowers",
+          "value": 0
+        }
+      ],
+      "explanation": "Roots, especially the fine root hairs, absorb water and dissolved minerals from soil. Leaves mainly photosynthesise and transpire, the stem transports water upward, and flowers are reproductive structures; water enters the plant at the bottom, not the top."
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "What is the main function of red blood cells?",
+      "topic": "Biology",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fight infection",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Clot blood",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Carry oxygen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Produce hormones",
+          "value": 0
+        }
+      ],
+      "explanation": "Red blood cells carry oxygen bound to haemoglobin and return carbon dioxide. White blood cells fight infection, platelets help clot blood, and hormones are produced by glands; the three distractors are all real blood or body functions assigned to the wrong cell."
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "Who proposed the theory of general relativity?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "b",
+          "label": "Albert Einstein",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Isaac Newton",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Niels Bohr",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Max Planck",
+          "value": 0
+        }
+      ],
+      "explanation": "Albert Einstein published general relativity in 1915, describing gravity as the curvature of spacetime. Newton supplied the earlier inverse-square law, while Bohr and Planck were central to quantum theory rather than to relativity."
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "What unit measures electrical resistance?",
+      "topic": "Physics",
+      "options": [
+        {
+          "id": "a",
+          "label": "Volt",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ampere",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Ohm",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Watt",
+          "value": 0
+        }
+      ],
+      "explanation": "Electrical resistance is measured in ohms. Volts measure potential difference, amperes measure current, and watts measure power; the four are linked by Ohm's law and the power equation, which is exactly why they are easy to mix up."
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "Which planet has a day longer than its year?",
+      "topic": "Earth and space",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mercury",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Venus",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Mars",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Jupiter",
+          "value": 0
+        }
+      ],
+      "explanation": "Venus rotates once every 243 Earth days but completes an orbit in 225, so its day is longer than its year. Mercury rotates in about 59 days against an 88-day year, and Mars has a roughly 24-hour day; neither reverses the ordering."
+    }
+  ]
+}

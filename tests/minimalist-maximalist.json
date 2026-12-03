@@ -1,0 +1,288 @@
+{
+  "slug": "minimalist-maximalist",
+  "title": "Minimalist or Maximalist Quiz",
+  "description": "This minimalist or maximalist quiz looks at the things you keep around you and places you on the sparse to abundant scale.",
+  "url": "https://ioquiz.com/tests/minimalist-maximalist",
+  "category": "Fun Quizzes",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original everyday statements about objects and space",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All statements are original to this site and describe everyday preferences about objects; no published scale items are reproduced and no validated instrument is claimed."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Sparse preference",
+    "highLabel": "Abundant preference",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "m1",
+      "type": "likert",
+      "prompt": "I like a room where every surface has something on it.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m2",
+      "type": "likert",
+      "prompt": "I keep things because they remind me of a particular time.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m3",
+      "type": "likert",
+      "prompt": "More choice when decorating a space is better than less.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m4",
+      "type": "likert",
+      "prompt": "I would rather own ten books I love than own four.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m5",
+      "type": "likert",
+      "prompt": "A plain wall looks unfinished to me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m6",
+      "type": "likert",
+      "prompt": "I enjoy rearranging my shelves and finding new places for things.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m7",
+      "type": "likert",
+      "prompt": "Souvenirs from trips stay out where I can see them.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m8",
+      "type": "likert",
+      "prompt": "I buy a second version of something I like in another color.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m9",
+      "type": "likert",
+      "prompt": "Pattern and color at the same time feel lively rather than busy.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m10",
+      "type": "likert",
+      "prompt": "A home that looks lived in feels more comfortable than a clear one.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "m11",
+      "type": "likert",
+      "prompt": "I would rather have one good version of something than three.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m12",
+      "type": "likert",
+      "prompt": "Empty surfaces make it easier for me to think.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m13",
+      "type": "likert",
+      "prompt": "I regularly remove things I no longer use from my room.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m14",
+      "type": "likert",
+      "prompt": "A small wardrobe with fixed options saves me time.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m15",
+      "type": "likert",
+      "prompt": "Gifts that take up space are a problem, however thoughtful.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m16",
+      "type": "likert",
+      "prompt": "I prefer owning nothing that needs its own storage box.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m17",
+      "type": "likert",
+      "prompt": "When a room gets crowded with objects I want to clear it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m18",
+      "type": "likert",
+      "prompt": "I can pack for a week without wondering what to leave out.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m19",
+      "type": "likert",
+      "prompt": "A single shelf of books is enough for me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "m20",
+      "type": "likert",
+      "prompt": "I would notice immediately if a new object appeared on my desk.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm21",
+      "type": "likert",
+      "prompt": "A shelf with space left on it feels unfinished to me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm22",
+      "type": "likert",
+      "prompt": "I feel calmer in a room with very little in it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm23",
+      "type": "likert",
+      "prompt": "I keep objects that have no use because I like looking at them.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm24",
+      "type": "likert",
+      "prompt": "I would rather replace an object than add a second one.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm25",
+      "type": "likert",
+      "prompt": "I would rather display a collection than store it away.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm26",
+      "type": "likert",
+      "prompt": "When I buy something new, something old usually leaves.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm27",
+      "type": "likert",
+      "prompt": "A new object in a room makes the room feel more alive.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm28",
+      "type": "likert",
+      "prompt": "A single well-chosen object is enough for a whole surface.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm29",
+      "type": "likert",
+      "prompt": "I like rooms where the eye has somewhere to land in every direction.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm30",
+      "type": "likert",
+      "prompt": "Storage that hides everything away suits me better than open shelves.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm31",
+      "type": "likert",
+      "prompt": "I would buy a decorative object I have no place for yet.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm32",
+      "type": "likert",
+      "prompt": "I get rid of things that have no clear use, even if they were gifts.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm33",
+      "type": "likert",
+      "prompt": "Layered textures and colors feel warm rather than cluttered.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm34",
+      "type": "likert",
+      "prompt": "An empty wall can look complete to me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "mm35",
+      "type": "likert",
+      "prompt": "I enjoy the process of accumulating things slowly over years.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "mm36",
+      "type": "likert",
+      "prompt": "I would rather own less and move easily than own more and stay put.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

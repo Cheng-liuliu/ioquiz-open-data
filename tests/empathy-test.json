@@ -1,0 +1,322 @@
+{
+  "slug": "empathy-test",
+  "title": "Empathy Test",
+  "description": "This empathy test measures three kinds of empathy: understanding another person's view, feeling what they feel and acting to help.",
+  "url": "https://ioquiz.com/tests/empathy-test",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; the added statements are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source. Original items were not replaced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "perspective_taking",
+        "label": "Cognitive empathy",
+        "lowLabel": "Misses the cues",
+        "highLabel": "Reads people well"
+      },
+      {
+        "id": "emotional_resonance",
+        "label": "Affective empathy",
+        "lowLabel": "Unaffected",
+        "highLabel": "Feels it"
+      },
+      {
+        "id": "compassionate_action",
+        "label": "Compassionate action",
+        "lowLabel": "Notices, moves on",
+        "highLabel": "Steps in"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "likert",
+      "prompt": "I can usually explain why someone sees a situation differently from me.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "p2",
+      "type": "likert",
+      "prompt": "Before disagreeing, I try to work out what the other person thinks happened.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "p3",
+      "type": "likert",
+      "prompt": "I find it hard to imagine being in someone else's position.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "p4",
+      "type": "likert",
+      "prompt": "I often cannot see how the other person reached their conclusion.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "Other people's moods change mine.",
+      "dimension": "emotional_resonance",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I feel something physical when someone close to me is hurting.",
+      "dimension": "emotional_resonance",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I stay emotionally unaffected when people around me are upset.",
+      "dimension": "emotional_resonance",
+      "reverse": true
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "Someone else's distress does not really reach me.",
+      "dimension": "emotional_resonance",
+      "reverse": true
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "When I notice someone struggling, I do something about it.",
+      "dimension": "compassionate_action",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I change my plans to help someone who needs it.",
+      "dimension": "compassionate_action",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I notice other people's problems but rarely act on them.",
+      "dimension": "compassionate_action",
+      "reverse": true
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I keep my distance from other people's difficulties.",
+      "dimension": "compassionate_action",
+      "reverse": true
+    },
+    {
+      "id": "p5",
+      "type": "likert",
+      "prompt": "I ask what someone was trying to achieve before judging what they did.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "p6",
+      "type": "likert",
+      "prompt": "I assume people who behave badly are simply careless.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "A film or a book can leave me low for a while afterwards.",
+      "dimension": "emotional_resonance",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I can watch something distressing without it staying with me.",
+      "dimension": "emotional_resonance",
+      "reverse": true
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I offer something specific rather than saying to let me know if they need anything.",
+      "dimension": "compassionate_action",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I assume people will ask if they need help.",
+      "dimension": "compassionate_action",
+      "reverse": true
+    },
+    {
+      "id": "ipip_empathy-test_1",
+      "type": "likert",
+      "prompt": "I ask what someone was trying to achieve before I judge the result.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "ipip_empathy-test_2",
+      "type": "likert",
+      "prompt": "I skip the part where I work out why someone acted that way.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "ipip_empathy-test_3",
+      "type": "likert",
+      "prompt": "I feel others' emotions.",
+      "dimension": "emotional_resonance",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O3:2"
+      }
+    },
+    {
+      "id": "ipip_empathy-test_4",
+      "type": "likert",
+      "prompt": "I don't understand people who get emotional.",
+      "dimension": "emotional_resonance",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O3:m2"
+      }
+    },
+    {
+      "id": "ipip_empathy-test_5",
+      "type": "likert",
+      "prompt": "I am concerned about others.",
+      "dimension": "compassionate_action",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:1"
+      }
+    },
+    {
+      "id": "ipip_empathy-test_6",
+      "type": "likert",
+      "prompt": "I am indifferent to the feelings of others.",
+      "dimension": "compassionate_action",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:m1"
+      }
+    },
+    {
+      "id": "em25",
+      "type": "likert",
+      "prompt": "I can argue someone else's position better than they can.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "em26",
+      "type": "likert",
+      "prompt": "I assume people who disagree with me are uninformed.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "em27",
+      "type": "likert",
+      "prompt": "I ask what someone knew at the time before judging the choice.",
+      "dimension": "perspective_taking",
+      "reverse": false
+    },
+    {
+      "id": "em28",
+      "type": "likert",
+      "prompt": "I judge a decision by its outcome alone.",
+      "dimension": "perspective_taking",
+      "reverse": true
+    },
+    {
+      "id": "em29",
+      "type": "likert",
+      "prompt": "Someone else's good news lifts my mood too.",
+      "dimension": "emotional_resonance",
+      "reverse": false
+    },
+    {
+      "id": "em30",
+      "type": "likert",
+      "prompt": "I stay flat when people around me are excited.",
+      "dimension": "emotional_resonance",
+      "reverse": true
+    },
+    {
+      "id": "em31",
+      "type": "likert",
+      "prompt": "I can feel when a room has gone tense.",
+      "dimension": "emotional_resonance",
+      "reverse": false
+    },
+    {
+      "id": "em32",
+      "type": "likert",
+      "prompt": "I am the last to notice when the mood in a room changes.",
+      "dimension": "emotional_resonance",
+      "reverse": true
+    },
+    {
+      "id": "em33",
+      "type": "likert",
+      "prompt": "I offer a specific kind of help rather than a general offer.",
+      "dimension": "compassionate_action",
+      "reverse": false
+    },
+    {
+      "id": "em34",
+      "type": "likert",
+      "prompt": "I say I am happy to help and then wait to be asked.",
+      "dimension": "compassionate_action",
+      "reverse": true
+    },
+    {
+      "id": "em35",
+      "type": "likert",
+      "prompt": "I give up something I wanted to make someone else's day easier.",
+      "dimension": "compassionate_action",
+      "reverse": false
+    },
+    {
+      "id": "em36",
+      "type": "likert",
+      "prompt": "I keep my plans when helping would cost me.",
+      "dimension": "compassionate_action",
+      "reverse": true
+    }
+  ]
+}

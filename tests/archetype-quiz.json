@@ -1,0 +1,339 @@
+{
+  "slug": "archetype-quiz",
+  "title": "Archetype Quiz",
+  "description": "This archetype quiz finds the role you keep ending up in, Hero, Trickster, Sage or Caregiver, rather than the character you like best.",
+  "url": "https://ioquiz.com/tests/archetype-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original implementation of published paradigms",
+    "license": "Site original implementation",
+    "note": "The task is an original implementation of a published paradigm (simple reaction time, Stroop, digit span, Corsi-style visual memory, color discrimination or WPM). Scoring details are printed on the page."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "hero",
+        "label": "Hero",
+        "lowLabel": "Hangs back",
+        "highLabel": "Moves first"
+      },
+      {
+        "id": "trickster",
+        "label": "Trickster",
+        "lowLabel": "Follows the rule",
+        "highLabel": "Tests the rule"
+      },
+      {
+        "id": "sage",
+        "label": "Sage",
+        "lowLabel": "Decides",
+        "highLabel": "Works it out"
+      },
+      {
+        "id": "caregiver",
+        "label": "Caregiver",
+        "lowLabel": "Hands off",
+        "highLabel": "Holds it together"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "h1",
+      "type": "likert",
+      "prompt": "I step forward when nobody else does.",
+      "dimension": "hero",
+      "reverse": false
+    },
+    {
+      "id": "h2",
+      "type": "likert",
+      "prompt": "I would rather act on an imperfect plan than wait for a perfect one.",
+      "dimension": "hero",
+      "reverse": false
+    },
+    {
+      "id": "h3",
+      "type": "likert",
+      "prompt": "I wait for someone else to take responsibility.",
+      "dimension": "hero",
+      "reverse": true
+    },
+    {
+      "id": "h4",
+      "type": "likert",
+      "prompt": "I avoid situations where there is no clear right answer.",
+      "dimension": "hero",
+      "reverse": true
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "I test rules to see which ones are actually enforced.",
+      "dimension": "trickster",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "I use humor to say things that would be awkward said plainly.",
+      "dimension": "trickster",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I follow the procedure even when it is clearly pointless.",
+      "dimension": "trickster",
+      "reverse": true
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I dislike being unpredictable to the people around me.",
+      "dimension": "trickster",
+      "reverse": true
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I would rather understand a problem properly than solve it quickly.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "People come to me for perspective rather than for instructions.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I move on without needing to know why something happened.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "Reflection feels like time I could spend better.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I notice when someone in a group is being left out.",
+      "dimension": "caregiver",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I will put my own comfort second to keep a group running.",
+      "dimension": "caregiver",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I leave other people to manage their own problems.",
+      "dimension": "caregiver",
+      "reverse": true
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "Supporting people drains me more than it gives me.",
+      "dimension": "caregiver",
+      "reverse": true
+    },
+    {
+      "id": "h5",
+      "type": "likert",
+      "prompt": "I would rather be the one who acts than the one who advises.",
+      "dimension": "hero",
+      "reverse": false
+    },
+    {
+      "id": "h6",
+      "type": "likert",
+      "prompt": "I would rather support someone else's plan than lead my own.",
+      "dimension": "hero",
+      "reverse": true
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "I enjoy finding the loophole in a rule.",
+      "dimension": "trickster",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "I keep things serious when a group starts joking around.",
+      "dimension": "trickster",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I want to know how something works before I use it.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I decide on instinct and explain it afterwards.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I notice when someone is carrying something heavy without being asked.",
+      "dimension": "caregiver",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I assume people will ask if they need support.",
+      "dimension": "caregiver",
+      "reverse": true
+    },
+    {
+      "id": "h7",
+      "type": "likert",
+      "prompt": "I put my name to a decision even when I know a few people will object.",
+      "dimension": "hero",
+      "reverse": false
+    },
+    {
+      "id": "h8",
+      "type": "likert",
+      "prompt": "I keep my idea to myself until someone asks me directly for it.",
+      "dimension": "hero",
+      "reverse": true
+    },
+    {
+      "id": "t7",
+      "type": "likert",
+      "prompt": "I ask the plain question everyone in the room is politely avoiding.",
+      "dimension": "trickster",
+      "reverse": false
+    },
+    {
+      "id": "t8",
+      "type": "likert",
+      "prompt": "I take an explanation at face value instead of wondering what is behind it.",
+      "dimension": "trickster",
+      "reverse": true
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I notice the assumption behind a question before I try to answer it.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I lose interest in a topic once the practical part is sorted out.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I ask again about something a person mentioned to me the week before.",
+      "dimension": "caregiver",
+      "reverse": false
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I miss a shift in someone's mood until they put it into words.",
+      "dimension": "caregiver",
+      "reverse": true
+    },
+    {
+      "id": "fic33",
+      "type": "likert",
+      "prompt": "I step toward the difficult thing rather than around it.",
+      "dimension": "hero",
+      "reverse": false
+    },
+    {
+      "id": "fic34",
+      "type": "likert",
+      "prompt": "I wait for someone better placed to act.",
+      "dimension": "hero",
+      "reverse": true
+    },
+    {
+      "id": "fic35",
+      "type": "likert",
+      "prompt": "I question rules that exist for no clear reason.",
+      "dimension": "trickster",
+      "reverse": false
+    },
+    {
+      "id": "fic36",
+      "type": "likert",
+      "prompt": "I follow the process even when it makes no sense.",
+      "dimension": "trickster",
+      "reverse": true
+    },
+    {
+      "id": "fic37",
+      "type": "likert",
+      "prompt": "I would rather be right than liked in a discussion.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "fic38",
+      "type": "likert",
+      "prompt": "I let a wrong claim go to keep the peace.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "fic39",
+      "type": "likert",
+      "prompt": "I notice what someone needs before they ask.",
+      "dimension": "caregiver",
+      "reverse": false
+    },
+    {
+      "id": "fic40",
+      "type": "likert",
+      "prompt": "I wait to be asked before I help.",
+      "dimension": "caregiver",
+      "reverse": true
+    }
+  ]
+}

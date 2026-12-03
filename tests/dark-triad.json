@@ -1,0 +1,314 @@
+{
+  "slug": "dark-triad",
+  "title": "Dark Triad Test",
+  "description": "This dark triad test measures your levels of Machiavellianism, narcissism and psychopathy, the three traits behind manipulative behavior.",
+  "url": "https://ioquiz.com/tests/dark-triad",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; a few are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "strategic",
+        "label": "Machiavellianism",
+        "lowLabel": "Says it straight",
+        "highLabel": "Plans the move"
+      },
+      {
+        "id": "visibility",
+        "label": "Narcissism",
+        "lowLabel": "Stays in the background",
+        "highLabel": "Seeks the spotlight"
+      },
+      {
+        "id": "boldness",
+        "label": "Psychopathy",
+        "lowLabel": "Checks first",
+        "highLabel": "Acts first"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I think about how to ask for something before I ask.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I hold back my real opinion when saying it would cost me.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I say what I think even when it works against me.",
+      "dimension": "strategic",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I am not strategic about people at all.",
+      "dimension": "strategic",
+      "reverse": true
+    },
+    {
+      "id": "v1",
+      "type": "likert",
+      "prompt": "I like being the person others look to.",
+      "dimension": "visibility",
+      "reverse": false
+    },
+    {
+      "id": "v2",
+      "type": "likert",
+      "prompt": "I make sure my part in something is visible.",
+      "dimension": "visibility",
+      "reverse": false
+    },
+    {
+      "id": "v3",
+      "type": "likert",
+      "prompt": "I would rather someone else got the credit.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "v4",
+      "type": "likert",
+      "prompt": "I avoid attention even when I have earned it.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "b1",
+      "type": "likert",
+      "prompt": "I decide quickly and deal with the consequences later.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "b2",
+      "type": "likert",
+      "prompt": "I get bored easily and look for something more intense.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "b3",
+      "type": "likert",
+      "prompt": "I think through the risks before I act.",
+      "dimension": "boldness",
+      "reverse": true
+    },
+    {
+      "id": "b4",
+      "type": "likert",
+      "prompt": "I rarely act on an impulse without thinking it through first.",
+      "dimension": "boldness",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I choose what to reveal about myself depending on who is in the room.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I say what I am planning before I have worked out who else will hear it.",
+      "dimension": "strategic",
+      "reverse": true
+    },
+    {
+      "id": "v5",
+      "type": "likert",
+      "prompt": "I keep track of whether my contribution was noticed.",
+      "dimension": "visibility",
+      "reverse": false
+    },
+    {
+      "id": "v6",
+      "type": "likert",
+      "prompt": "I am uncomfortable when a room turns to me.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "b5",
+      "type": "likert",
+      "prompt": "I make decisions before I have all the information I would like.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "b6",
+      "type": "likert",
+      "prompt": "I wait out an impulse before I act on it.",
+      "dimension": "boldness",
+      "reverse": true
+    },
+    {
+      "id": "ipip_dark-triad_1",
+      "type": "likert",
+      "prompt": "I tell the truth.",
+      "dimension": "strategic",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C3:2"
+      }
+    },
+    {
+      "id": "ipip_dark-triad_2",
+      "type": "likert",
+      "prompt": "I tell people what they want to hear when it helps me.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "ipip_dark-triad_3",
+      "type": "likert",
+      "prompt": "I try to lead others.",
+      "dimension": "visibility",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:2"
+      }
+    },
+    {
+      "id": "ipip_dark-triad_4",
+      "type": "likert",
+      "prompt": "I would rather my work speak for itself.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "ipip_dark-triad_5",
+      "type": "likert",
+      "prompt": "I take chances other people would think twice about.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "ipip_dark-triad_6",
+      "type": "likert",
+      "prompt": "I wait until I can see the whole picture before I move.",
+      "dimension": "boldness",
+      "reverse": true
+    },
+    {
+      "id": "dt25",
+      "type": "likert",
+      "prompt": "I think about who else is in the room before I speak.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "dt26",
+      "type": "likert",
+      "prompt": "I say whatever comes to mind regardless of the room.",
+      "dimension": "strategic",
+      "reverse": true
+    },
+    {
+      "id": "dt27",
+      "type": "likert",
+      "prompt": "I keep some information to myself until it is useful.",
+      "dimension": "strategic",
+      "reverse": false
+    },
+    {
+      "id": "dt28",
+      "type": "likert",
+      "prompt": "I let people know exactly what I am after.",
+      "dimension": "strategic",
+      "reverse": true
+    },
+    {
+      "id": "dt29",
+      "type": "likert",
+      "prompt": "I want to be seen as the person who made it happen.",
+      "dimension": "visibility",
+      "reverse": false
+    },
+    {
+      "id": "dt30",
+      "type": "likert",
+      "prompt": "I am happy for my work to go unnoticed.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "dt31",
+      "type": "likert",
+      "prompt": "I notice when someone else gets credit for my idea.",
+      "dimension": "visibility",
+      "reverse": false
+    },
+    {
+      "id": "dt32",
+      "type": "likert",
+      "prompt": "I do not care whether anyone knows what I contributed.",
+      "dimension": "visibility",
+      "reverse": true
+    },
+    {
+      "id": "dt33",
+      "type": "likert",
+      "prompt": "I would rather act and correct later than wait.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "dt34",
+      "type": "likert",
+      "prompt": "I would rather miss an opportunity than move too early.",
+      "dimension": "boldness",
+      "reverse": true
+    },
+    {
+      "id": "dt35",
+      "type": "likert",
+      "prompt": "I enjoy the moment before something risky starts.",
+      "dimension": "boldness",
+      "reverse": false
+    },
+    {
+      "id": "dt36",
+      "type": "likert",
+      "prompt": "I avoid situations I cannot control.",
+      "dimension": "boldness",
+      "reverse": true
+    }
+  ]
+}

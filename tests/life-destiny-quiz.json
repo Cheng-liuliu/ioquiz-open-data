@@ -1,0 +1,340 @@
+{
+  "slug": "life-destiny-quiz",
+  "title": "What Kind of Life Will I Have?",
+  "description": "This just-for-fun quiz finds the kind of life story you are drawn to and tells you what kind of life you might have.",
+  "url": "https://ioquiz.com/tests/life-destiny-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original entertainment statements written for ioquiz",
+    "license": "Site original content",
+    "note": "All forty statements and four portraits were written for this site. Sources under Methodology are cited for the general idea that people talk about lives in story-like shapes, not as validation for this quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How accurate is this description of you lately?",
+    "dimensions": [
+      {
+        "id": "craft",
+        "label": "The Maker",
+        "lowLabel": "Variety first",
+        "highLabel": "Depth first"
+      },
+      {
+        "id": "explore",
+        "label": "The Wanderer",
+        "lowLabel": "Familiar ground",
+        "highLabel": "New ground"
+      },
+      {
+        "id": "steward",
+        "label": "The Caretaker",
+        "lowLabel": "Light touch",
+        "highLabel": "Tends things"
+      },
+      {
+        "id": "connect",
+        "label": "The Connector",
+        "lowLabel": "One to one",
+        "highLabel": "Brings people together"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I would rather get very good at one thing than try many.",
+      "dimension": "craft",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "A project that takes months to finish appeals to me.",
+      "dimension": "craft",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I like work where I can see the craft improve.",
+      "dimension": "craft",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I keep tweaking something after other people call it done.",
+      "dimension": "craft",
+      "reverse": false
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I enjoy the slow part of learning a skill.",
+      "dimension": "craft",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I lose interest once a task stops being new.",
+      "dimension": "craft",
+      "reverse": true
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I would pick variety over mastery if I had to choose.",
+      "dimension": "craft",
+      "reverse": true
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "Long projects feel like they take too long to pay off.",
+      "dimension": "craft",
+      "reverse": true
+    },
+    {
+      "id": "d9",
+      "type": "likert",
+      "prompt": "I prefer to move on as soon as something works well enough.",
+      "dimension": "craft",
+      "reverse": true
+    },
+    {
+      "id": "d10",
+      "type": "likert",
+      "prompt": "Doing the same kind of work twice in a row bores me.",
+      "dimension": "craft",
+      "reverse": true
+    },
+    {
+      "id": "d11",
+      "type": "likert",
+      "prompt": "An unfamiliar place makes me curious rather than cautious.",
+      "dimension": "explore",
+      "reverse": false
+    },
+    {
+      "id": "d12",
+      "type": "likert",
+      "prompt": "I would take a new route even if the old one works.",
+      "dimension": "explore",
+      "reverse": false
+    },
+    {
+      "id": "d13",
+      "type": "likert",
+      "prompt": "Changing surroundings now and then helps me think.",
+      "dimension": "explore",
+      "reverse": false
+    },
+    {
+      "id": "d14",
+      "type": "likert",
+      "prompt": "I say yes to a trip before I have worked out the details.",
+      "dimension": "explore",
+      "reverse": false
+    },
+    {
+      "id": "d15",
+      "type": "likert",
+      "prompt": "A year with nothing new in it would feel too still.",
+      "dimension": "explore",
+      "reverse": false
+    },
+    {
+      "id": "d16",
+      "type": "likert",
+      "prompt": "I prefer places where I already know how things work.",
+      "dimension": "explore",
+      "reverse": true
+    },
+    {
+      "id": "d17",
+      "type": "likert",
+      "prompt": "I plan a change carefully or I would rather not make it.",
+      "dimension": "explore",
+      "reverse": true
+    },
+    {
+      "id": "d18",
+      "type": "likert",
+      "prompt": "Too much novelty in one week wears me out.",
+      "dimension": "explore",
+      "reverse": true
+    },
+    {
+      "id": "d19",
+      "type": "likert",
+      "prompt": "I would rather go back somewhere I liked than try a new place.",
+      "dimension": "explore",
+      "reverse": true
+    },
+    {
+      "id": "d20",
+      "type": "likert",
+      "prompt": "A sudden change of scenery is more jarring than exciting.",
+      "dimension": "explore",
+      "reverse": true
+    },
+    {
+      "id": "d21",
+      "type": "likert",
+      "prompt": "I like being the person who keeps something going.",
+      "dimension": "steward",
+      "reverse": false
+    },
+    {
+      "id": "d22",
+      "type": "likert",
+      "prompt": "I notice when a shared space needs attention.",
+      "dimension": "steward",
+      "reverse": false
+    },
+    {
+      "id": "d23",
+      "type": "likert",
+      "prompt": "A routine I can maintain matters more to me than a big change.",
+      "dimension": "steward",
+      "reverse": false
+    },
+    {
+      "id": "d24",
+      "type": "likert",
+      "prompt": "I would rather build something that lasts than start something loud.",
+      "dimension": "steward",
+      "reverse": false
+    },
+    {
+      "id": "d25",
+      "type": "likert",
+      "prompt": "I feel satisfied looking after things other people rely on.",
+      "dimension": "steward",
+      "reverse": false
+    },
+    {
+      "id": "d26",
+      "type": "likert",
+      "prompt": "I let things run down rather than keep maintaining them.",
+      "dimension": "steward",
+      "reverse": true
+    },
+    {
+      "id": "d27",
+      "type": "likert",
+      "prompt": "Long-term upkeep is the part I would happily hand over.",
+      "dimension": "steward",
+      "reverse": true
+    },
+    {
+      "id": "d28",
+      "type": "likert",
+      "prompt": "I would choose a fresh start over tending what already exists.",
+      "dimension": "steward",
+      "reverse": true
+    },
+    {
+      "id": "d29",
+      "type": "likert",
+      "prompt": "Keeping a routine going feels like effort I would rather avoid.",
+      "dimension": "steward",
+      "reverse": true
+    },
+    {
+      "id": "d30",
+      "type": "likert",
+      "prompt": "I am more drawn to beginnings than to keeping things steady.",
+      "dimension": "steward",
+      "reverse": true
+    },
+    {
+      "id": "d31",
+      "type": "likert",
+      "prompt": "I like being the reason a group gets together.",
+      "dimension": "connect",
+      "reverse": false
+    },
+    {
+      "id": "d32",
+      "type": "likert",
+      "prompt": "Introducing two people who would get along is satisfying.",
+      "dimension": "connect",
+      "reverse": false
+    },
+    {
+      "id": "d33",
+      "type": "likert",
+      "prompt": "A full table appeals to me more than a quiet evening for two.",
+      "dimension": "connect",
+      "reverse": false
+    },
+    {
+      "id": "d34",
+      "type": "likert",
+      "prompt": "I keep track of who has not met whom.",
+      "dimension": "connect",
+      "reverse": false
+    },
+    {
+      "id": "d35",
+      "type": "likert",
+      "prompt": "I would happily organize the plan if nobody else did.",
+      "dimension": "connect",
+      "reverse": false
+    },
+    {
+      "id": "d36",
+      "type": "likert",
+      "prompt": "I prefer plans that involve just one or two people.",
+      "dimension": "connect",
+      "reverse": true
+    },
+    {
+      "id": "d37",
+      "type": "likert",
+      "prompt": "I would rather be invited than do the inviting.",
+      "dimension": "connect",
+      "reverse": true
+    },
+    {
+      "id": "d38",
+      "type": "likert",
+      "prompt": "Large groups take more from me than they give.",
+      "dimension": "connect",
+      "reverse": true
+    },
+    {
+      "id": "d39",
+      "type": "likert",
+      "prompt": "I keep my different circles separate.",
+      "dimension": "connect",
+      "reverse": true
+    },
+    {
+      "id": "d40",
+      "type": "likert",
+      "prompt": "Organizing other people's time is not something I enjoy.",
+      "dimension": "connect",
+      "reverse": true
+    }
+  ]
+}

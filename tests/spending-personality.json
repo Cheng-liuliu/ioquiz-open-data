@@ -1,0 +1,288 @@
+{
+  "slug": "spending-personality",
+  "title": "Money Personality Test",
+  "description": "This money personality test looks at how money leaves your hands and shows whether you are a careful saver or a spontaneous spender.",
+  "url": "https://ioquiz.com/tests/spending-personality",
+  "category": "Money",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original everyday money-behavior statements",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All statements are original to this site and describe everyday money behavior; no published scale items are reproduced and no validated financial instrument is claimed."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Deliberate saver",
+    "highLabel": "Spontaneous spender",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I will pay more for something I want today rather than wait for a sale.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "A good meal out is worth more to me than the same amount saved.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I often buy something because it caught my eye in the moment.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I would rather book a trip first and work out the cost later.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "Trying a new product is part of the appeal, even at full price.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I rarely check my balance before a small everyday purchase.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "If friends suggest something spontaneous, money is not my first thought.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I own things I bought for a version of a hobby that never happened.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "A generous gift feels better than a careful budget line.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "Convenience is worth paying for when I am short on time.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "I compare prices before buying anything that is not routine.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "I keep a rough idea of what is left in my account this month.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s13",
+      "type": "likert",
+      "prompt": "An unplanned purchase bothers me more than missing out on the item.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s14",
+      "type": "likert",
+      "prompt": "I would rather wait a week before deciding on anything expensive.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s15",
+      "type": "likert",
+      "prompt": "I put a set amount aside before I think about anything optional.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s16",
+      "type": "likert",
+      "prompt": "A sale feels like a reason to buy something I already needed.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s17",
+      "type": "likert",
+      "prompt": "I notice small recurring charges and cancel the ones I do not use.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s18",
+      "type": "likert",
+      "prompt": "I prefer a predictable bill to a pay-as-you-go arrangement.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s19",
+      "type": "likert",
+      "prompt": "I can name roughly what last month's discretionary spending was.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s20",
+      "type": "likert",
+      "prompt": "Leaving a store without buying is easy for me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp21",
+      "type": "likert",
+      "prompt": "I decide on a purchase by how it feels in the moment.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp22",
+      "type": "likert",
+      "prompt": "I know what I plan to spend before a weekend starts.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp23",
+      "type": "likert",
+      "prompt": "A small treat is how I mark a difficult day.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp24",
+      "type": "likert",
+      "prompt": "I would rather delay a purchase than put it on credit.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp25",
+      "type": "likert",
+      "prompt": "I would rather spend on an experience than save for something later.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp26",
+      "type": "likert",
+      "prompt": "I check a price against my budget before I decide.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp27",
+      "type": "likert",
+      "prompt": "I add things to a cart while browsing without a plan.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp28",
+      "type": "likert",
+      "prompt": "I keep a list when I shop so I do not add extras.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp29",
+      "type": "likert",
+      "prompt": "I have bought something because a friend was buying it too.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp30",
+      "type": "likert",
+      "prompt": "A purchase I did not plan for makes me uneasy for days.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp31",
+      "type": "likert",
+      "prompt": "Waiting for a discount takes the pleasure out of buying.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp32",
+      "type": "likert",
+      "prompt": "I would rather have money left at the end of the month than things.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp33",
+      "type": "likert",
+      "prompt": "I decide what I can afford by looking at my balance, not a budget.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp34",
+      "type": "likert",
+      "prompt": "I say no to invitations that do not fit what I set aside.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "sp35",
+      "type": "likert",
+      "prompt": "A surprise expense feels like bad luck rather than a planning gap.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "sp36",
+      "type": "likert",
+      "prompt": "I know which of my subscriptions I could cancel tomorrow.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

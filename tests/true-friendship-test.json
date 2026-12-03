@@ -1,0 +1,228 @@
+{
+  "slug": "true-friendship-test",
+  "title": "True Friendship Test",
+  "description": "This true friendship test looks at one friend and shows whether the friendship runs both ways or leans one-sided.",
+  "url": "https://ioquiz.com/tests/true-friendship-test",
+  "category": "Love & Relationships",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on friendship quality research themes",
+    "license": "Items are original ioquiz text",
+    "note": "The four areas follow commonly studied features of friendship quality. All items are original, written by ioquiz, and none is copied from another test."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe this friend?",
+    "dimensions": [
+      {
+        "id": "give",
+        "label": "Give and take",
+        "lowLabel": "One-sided",
+        "highLabel": "Even"
+      },
+      {
+        "id": "shows",
+        "label": "Shows up",
+        "lowLabel": "Absent",
+        "highLabel": "Reliable"
+      },
+      {
+        "id": "safe",
+        "label": "Safe and honest",
+        "lowLabel": "Guarded",
+        "highLabel": "Trusted"
+      },
+      {
+        "id": "lifts",
+        "label": "Good for you",
+        "lowLabel": "Draining",
+        "highLabel": "Uplifting"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "g1",
+      "type": "likert",
+      "prompt": "We take turns reaching out, so I am not always the one who starts.",
+      "dimension": "give",
+      "reverse": false
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "They showed up when things were hard for me.",
+      "dimension": "shows",
+      "reverse": false
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "I can tell them something private and trust it stays with them.",
+      "dimension": "safe",
+      "reverse": false
+    },
+    {
+      "id": "l1",
+      "type": "likert",
+      "prompt": "I feel more like myself after spending time with them.",
+      "dimension": "lifts",
+      "reverse": false
+    },
+    {
+      "id": "g2",
+      "type": "likert",
+      "prompt": "I do most of the texting, calling and planning.",
+      "dimension": "give",
+      "reverse": true
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "They disappear when I need them most.",
+      "dimension": "shows",
+      "reverse": true
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "They have passed on things I told them in confidence.",
+      "dimension": "safe",
+      "reverse": true
+    },
+    {
+      "id": "l2",
+      "type": "likert",
+      "prompt": "I feel drained or smaller after we spend time together.",
+      "dimension": "lifts",
+      "reverse": true
+    },
+    {
+      "id": "g3",
+      "type": "likert",
+      "prompt": "They ask about my life and remember what I told them.",
+      "dimension": "give",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I can ask them for a favor without feeling guilty.",
+      "dimension": "shows",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "They tell me the truth even when it is not what I want to hear.",
+      "dimension": "safe",
+      "reverse": false
+    },
+    {
+      "id": "l3",
+      "type": "likert",
+      "prompt": "They are glad when things go well for me.",
+      "dimension": "lifts",
+      "reverse": false
+    },
+    {
+      "id": "g4",
+      "type": "likert",
+      "prompt": "They mostly get in touch when they need something.",
+      "dimension": "give",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "They cancel on me at the last minute more often than seems fair.",
+      "dimension": "shows",
+      "reverse": true
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I sometimes suspect they talk about me behind my back.",
+      "dimension": "safe",
+      "reverse": true
+    },
+    {
+      "id": "l4",
+      "type": "likert",
+      "prompt": "Their jokes at my expense sometimes hurt.",
+      "dimension": "lifts",
+      "reverse": true
+    },
+    {
+      "id": "g5",
+      "type": "likert",
+      "prompt": "When I help them, they find a way to return the favor.",
+      "dimension": "give",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "They check in when they know I am going through something.",
+      "dimension": "shows",
+      "reverse": false
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "They speak well of me when I am not around.",
+      "dimension": "safe",
+      "reverse": false
+    },
+    {
+      "id": "l5",
+      "type": "likert",
+      "prompt": "We can disagree and still feel fine afterward.",
+      "dimension": "lifts",
+      "reverse": false
+    },
+    {
+      "id": "g6",
+      "type": "likert",
+      "prompt": "Our conversations tend to turn back to them.",
+      "dimension": "give",
+      "reverse": true
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "They seem lukewarm about my good news.",
+      "dimension": "shows",
+      "reverse": true
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "I feel I have to watch what I say around them.",
+      "dimension": "safe",
+      "reverse": true
+    },
+    {
+      "id": "l6",
+      "type": "likert",
+      "prompt": "I feel judged by them for my choices.",
+      "dimension": "lifts",
+      "reverse": true
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "source": "https://ioquiz.com",
+  "tests": [
+    {
+      "slug": "16-type-personality-test",
+      "title": "16-Type Personality Test",
+      "url": "https://ioquiz.com/tests/16-type-personality-test",
+      "category": "Personality",
+      "itemCount": 56,
+      "format": "likert_axes",
+      "license": "Public-Domain",
+      "file": "tests/16-type-personality-test.json"
+    },
+    {
+      "slug": "adhd-test",
+      "title": "ADHD Test",
+      "url": "https://ioquiz.com/tests/adhd-test",
+      "category": "Mental Health",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/adhd-test.json"
+    },
+    {
+      "slug": "am-i-a-good-boss",
+      "title": "Am I a Good Boss? Quiz",
+      "url": "https://ioquiz.com/tests/am-i-a-good-boss",
+      "category": "Career & Work",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/am-i-a-good-boss.json"
+    },
+    {
+      "slug": "green-flag",
+      "title": "Am I a Red Flag or a Green Flag?",
+      "url": "https://ioquiz.com/tests/green-flag",
+      "category": "Love & Relationships",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/green-flag.json"
+    },
+    {
+      "slug": "am-i-easily-manipulated",
+      "title": "Am I Easily Manipulated?",
+      "url": "https://ioquiz.com/tests/am-i-easily-manipulated",
+      "category": "Personality",
+      "itemCount": 24,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/am-i-easily-manipulated.json"
+    },
+    {
+      "slug": "animal-personality-quiz",
+      "title": "Animal Personality Quiz",
+      "url": "https://ioquiz.com/tests/animal-personality-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/animal-personality-quiz.json"
+    },
+    {
+      "slug": "anxiety-test",
+      "title": "Anxiety Test (GAD-7)",
+      "url": "https://ioquiz.com/tests/anxiety-test",
+      "category": "Mental Health",
+      "itemCount": 7,
+      "format": "sum_choices",
+      "license": "Pfizer-free-use",
+      "file": "tests/anxiety-test.json"
+    },
+    {
+      "slug": "archetype-quiz",
+      "title": "Archetype Quiz",
+      "url": "https://ioquiz.com/tests/archetype-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/archetype-quiz.json"
+    },
+    {
+      "slug": "attachment-style",
+      "title": "Attachment Style Test",
+      "url": "https://ioquiz.com/tests/attachment-style",
+      "category": "Love & Relationships",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/attachment-style.json"
+    },
+    {
+      "slug": "big-five-personality",
+      "title": "Big Five Personality Test",
+      "url": "https://ioquiz.com/tests/big-five-personality",
+      "category": "Personality",
+      "itemCount": 50,
+      "format": "likert_dimensions",
+      "license": "Public-Domain",
+      "file": "tests/big-five-personality.json"
+    },
+    {
+      "slug": "burnout-test",
+      "title": "Burnout Test",
+      "url": "https://ioquiz.com/tests/burnout-test",
+      "category": "Mental Health",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/burnout-test.json"
+    },
+    {
+      "slug": "cat-personality-quiz",
+      "title": "Cat Personality Quiz",
+      "url": "https://ioquiz.com/tests/cat-personality-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 30,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/cat-personality-quiz.json"
+    },
+    {
+      "slug": "chronotype-test",
+      "title": "Chronotype Test",
+      "url": "https://ioquiz.com/tests/chronotype-test",
+      "category": "Mental Health",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/chronotype-test.json"
+    },
+    {
+      "slug": "communication-style",
+      "title": "Communication Style Test",
+      "url": "https://ioquiz.com/tests/communication-style",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/communication-style.json"
+    },
+    {
+      "slug": "could-you-be-a-ceo",
+      "title": "Could You Be a CEO?",
+      "url": "https://ioquiz.com/tests/could-you-be-a-ceo",
+      "category": "Career & Work",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/could-you-be-a-ceo.json"
+    },
+    {
+      "slug": "dark-triad",
+      "title": "Dark Triad Test",
+      "url": "https://ioquiz.com/tests/dark-triad",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/dark-triad.json"
+    },
+    {
+      "slug": "depression-test",
+      "title": "Depression Test (PHQ-9)",
+      "url": "https://ioquiz.com/tests/depression-test",
+      "category": "Mental Health",
+      "itemCount": 9,
+      "format": "sum_choices",
+      "license": "Pfizer-free-use",
+      "file": "tests/depression-test.json"
+    },
+    {
+      "slug": "disc-personality-test",
+      "title": "DISC Personality Test",
+      "url": "https://ioquiz.com/tests/disc-personality-test",
+      "category": "Personality",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/disc-personality-test.json"
+    },
+    {
+      "slug": "dnd-alignment-test",
+      "title": "DnD Alignment Test",
+      "url": "https://ioquiz.com/tests/dnd-alignment-test",
+      "category": "Personality",
+      "itemCount": 18,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/dnd-alignment-test.json"
+    },
+    {
+      "slug": "does-my-boss-like-me-quiz",
+      "title": "Does My Boss Like Me Quiz",
+      "url": "https://ioquiz.com/tests/does-my-boss-like-me-quiz",
+      "category": "Career & Work",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/does-my-boss-like-me-quiz.json"
+    },
+    {
+      "slug": "does-my-cat-love-me-quiz",
+      "title": "Does My Cat Love Me Quiz",
+      "url": "https://ioquiz.com/tests/does-my-cat-love-me-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/does-my-cat-love-me-quiz.json"
+    },
+    {
+      "slug": "does-my-dog-love-me-quiz",
+      "title": "Does My Dog Love Me Quiz",
+      "url": "https://ioquiz.com/tests/does-my-dog-love-me-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/does-my-dog-love-me-quiz.json"
+    },
+    {
+      "slug": "does-my-partner-love-me-quiz",
+      "title": "Does My Partner Love Me Quiz",
+      "url": "https://ioquiz.com/tests/does-my-partner-love-me-quiz",
+      "category": "Love & Relationships",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/does-my-partner-love-me-quiz.json"
+    },
+    {
+      "slug": "dog-personality-quiz",
+      "title": "Dog Personality Quiz",
+      "url": "https://ioquiz.com/tests/dog-personality-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 30,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/dog-personality-quiz.json"
+    },
+    {
+      "slug": "emotional-intelligence",
+      "title": "Emotional Intelligence Test",
+      "url": "https://ioquiz.com/tests/emotional-intelligence",
+      "category": "Personality",
+      "itemCount": 48,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/emotional-intelligence.json"
+    },
+    {
+      "slug": "empathy-test",
+      "title": "Empathy Test",
+      "url": "https://ioquiz.com/tests/empathy-test",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/empathy-test.json"
+    },
+    {
+      "slug": "english-grammar",
+      "title": "English Grammar Test",
+      "url": "https://ioquiz.com/tests/english-grammar",
+      "category": "Language & Words",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/english-grammar.json"
+    },
+    {
+      "slug": "english-idioms",
+      "title": "English Idioms Test",
+      "url": "https://ioquiz.com/tests/english-idioms",
+      "category": "Language & Words",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/english-idioms.json"
+    },
+    {
+      "slug": "english-vocabulary",
+      "title": "English Vocabulary Test",
+      "url": "https://ioquiz.com/tests/english-vocabulary",
+      "category": "Language & Words",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/english-vocabulary.json"
+    },
+    {
+      "slug": "enneagram-test",
+      "title": "Enneagram Test",
+      "url": "https://ioquiz.com/tests/enneagram-test",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/enneagram-test.json"
+    },
+    {
+      "slug": "executive-function-test",
+      "title": "Executive Function Test",
+      "url": "https://ioquiz.com/tests/executive-function-test",
+      "category": "Mental Health",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/executive-function-test.json"
+    },
+    {
+      "slug": "financial-iq-quiz",
+      "title": "Financial IQ Quiz",
+      "url": "https://ioquiz.com/tests/financial-iq-quiz",
+      "category": "Money",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/financial-iq-quiz.json"
+    },
+    {
+      "slug": "financial-literacy-quiz",
+      "title": "Financial Literacy Quiz",
+      "url": "https://ioquiz.com/tests/financial-literacy-quiz",
+      "category": "Money",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/financial-literacy-quiz.json"
+    },
+    {
+      "slug": "general-knowledge",
+      "title": "General Knowledge Quiz",
+      "url": "https://ioquiz.com/tests/general-knowledge",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/general-knowledge.json"
+    },
+    {
+      "slug": "highly-sensitive-person-test",
+      "title": "Highly Sensitive Person Test (HSP Test)",
+      "url": "https://ioquiz.com/tests/highly-sensitive-person-test",
+      "category": "Personality",
+      "itemCount": 32,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/highly-sensitive-person-test.json"
+    },
+    {
+      "slug": "history-quiz",
+      "title": "History Quiz",
+      "url": "https://ioquiz.com/tests/history-quiz",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/history-quiz.json"
+    },
+    {
+      "slug": "how-long-would-you-survive-without-your-phone",
+      "title": "How Long Would You Survive Without Your Phone?",
+      "url": "https://ioquiz.com/tests/how-long-would-you-survive-without-your-phone",
+      "category": "Fun Quizzes",
+      "itemCount": 36,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/how-long-would-you-survive-without-your-phone.json"
+    },
+    {
+      "slug": "how-rich-could-you-become",
+      "title": "How Rich Will I Be?",
+      "url": "https://ioquiz.com/tests/how-rich-could-you-become",
+      "category": "Money",
+      "itemCount": 36,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/how-rich-could-you-become.json"
+    },
+    {
+      "slug": "introvert-extrovert",
+      "title": "Introvert or Extrovert Test",
+      "url": "https://ioquiz.com/tests/introvert-extrovert",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/introvert-extrovert.json"
+    },
+    {
+      "slug": "iq-test",
+      "title": "IQ Test",
+      "url": "https://ioquiz.com/tests/iq-test",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/iq-test.json"
+    },
+    {
+      "slug": "is-he-a-red-flag",
+      "title": "Is He a Red Flag?",
+      "url": "https://ioquiz.com/tests/is-he-a-red-flag",
+      "category": "Love & Relationships",
+      "itemCount": 28,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/is-he-a-red-flag.json"
+    },
+    {
+      "slug": "is-my-partner-a-red-flag",
+      "title": "Is My Partner a Red Flag?",
+      "url": "https://ioquiz.com/tests/is-my-partner-a-red-flag",
+      "category": "Love & Relationships",
+      "itemCount": 28,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/is-my-partner-a-red-flag.json"
+    },
+    {
+      "slug": "is-she-a-red-flag",
+      "title": "Is She a Red Flag?",
+      "url": "https://ioquiz.com/tests/is-she-a-red-flag",
+      "category": "Love & Relationships",
+      "itemCount": 28,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/is-she-a-red-flag.json"
+    },
+    {
+      "slug": "born-to-lead-or-follow",
+      "title": "Leader or Follower Quiz",
+      "url": "https://ioquiz.com/tests/born-to-lead-or-follow",
+      "category": "Career & Work",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/born-to-lead-or-follow.json"
+    },
+    {
+      "slug": "successful-leader",
+      "title": "Leadership Quiz",
+      "url": "https://ioquiz.com/tests/successful-leader",
+      "category": "Career & Work",
+      "itemCount": 36,
+      "format": "likert_axes",
+      "license": "CC-BY-4.0",
+      "file": "tests/successful-leader.json"
+    },
+    {
+      "slug": "left-brain-right-brain-test",
+      "title": "Left Brain Right Brain Test",
+      "url": "https://ioquiz.com/tests/left-brain-right-brain-test",
+      "category": "Personality",
+      "itemCount": 30,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/left-brain-right-brain-test.json"
+    },
+    {
+      "slug": "logic-test",
+      "title": "Logic Test",
+      "url": "https://ioquiz.com/tests/logic-test",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/logic-test.json"
+    },
+    {
+      "slug": "loneliness-test",
+      "title": "Loneliness Test",
+      "url": "https://ioquiz.com/tests/loneliness-test",
+      "category": "Mental Health",
+      "itemCount": 20,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/loneliness-test.json"
+    },
+    {
+      "slug": "love-language",
+      "title": "Love Language Test",
+      "url": "https://ioquiz.com/tests/love-language",
+      "category": "Love & Relationships",
+      "itemCount": 50,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/love-language.json"
+    },
+    {
+      "slug": "mental-age",
+      "title": "Mental Age Test",
+      "url": "https://ioquiz.com/tests/mental-age",
+      "category": "Fun Quizzes",
+      "itemCount": 36,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/mental-age.json"
+    },
+    {
+      "slug": "mental-math",
+      "title": "Mental Math Test",
+      "url": "https://ioquiz.com/tests/mental-math",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/mental-math.json"
+    },
+    {
+      "slug": "minimalist-maximalist",
+      "title": "Minimalist or Maximalist Quiz",
+      "url": "https://ioquiz.com/tests/minimalist-maximalist",
+      "category": "Fun Quizzes",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/minimalist-maximalist.json"
+    },
+    {
+      "slug": "spending-personality",
+      "title": "Money Personality Test",
+      "url": "https://ioquiz.com/tests/spending-personality",
+      "category": "Money",
+      "itemCount": 36,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/spending-personality.json"
+    },
+    {
+      "slug": "narcissist-test",
+      "title": "Narcissist Test",
+      "url": "https://ioquiz.com/tests/narcissist-test",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/narcissist-test.json"
+    },
+    {
+      "slug": "parenting-style-quiz",
+      "title": "Parenting Style Quiz",
+      "url": "https://ioquiz.com/tests/parenting-style-quiz",
+      "category": "Personality",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/parenting-style-quiz.json"
+    },
+    {
+      "slug": "people-pleaser",
+      "title": "People Pleaser Test",
+      "url": "https://ioquiz.com/tests/people-pleaser",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/people-pleaser.json"
+    },
+    {
+      "slug": "perfectionism",
+      "title": "Perfectionism Test",
+      "url": "https://ioquiz.com/tests/perfectionism",
+      "category": "Personality",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0 + Public-Domain",
+      "file": "tests/perfectionism.json"
+    },
+    {
+      "slug": "political-spectrum-quiz",
+      "title": "Political Spectrum Test",
+      "url": "https://ioquiz.com/tests/political-spectrum-quiz",
+      "category": "Politics & Values",
+      "itemCount": 36,
+      "format": "likert_axes",
+      "license": "CC-BY-4.0",
+      "file": "tests/political-spectrum-quiz.json"
+    },
+    {
+      "slug": "science-quiz",
+      "title": "Science Quiz",
+      "url": "https://ioquiz.com/tests/science-quiz",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/science-quiz.json"
+    },
+    {
+      "slug": "social-intelligence",
+      "title": "Social Intelligence Test",
+      "url": "https://ioquiz.com/tests/social-intelligence",
+      "category": "Career & Work",
+      "itemCount": 28,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/social-intelligence.json"
+    },
+    {
+      "slug": "stress-level-self-check",
+      "title": "Stress Level Test",
+      "url": "https://ioquiz.com/tests/stress-level-self-check",
+      "category": "Mental Health",
+      "itemCount": 20,
+      "format": "likert_total",
+      "license": "CC-BY-4.0",
+      "file": "tests/stress-level-self-check.json"
+    },
+    {
+      "slug": "travel-personality",
+      "title": "Travel Personality Quiz",
+      "url": "https://ioquiz.com/tests/travel-personality",
+      "category": "Fun Quizzes",
+      "itemCount": 36,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/travel-personality.json"
+    },
+    {
+      "slug": "true-friendship-test",
+      "title": "True Friendship Test",
+      "url": "https://ioquiz.com/tests/true-friendship-test",
+      "category": "Love & Relationships",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/true-friendship-test.json"
+    },
+    {
+      "slug": "political-quiz-uk",
+      "title": "UK Political Quiz",
+      "url": "https://ioquiz.com/tests/political-quiz-uk",
+      "category": "Politics & Values",
+      "itemCount": 48,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/political-quiz-uk.json"
+    },
+    {
+      "slug": "us-citizenship-test",
+      "title": "US Citizenship Test Practice",
+      "url": "https://ioquiz.com/tests/us-citizenship-test",
+      "category": "IQ & Knowledge",
+      "itemCount": 120,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0 + US-Gov",
+      "file": "tests/us-citizenship-test.json"
+    },
+    {
+      "slug": "political-quiz-us",
+      "title": "US Political Quiz",
+      "url": "https://ioquiz.com/tests/political-quiz-us",
+      "category": "Politics & Values",
+      "itemCount": 48,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/political-quiz-us.json"
+    },
+    {
+      "slug": "what-is-my-biggest-weakness",
+      "title": "What Is My Biggest Weakness?",
+      "url": "https://ioquiz.com/tests/what-is-my-biggest-weakness",
+      "category": "Personality",
+      "itemCount": 18,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-is-my-biggest-weakness.json"
+    },
+    {
+      "slug": "what-is-my-hidden-talent",
+      "title": "What Is My Hidden Talent?",
+      "url": "https://ioquiz.com/tests/what-is-my-hidden-talent",
+      "category": "Personality",
+      "itemCount": 18,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-is-my-hidden-talent.json"
+    },
+    {
+      "slug": "what-is-stopping-me-from-success",
+      "title": "What Is Stopping Me from Success?",
+      "url": "https://ioquiz.com/tests/what-is-stopping-me-from-success",
+      "category": "Career & Work",
+      "itemCount": 18,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-is-stopping-me-from-success.json"
+    },
+    {
+      "slug": "friendship-style",
+      "title": "What Kind of Friend Are You?",
+      "url": "https://ioquiz.com/tests/friendship-style",
+      "category": "Love & Relationships",
+      "itemCount": 36,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/friendship-style.json"
+    },
+    {
+      "slug": "life-destiny-quiz",
+      "title": "What Kind of Life Will I Have?",
+      "url": "https://ioquiz.com/tests/life-destiny-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/life-destiny-quiz.json"
+    },
+    {
+      "slug": "what-philosophy-am-i",
+      "title": "What Philosophy Am I?",
+      "url": "https://ioquiz.com/tests/what-philosophy-am-i",
+      "category": "Personality",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-philosophy-am-i.json"
+    },
+    {
+      "slug": "genius-type-quiz",
+      "title": "What Type of Genius Are You?",
+      "url": "https://ioquiz.com/tests/genius-type-quiz",
+      "category": "Career & Work",
+      "itemCount": 36,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/genius-type-quiz.json"
+    },
+    {
+      "slug": "life-at-40-quiz",
+      "title": "What Will Your Life Look Like at 40?",
+      "url": "https://ioquiz.com/tests/life-at-40-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 40,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/life-at-40-quiz.json"
+    },
+    {
+      "slug": "which-chinese-philosophy-are-you",
+      "title": "Which Chinese Philosophy Are You?",
+      "url": "https://ioquiz.com/tests/which-chinese-philosophy-are-you",
+      "category": "Personality",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/which-chinese-philosophy-are-you.json"
+    },
+    {
+      "slug": "which-decade-do-i-belong-in",
+      "title": "Which Decade Do I Belong In?",
+      "url": "https://ioquiz.com/tests/which-decade-do-i-belong-in",
+      "category": "Fun Quizzes",
+      "itemCount": 36,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/which-decade-do-i-belong-in.json"
+    },
+    {
+      "slug": "which-tarot-card-are-you",
+      "title": "Which Tarot Card Are You?",
+      "url": "https://ioquiz.com/tests/which-tarot-card-are-you",
+      "category": "Fun Quizzes",
+      "itemCount": 22,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/which-tarot-card-are-you.json"
+    },
+    {
+      "slug": "who-were-you-in-a-past-life",
+      "title": "Who Were You in a Past Life?",
+      "url": "https://ioquiz.com/tests/who-were-you-in-a-past-life",
+      "category": "Fun Quizzes",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/who-were-you-in-a-past-life.json"
+    },
+    {
+      "slug": "why-am-i-still-single-quiz",
+      "title": "Why Am I Still Single? Quiz",
+      "url": "https://ioquiz.com/tests/why-am-i-still-single-quiz",
+      "category": "Love & Relationships",
+      "itemCount": 12,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/why-am-i-still-single-quiz.json"
+    },
+    {
+      "slug": "will-ai-replace-my-job",
+      "title": "Will AI Replace My Job?",
+      "url": "https://ioquiz.com/tests/will-ai-replace-my-job",
+      "category": "Career & Work",
+      "itemCount": 20,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/will-ai-replace-my-job.json"
+    },
+    {
+      "slug": "world-geography",
+      "title": "World Geography Quiz",
+      "url": "https://ioquiz.com/tests/world-geography",
+      "category": "IQ & Knowledge",
+      "itemCount": 36,
+      "format": "correct_answers",
+      "license": "CC-BY-4.0",
+      "file": "tests/world-geography.json"
+    }
+  ]
+}

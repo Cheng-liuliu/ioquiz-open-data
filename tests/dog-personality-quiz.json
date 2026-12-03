@@ -1,0 +1,276 @@
+{
+  "slug": "dog-personality-quiz",
+  "title": "Dog Personality Quiz",
+  "description": "This dog personality quiz scores five dog traits to show whether your dog is a social butterfly, go-getter, star pupil, peacemaker or sensitive soul.",
+  "url": "https://ioquiz.com/tests/dog-personality-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 30,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on the Monash Canine Personality Questionnaire (Ley et al., 2009)",
+    "license": "Items are original ioquiz text",
+    "note": "The five traits follow a published dog personality model. All items are original, written by ioquiz, and none is copied from the questionnaire or from another quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does this describe your dog?",
+    "dimensions": [
+      {
+        "id": "extra",
+        "label": "Lively",
+        "lowLabel": "Mellow",
+        "highLabel": "Lively and outgoing"
+      },
+      {
+        "id": "motiv",
+        "label": "Driven",
+        "lowLabel": "Easily satisfied",
+        "highLabel": "Driven"
+      },
+      {
+        "id": "train",
+        "label": "Eager learner",
+        "lowLabel": "Independent",
+        "highLabel": "Eager to learn"
+      },
+      {
+        "id": "amic",
+        "label": "Easygoing with others",
+        "lowLabel": "Prickly",
+        "highLabel": "Easygoing"
+      },
+      {
+        "id": "neurotic",
+        "label": "Nervous",
+        "lowLabel": "Bold",
+        "highLabel": "Nervous and sensitive"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "My dog is playful and full of energy.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m1",
+      "type": "likert",
+      "prompt": "My dog will work hard for a treat or a toy.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "My dog picks up new commands quickly.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "My dog gets along with unfamiliar dogs.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n1",
+      "type": "likert",
+      "prompt": "My dog is startled by loud or sudden noises.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "My dog loves meeting people and other dogs.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m2",
+      "type": "likert",
+      "prompt": "My dog keeps going at a puzzle or game until it gets the reward.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "My dog watches me for what to do next.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "My dog stays calm when it is bothered or pushed.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n2",
+      "type": "likert",
+      "prompt": "My dog gets anxious when left alone.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "My dog gets excited easily over small things.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m3",
+      "type": "likert",
+      "prompt": "My dog is determined when it wants something.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "My dog listens even when there are distractions.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My dog shares toys and space without a fuss.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n3",
+      "type": "likert",
+      "prompt": "My dog is wary of new people or places.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "My dog is always up for an adventure.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m4",
+      "type": "likert",
+      "prompt": "My dog is obsessed with a favorite toy or ball.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "My dog enjoys training sessions.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "My dog is gentle with children and smaller animals.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n4",
+      "type": "likert",
+      "prompt": "My dog trembles, hides or clings when it is stressed.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "My dog is outgoing in new places.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m5",
+      "type": "likert",
+      "prompt": "My dog is persistent and does not give up easily.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "My dog stays focused on me on walks.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My dog lets small conflicts go.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n5",
+      "type": "likert",
+      "prompt": "My dog takes a long time to calm down after a scare.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "My dog needs lots of exercise to settle down.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "m6",
+      "type": "likert",
+      "prompt": "My dog keeps trying when something does not work.",
+      "dimension": "motiv",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "My dog remembers what it has learned.",
+      "dimension": "train",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "My dog is relaxed around strangers.",
+      "dimension": "amic",
+      "reverse": false
+    },
+    {
+      "id": "n6",
+      "type": "likert",
+      "prompt": "My dog is sensitive to changes in the household.",
+      "dimension": "neurotic",
+      "reverse": false
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "slug": "highly-sensitive-person-test",
+  "title": "Highly Sensitive Person Test (HSP Test)",
+  "description": "This highly sensitive person test measures how sensitive you are, from lower to very high, and which part of the HSP trait is strongest.",
+  "url": "https://ioquiz.com/tests/highly-sensitive-person-test",
+  "category": "Personality",
+  "itemCount": 32,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on the DOES framework and HSPS themes",
+    "license": "Items are original ioquiz text",
+    "note": "The four factors follow the DOES framework. All items are original, written by ioquiz, and none is copied from the Highly Sensitive Person Scale or other published tests."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe you?",
+    "dimensions": [
+      {
+        "id": "depth",
+        "label": "Depth of processing",
+        "lowLabel": "Quick and simple",
+        "highLabel": "Thinks it through"
+      },
+      {
+        "id": "overstimulation",
+        "label": "Overstimulation",
+        "lowLabel": "Thrives on busy",
+        "highLabel": "Overloads easily"
+      },
+      {
+        "id": "empathy",
+        "label": "Emotional reactivity and empathy",
+        "lowLabel": "Detached",
+        "highLabel": "Feels it deeply"
+      },
+      {
+        "id": "subtle",
+        "label": "Subtle sensing",
+        "lowLabel": "Takes it in stride",
+        "highLabel": "Notices everything"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I think a lot about a decision before I make it, weighing every outcome.",
+      "dimension": "depth",
+      "reverse": false
+    },
+    {
+      "id": "o1",
+      "type": "likert",
+      "prompt": "When a lot is happening at once, I feel rattled and cannot think straight.",
+      "dimension": "overstimulation",
+      "reverse": false
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "Other people's moods rub off on me quickly.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "Bright lights, strong smells or loud noises bother me more than most people.",
+      "dimension": "subtle",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I make decisions quickly without thinking them over much.",
+      "dimension": "depth",
+      "reverse": true
+    },
+    {
+      "id": "o2",
+      "type": "likert",
+      "prompt": "I stay calm when I have too many things to do at once.",
+      "dimension": "overstimulation",
+      "reverse": true
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "It is easy for me to stay detached when others are upset.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "Strong smells and loud noise hardly bother me.",
+      "dimension": "subtle",
+      "reverse": true
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I have a rich inner life, full of thoughts and imagination.",
+      "dimension": "depth",
+      "reverse": false
+    },
+    {
+      "id": "o3",
+      "type": "likert",
+      "prompt": "After a busy day I need to withdraw somewhere quiet and dim.",
+      "dimension": "overstimulation",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I am deeply moved by music, art or nature.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I notice small changes in a room, such as a moved object or a new scent.",
+      "dimension": "subtle",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I rarely dwell on things once they are done.",
+      "dimension": "depth",
+      "reverse": true
+    },
+    {
+      "id": "o4",
+      "type": "likert",
+      "prompt": "I can work well in a loud, crowded place.",
+      "dimension": "overstimulation",
+      "reverse": true
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "Sad stories and movies do not affect me much.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I often miss small changes in my surroundings.",
+      "dimension": "subtle",
+      "reverse": true
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "Small experiences often set off long chains of thought in me.",
+      "dimension": "depth",
+      "reverse": false
+    },
+    {
+      "id": "o5",
+      "type": "likert",
+      "prompt": "Being watched while I work makes me do worse.",
+      "dimension": "overstimulation",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I cry or feel moved more easily than most people I know.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "Scratchy fabrics or tight clothes bother me.",
+      "dimension": "subtle",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I prefer simple, direct answers to digging into nuance.",
+      "dimension": "depth",
+      "reverse": true
+    },
+    {
+      "id": "o6",
+      "type": "likert",
+      "prompt": "I recover from a hectic day without needing time alone.",
+      "dimension": "overstimulation",
+      "reverse": true
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "Other people's feelings rarely change my own mood.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I can ignore uncomfortable clothing without any trouble.",
+      "dimension": "subtle",
+      "reverse": true
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I notice deeper meanings in things other people take at face value.",
+      "dimension": "depth",
+      "reverse": false
+    },
+    {
+      "id": "o7",
+      "type": "likert",
+      "prompt": "Hunger, tiredness or a packed schedule hits my mood harder than it seems to hit others.",
+      "dimension": "overstimulation",
+      "reverse": false
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I feel physically uneasy when someone near me is upset.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I pick up on small shifts in someone's tone or expression.",
+      "dimension": "subtle",
+      "reverse": false
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I am more practical than reflective.",
+      "dimension": "depth",
+      "reverse": true
+    },
+    {
+      "id": "o8",
+      "type": "likert",
+      "prompt": "Having someone watch me work does not bother me.",
+      "dimension": "overstimulation",
+      "reverse": true
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "Music and art rarely stir strong feelings in me.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I seldom notice a change in someone's mood from their face.",
+      "dimension": "subtle",
+      "reverse": true
+    }
+  ]
+}

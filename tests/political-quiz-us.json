@@ -1,0 +1,408 @@
+{
+  "slug": "political-quiz-us",
+  "title": "US Political Quiz",
+  "description": "This US political quiz scores your views on six scales and finds the closest of twelve political positions, with no party labels.",
+  "url": "https://ioquiz.com/tests/political-quiz-us",
+  "category": "Politics & Values",
+  "itemCount": 48,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original political values statements (ioquiz)",
+    "license": "Site original content",
+    "note": "All statements are original. The six-scale framework draws on the public, MIT-licensed 8values and 9Axes axis definitions; no question text, weighting or result label is reproduced from them."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Strongly disagree",
+      "Disagree",
+      "Neither agree nor disagree",
+      "Agree",
+      "Strongly agree"
+    ],
+    "scaleHint": "How much do you agree with this statement?",
+    "dimensions": [
+      {
+        "id": "economy",
+        "label": "Economy",
+        "lowLabel": "Public provision",
+        "highLabel": "Market choice"
+      },
+      {
+        "id": "liberty",
+        "label": "Civil Liberties",
+        "lowLabel": "Civil liberty",
+        "highLabel": "Order and security"
+      },
+      {
+        "id": "culture",
+        "label": "Culture",
+        "lowLabel": "Tradition",
+        "highLabel": "Social change"
+      },
+      {
+        "id": "world",
+        "label": "Foreign Policy",
+        "lowLabel": "National priority",
+        "highLabel": "International cooperation"
+      },
+      {
+        "id": "scale",
+        "label": "Local vs National",
+        "lowLabel": "Local decisions",
+        "highLabel": "National standards"
+      },
+      {
+        "id": "change",
+        "label": "Pace of Change",
+        "lowLabel": "Gradual steps",
+        "highLabel": "Systemic reform"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "likert",
+      "prompt": "Markets allocate resources better than central plans do.",
+      "dimension": "economy",
+      "reverse": false
+    },
+    {
+      "id": "q2",
+      "type": "likert",
+      "prompt": "Lower taxes leave people freer to decide how their money is used.",
+      "dimension": "economy",
+      "reverse": false
+    },
+    {
+      "id": "q3",
+      "type": "likert",
+      "prompt": "Essential services should be guaranteed publicly even if that requires higher taxes.",
+      "dimension": "economy",
+      "reverse": true
+    },
+    {
+      "id": "q4",
+      "type": "likert",
+      "prompt": "A wide gap between the richest and the rest is a problem government should correct.",
+      "dimension": "economy",
+      "reverse": true
+    },
+    {
+      "id": "q5",
+      "type": "likert",
+      "prompt": "A national program should not require states to widen who qualifies for public health coverage.",
+      "dimension": "economy",
+      "reverse": false
+    },
+    {
+      "id": "q6",
+      "type": "likert",
+      "prompt": "Employers and workers should settle pay without a national wage floor.",
+      "dimension": "economy",
+      "reverse": false
+    },
+    {
+      "id": "q7",
+      "type": "likert",
+      "prompt": "Federal funding should guarantee a baseline of public health coverage in every state.",
+      "dimension": "economy",
+      "reverse": true
+    },
+    {
+      "id": "q8",
+      "type": "likert",
+      "prompt": "A national tax on the wealthiest households is a fair way to fund shared services.",
+      "dimension": "economy",
+      "reverse": true
+    },
+    {
+      "id": "q9",
+      "type": "likert",
+      "prompt": "Public safety can justify some limits on personal privacy.",
+      "dimension": "liberty",
+      "reverse": false
+    },
+    {
+      "id": "q10",
+      "type": "likert",
+      "prompt": "Strong institutions matter more than unlimited individual discretion.",
+      "dimension": "liberty",
+      "reverse": false
+    },
+    {
+      "id": "q11",
+      "type": "likert",
+      "prompt": "People should be free to say things others find offensive.",
+      "dimension": "liberty",
+      "reverse": true
+    },
+    {
+      "id": "q12",
+      "type": "likert",
+      "prompt": "The state should stay out of private choices between consenting adults.",
+      "dimension": "liberty",
+      "reverse": true
+    },
+    {
+      "id": "q13",
+      "type": "likert",
+      "prompt": "Federal agencies should have broad monitoring powers when they cite national security.",
+      "dimension": "liberty",
+      "reverse": false
+    },
+    {
+      "id": "q14",
+      "type": "likert",
+      "prompt": "Local police should have wider stop-and-search powers to keep streets safe.",
+      "dimension": "liberty",
+      "reverse": false
+    },
+    {
+      "id": "q15",
+      "type": "likert",
+      "prompt": "Speech on campus should be protected even when most people there find it offensive.",
+      "dimension": "liberty",
+      "reverse": true
+    },
+    {
+      "id": "q16",
+      "type": "likert",
+      "prompt": "The Constitution should block officials from reading private correspondence without a warrant.",
+      "dimension": "liberty",
+      "reverse": true
+    },
+    {
+      "id": "q17",
+      "type": "likert",
+      "prompt": "Social norms should be re-examined when they no longer fit how people live.",
+      "dimension": "culture",
+      "reverse": false
+    },
+    {
+      "id": "q18",
+      "type": "likert",
+      "prompt": "New research should reshape long-standing customs when the evidence is clear.",
+      "dimension": "culture",
+      "reverse": false
+    },
+    {
+      "id": "q19",
+      "type": "likert",
+      "prompt": "Traditions carry practical wisdom that should not be discarded quickly.",
+      "dimension": "culture",
+      "reverse": true
+    },
+    {
+      "id": "q20",
+      "type": "likert",
+      "prompt": "A community is steadier when it keeps familiar ways of doing things.",
+      "dimension": "culture",
+      "reverse": true
+    },
+    {
+      "id": "q21",
+      "type": "likert",
+      "prompt": "Public schools should update curricula when research changes what we know.",
+      "dimension": "culture",
+      "reverse": false
+    },
+    {
+      "id": "q22",
+      "type": "likert",
+      "prompt": "Workplaces should be expected to adapt to changing norms about identity and family.",
+      "dimension": "culture",
+      "reverse": false
+    },
+    {
+      "id": "q23",
+      "type": "likert",
+      "prompt": "Long-standing local customs deserve protection even when they slow change.",
+      "dimension": "culture",
+      "reverse": true
+    },
+    {
+      "id": "q24",
+      "type": "likert",
+      "prompt": "Community traditions should carry more weight than new national guidance.",
+      "dimension": "culture",
+      "reverse": true
+    },
+    {
+      "id": "q25",
+      "type": "likert",
+      "prompt": "Cross-border problems are better solved through shared institutions.",
+      "dimension": "world",
+      "reverse": false
+    },
+    {
+      "id": "q26",
+      "type": "likert",
+      "prompt": "Countries gain more from coordinated rules than from going alone.",
+      "dimension": "world",
+      "reverse": false
+    },
+    {
+      "id": "q27",
+      "type": "likert",
+      "prompt": "A country should put its own interests first when international rules get in the way.",
+      "dimension": "world",
+      "reverse": true
+    },
+    {
+      "id": "q28",
+      "type": "likert",
+      "prompt": "International commitments should never override a national decision.",
+      "dimension": "world",
+      "reverse": true
+    },
+    {
+      "id": "q29",
+      "type": "likert",
+      "prompt": "The country should work through international bodies even when that narrows its own options.",
+      "dimension": "world",
+      "reverse": false
+    },
+    {
+      "id": "q30",
+      "type": "likert",
+      "prompt": "Shared trade and climate rules are worth accepting some loss of autonomy.",
+      "dimension": "world",
+      "reverse": false
+    },
+    {
+      "id": "q31",
+      "type": "likert",
+      "prompt": "Treaties should never bind the country when its own interests point elsewhere.",
+      "dimension": "world",
+      "reverse": true
+    },
+    {
+      "id": "q32",
+      "type": "likert",
+      "prompt": "Foreign aid should be cut before domestic programs are touched.",
+      "dimension": "world",
+      "reverse": true
+    },
+    {
+      "id": "q33",
+      "type": "likert",
+      "prompt": "Basic rules should be the same everywhere in a country.",
+      "dimension": "scale",
+      "reverse": false
+    },
+    {
+      "id": "q34",
+      "type": "likert",
+      "prompt": "National standards prevent local areas from falling behind.",
+      "dimension": "scale",
+      "reverse": false
+    },
+    {
+      "id": "q35",
+      "type": "likert",
+      "prompt": "Local communities should be free to set rules that fit their own conditions.",
+      "dimension": "scale",
+      "reverse": true
+    },
+    {
+      "id": "q36",
+      "type": "likert",
+      "prompt": "Decisions are usually better when made close to the people affected.",
+      "dimension": "scale",
+      "reverse": true
+    },
+    {
+      "id": "q37",
+      "type": "likert",
+      "prompt": "A single national rule should override differing state laws on the same issue.",
+      "dimension": "scale",
+      "reverse": false
+    },
+    {
+      "id": "q38",
+      "type": "likert",
+      "prompt": "Federal standards should keep state-level services from varying too widely.",
+      "dimension": "scale",
+      "reverse": false
+    },
+    {
+      "id": "q39",
+      "type": "likert",
+      "prompt": "States should be free to run their own health and education programs differently.",
+      "dimension": "scale",
+      "reverse": true
+    },
+    {
+      "id": "q40",
+      "type": "likert",
+      "prompt": "County and city officials understand local needs better than a national agency does.",
+      "dimension": "scale",
+      "reverse": true
+    },
+    {
+      "id": "q41",
+      "type": "likert",
+      "prompt": "When a system keeps producing the same problem, the whole design should be replaced.",
+      "dimension": "change",
+      "reverse": false
+    },
+    {
+      "id": "q42",
+      "type": "likert",
+      "prompt": "Large reforms are worth the disruption if the current setup is unfair.",
+      "dimension": "change",
+      "reverse": false
+    },
+    {
+      "id": "q43",
+      "type": "likert",
+      "prompt": "Small pilots are safer than changing a whole system at once.",
+      "dimension": "change",
+      "reverse": true
+    },
+    {
+      "id": "q44",
+      "type": "likert",
+      "prompt": "Change should build on what already works rather than start over.",
+      "dimension": "change",
+      "reverse": true
+    },
+    {
+      "id": "q45",
+      "type": "likert",
+      "prompt": "When a federal program keeps failing, Congress should replace it rather than amend it again.",
+      "dimension": "change",
+      "reverse": false
+    },
+    {
+      "id": "q46",
+      "type": "likert",
+      "prompt": "A flawed system of government should be rebuilt even if the transition is disruptive.",
+      "dimension": "change",
+      "reverse": false
+    },
+    {
+      "id": "q47",
+      "type": "likert",
+      "prompt": "Incremental changes to existing programs are safer than a wholesale redesign.",
+      "dimension": "change",
+      "reverse": true
+    },
+    {
+      "id": "q48",
+      "type": "likert",
+      "prompt": "Reform should start with a pilot in a few states before anything national.",
+      "dimension": "change",
+      "reverse": true
+    }
+  ]
+}

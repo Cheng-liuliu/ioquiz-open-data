@@ -1,0 +1,326 @@
+{
+  "slug": "communication-style",
+  "title": "Communication Style Test",
+  "description": "This communication style test measures how assertively you say what you need, how you show care and how well you listen.",
+  "url": "https://ioquiz.com/tests/communication-style",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; a few are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "assertiveness",
+        "label": "Assertiveness",
+        "lowLabel": "Hints",
+        "highLabel": "States it"
+      },
+      {
+        "id": "warmth",
+        "label": "Warmth",
+        "lowLabel": "Reserved",
+        "highLabel": "Signals care"
+      },
+      {
+        "id": "attentiveness",
+        "label": "Attentiveness",
+        "lowLabel": "Waits to speak",
+        "highLabel": "Actually listens"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "I state what I need without hinting at it.",
+      "dimension": "assertiveness",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "I can disagree with someone in the room, not afterwards.",
+      "dimension": "assertiveness",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "I hint at what I want instead of saying it.",
+      "dimension": "assertiveness",
+      "reverse": true
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "I let decisions happen to me rather than weighing in.",
+      "dimension": "assertiveness",
+      "reverse": true
+    },
+    {
+      "id": "w1",
+      "type": "likert",
+      "prompt": "I make sure people can tell I am glad to see them.",
+      "dimension": "warmth",
+      "reverse": false
+    },
+    {
+      "id": "w2",
+      "type": "likert",
+      "prompt": "I check in on people when something has gone wrong for them.",
+      "dimension": "warmth",
+      "reverse": false
+    },
+    {
+      "id": "w3",
+      "type": "likert",
+      "prompt": "I keep my tone flat even when I am pleased.",
+      "dimension": "warmth",
+      "reverse": true
+    },
+    {
+      "id": "w4",
+      "type": "likert",
+      "prompt": "People sometimes find me colder than I intend to be.",
+      "dimension": "warmth",
+      "reverse": true
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "I let people finish before I start shaping my reply.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "I ask a follow-up question rather than moving to my own story.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I am usually waiting for my turn to speak.",
+      "dimension": "attentiveness",
+      "reverse": true
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I miss what someone meant because I was preparing what to say.",
+      "dimension": "attentiveness",
+      "reverse": true
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "I can ask for a change without framing it as an apology.",
+      "dimension": "assertiveness",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "I wait to be asked before I give my view.",
+      "dimension": "assertiveness",
+      "reverse": true
+    },
+    {
+      "id": "w5",
+      "type": "likert",
+      "prompt": "I say out loud that I am glad to hear from someone.",
+      "dimension": "warmth",
+      "reverse": false
+    },
+    {
+      "id": "w6",
+      "type": "likert",
+      "prompt": "I assume people know I care without being told.",
+      "dimension": "warmth",
+      "reverse": true
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "I notice when someone has stopped saying much.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "I finish other people's sentences to move things along.",
+      "dimension": "attentiveness",
+      "reverse": true
+    },
+    {
+      "id": "ipip_communication-style_1",
+      "type": "likert",
+      "prompt": "I take charge.",
+      "dimension": "assertiveness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:1"
+      }
+    },
+    {
+      "id": "ipip_communication-style_2",
+      "type": "likert",
+      "prompt": "I wait for others to lead the way.",
+      "dimension": "assertiveness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E3:m1"
+      }
+    },
+    {
+      "id": "ipip_communication-style_3",
+      "type": "likert",
+      "prompt": "I make friends easily.",
+      "dimension": "warmth",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:1"
+      }
+    },
+    {
+      "id": "ipip_communication-style_4",
+      "type": "likert",
+      "prompt": "I avoid contacts with others.",
+      "dimension": "warmth",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:m1"
+      }
+    },
+    {
+      "id": "ipip_communication-style_5",
+      "type": "likert",
+      "prompt": "I can tell what someone is really asking for.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "ipip_communication-style_6",
+      "type": "likert",
+      "prompt": "I am not interested in other people's problems.",
+      "dimension": "attentiveness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:m1"
+      }
+    },
+    {
+      "id": "cs25",
+      "type": "likert",
+      "prompt": "I say when something is not working for me.",
+      "dimension": "assertiveness",
+      "reverse": false
+    },
+    {
+      "id": "cs26",
+      "type": "likert",
+      "prompt": "I let a problem continue rather than raise it.",
+      "dimension": "assertiveness",
+      "reverse": true
+    },
+    {
+      "id": "cs27",
+      "type": "likert",
+      "prompt": "I can ask for more time without apologizing for it.",
+      "dimension": "assertiveness",
+      "reverse": false
+    },
+    {
+      "id": "cs28",
+      "type": "likert",
+      "prompt": "I agree to things I do not want rather than say no.",
+      "dimension": "assertiveness",
+      "reverse": true
+    },
+    {
+      "id": "cs29",
+      "type": "likert",
+      "prompt": "I greet people like I am happy they arrived.",
+      "dimension": "warmth",
+      "reverse": false
+    },
+    {
+      "id": "cs30",
+      "type": "likert",
+      "prompt": "I keep my distance until someone else makes the first move.",
+      "dimension": "warmth",
+      "reverse": true
+    },
+    {
+      "id": "cs31",
+      "type": "likert",
+      "prompt": "I remember small things people told me and ask about them.",
+      "dimension": "warmth",
+      "reverse": false
+    },
+    {
+      "id": "cs32",
+      "type": "likert",
+      "prompt": "I forget to ask how someone's week went.",
+      "dimension": "warmth",
+      "reverse": true
+    },
+    {
+      "id": "cs33",
+      "type": "likert",
+      "prompt": "I can repeat back what someone said before I answer.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "cs34",
+      "type": "likert",
+      "prompt": "I think about my reply while the other person is still talking.",
+      "dimension": "attentiveness",
+      "reverse": true
+    },
+    {
+      "id": "cs35",
+      "type": "likert",
+      "prompt": "I notice a change in someone's voice before they mention it.",
+      "dimension": "attentiveness",
+      "reverse": false
+    },
+    {
+      "id": "cs36",
+      "type": "likert",
+      "prompt": "I realize later that I missed what someone was implying.",
+      "dimension": "attentiveness",
+      "reverse": true
+    }
+  ]
+}

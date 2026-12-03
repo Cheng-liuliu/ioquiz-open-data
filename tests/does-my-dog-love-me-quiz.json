@@ -1,0 +1,228 @@
+{
+  "slug": "does-my-dog-love-me-quiz",
+  "title": "Does My Dog Love Me Quiz",
+  "description": "This does my dog love me quiz reads your dog's everyday behavior to show how strong its bond with you is and how it shows love.",
+  "url": "https://ioquiz.com/tests/does-my-dog-love-me-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on dog attachment and bonding research behaviors",
+    "license": "Items are original ioquiz text",
+    "note": "The four areas follow the behaviors studied in dog and human bonding research. All items are original, written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Always"
+    ],
+    "scaleHint": "How often is this true of your dog?",
+    "dimensions": [
+      {
+        "id": "seeks",
+        "label": "Seeks you out",
+        "lowLabel": "Independent",
+        "highLabel": "Always near you"
+      },
+      {
+        "id": "affection",
+        "label": "Shows affection",
+        "lowLabel": "Reserved",
+        "highLabel": "Openly loving"
+      },
+      {
+        "id": "trust",
+        "label": "Calm and secure",
+        "lowLabel": "On guard",
+        "highLabel": "Fully at ease"
+      },
+      {
+        "id": "tuned",
+        "label": "Tuned in to you",
+        "lowLabel": "Absorbed in own world",
+        "highLabel": "Reads you closely"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "My dog rushes to greet me with a wagging body when I come home.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "My dog leans into me or snuggles up when we are sitting together.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "My dog sleeps deeply with me in the room.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u1",
+      "type": "likert",
+      "prompt": "My dog looks to me for a cue when it is unsure about something.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "My dog follows me from room to room.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "My dog licks or nuzzles my hands or face.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "My dog rolls over to show its belly when I am near.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u2",
+      "type": "likert",
+      "prompt": "My dog comes and stays close when I am sad or upset.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "My dog chooses to lie near me, or against me, when it could be anywhere.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My dog holds soft, relaxed eye contact with me.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "My dog's ears, face and body look loose and relaxed when I come close.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u3",
+      "type": "likert",
+      "prompt": "My dog responds quickly to my voice and its name.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "My dog checks back with me on walks, looking round to see where I am.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "My dog rests its head on my lap or my foot.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "My dog settles quickly after a scare when I am next to it.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u4",
+      "type": "likert",
+      "prompt": "My dog watches my face when I speak.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "My dog brings me toys or other objects to share.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My dog lets out a long, contented sigh when it settles beside me.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "My dog lets me handle its paws, ears and mouth without tensing.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u5",
+      "type": "likert",
+      "prompt": "My dog matches my mood, calm when I am calm and playful when I am playful.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "My dog waits by the door or window when I am out.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "My dog's whole body wiggles when I talk to it in a happy voice.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "My dog plays or explores freely when I am close by.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u6",
+      "type": "likert",
+      "prompt": "My dog knows my routines and is waiting in the right place at the right time.",
+      "dimension": "tuned",
+      "reverse": false
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "slug": "attachment-style",
+  "title": "Attachment Style Test",
+  "description": "This attachment style test measures how you handle closeness and distance and places you on the secure, anxious, avoidant and fearful patterns.",
+  "url": "https://ioquiz.com/tests/attachment-style",
+  "category": "Love & Relationships",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; a few are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "secure",
+        "label": "Secure",
+        "lowLabel": "Guarded",
+        "highLabel": "At ease"
+      },
+      {
+        "id": "anxious",
+        "label": "Anxious",
+        "lowLabel": "Steady",
+        "highLabel": "Monitoring"
+      },
+      {
+        "id": "avoidant",
+        "label": "Avoidant",
+        "lowLabel": "Open",
+        "highLabel": "Self-reliant"
+      },
+      {
+        "id": "fearful",
+        "label": "Fearful",
+        "lowLabel": "Consistent",
+        "highLabel": "Pulled both ways"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I find it easy to be close to people I care about.",
+      "dimension": "secure",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I trust that the people who matter to me will stay.",
+      "dimension": "secure",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I keep part of myself back, even with people I love.",
+      "dimension": "secure",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I expect people to leave before I get too comfortable.",
+      "dimension": "secure",
+      "reverse": true
+    },
+    {
+      "id": "x1",
+      "type": "likert",
+      "prompt": "I need a fair amount of reassurance that I am still wanted.",
+      "dimension": "anxious",
+      "reverse": false
+    },
+    {
+      "id": "x2",
+      "type": "likert",
+      "prompt": "I notice small changes in someone's tone and assume the worst.",
+      "dimension": "anxious",
+      "reverse": false
+    },
+    {
+      "id": "x3",
+      "type": "likert",
+      "prompt": "I stay steady even when someone I care about is quiet with me.",
+      "dimension": "anxious",
+      "reverse": true
+    },
+    {
+      "id": "x4",
+      "type": "likert",
+      "prompt": "Being apart from someone I care about does not unsettle me.",
+      "dimension": "anxious",
+      "reverse": true
+    },
+    {
+      "id": "v1",
+      "type": "likert",
+      "prompt": "I would rather handle a problem alone than ask for help.",
+      "dimension": "avoidant",
+      "reverse": false
+    },
+    {
+      "id": "v2",
+      "type": "likert",
+      "prompt": "When someone gets too close, I start looking for an exit.",
+      "dimension": "avoidant",
+      "reverse": false
+    },
+    {
+      "id": "v3",
+      "type": "likert",
+      "prompt": "I say what is bothering me instead of pulling away.",
+      "dimension": "avoidant",
+      "reverse": true
+    },
+    {
+      "id": "v4",
+      "type": "likert",
+      "prompt": "I let people see me when I am not doing well.",
+      "dimension": "avoidant",
+      "reverse": true
+    },
+    {
+      "id": "f1",
+      "type": "likert",
+      "prompt": "I want closeness and find it frightening at the same time.",
+      "dimension": "fearful",
+      "reverse": false
+    },
+    {
+      "id": "f2",
+      "type": "likert",
+      "prompt": "I pull people in, then find reasons to step back.",
+      "dimension": "fearful",
+      "reverse": false
+    },
+    {
+      "id": "f3",
+      "type": "likert",
+      "prompt": "I can be close and independent without much inner conflict.",
+      "dimension": "fearful",
+      "reverse": true
+    },
+    {
+      "id": "f4",
+      "type": "likert",
+      "prompt": "My feelings about closeness stay fairly consistent.",
+      "dimension": "fearful",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I can ask for what I need without apologizing for needing it.",
+      "dimension": "secure",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I assume a disagreement means the relationship is in trouble.",
+      "dimension": "secure",
+      "reverse": true
+    },
+    {
+      "id": "x5",
+      "type": "likert",
+      "prompt": "I read a delayed reply as a sign that something has changed.",
+      "dimension": "anxious",
+      "reverse": false
+    },
+    {
+      "id": "x6",
+      "type": "likert",
+      "prompt": "I can go a day without hearing from someone and feel fine about it.",
+      "dimension": "anxious",
+      "reverse": true
+    },
+    {
+      "id": "v5",
+      "type": "likert",
+      "prompt": "I keep conversations about feelings short.",
+      "dimension": "avoidant",
+      "reverse": false
+    },
+    {
+      "id": "v6",
+      "type": "likert",
+      "prompt": "I lean on the people close to me when something goes wrong.",
+      "dimension": "avoidant",
+      "reverse": true
+    },
+    {
+      "id": "f7",
+      "type": "likert",
+      "prompt": "Being close to someone makes me watch for the moment it turns.",
+      "dimension": "fearful",
+      "reverse": false
+    },
+    {
+      "id": "f8",
+      "type": "likert",
+      "prompt": "I trust that closeness will not cost me my independence.",
+      "dimension": "fearful",
+      "reverse": true
+    },
+    {
+      "id": "ipip_attachment-style_1",
+      "type": "likert",
+      "prompt": "I trust others.",
+      "dimension": "secure",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:1"
+      }
+    },
+    {
+      "id": "ipip_attachment-style_2",
+      "type": "likert",
+      "prompt": "I distrust people.",
+      "dimension": "secure",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:m1"
+      }
+    },
+    {
+      "id": "ipip_attachment-style_3",
+      "type": "likert",
+      "prompt": "I worry that I care more than the other person does.",
+      "dimension": "anxious",
+      "reverse": false
+    },
+    {
+      "id": "ipip_attachment-style_4",
+      "type": "likert",
+      "prompt": "I do not need to check whether someone still likes me.",
+      "dimension": "anxious",
+      "reverse": true
+    },
+    {
+      "id": "ipip_attachment-style_5",
+      "type": "likert",
+      "prompt": "I feel comfortable around people.",
+      "dimension": "avoidant",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:2"
+      }
+    },
+    {
+      "id": "ipip_attachment-style_6",
+      "type": "likert",
+      "prompt": "I keep others at a distance.",
+      "dimension": "avoidant",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "E1:m2"
+      }
+    },
+    {
+      "id": "ipip_attachment-style_7",
+      "type": "likert",
+      "prompt": "I want to trust people but brace for them to let me down.",
+      "dimension": "fearful",
+      "reverse": false
+    },
+    {
+      "id": "ipip_attachment-style_8",
+      "type": "likert",
+      "prompt": "I can let someone in without bracing for it to go wrong.",
+      "dimension": "fearful",
+      "reverse": true
+    },
+    {
+      "id": "att33",
+      "type": "likert",
+      "prompt": "I can be close to someone and still keep my own life.",
+      "dimension": "secure",
+      "reverse": false
+    },
+    {
+      "id": "att34",
+      "type": "likert",
+      "prompt": "I lose myself in a relationship and then resent it.",
+      "dimension": "secure",
+      "reverse": true
+    },
+    {
+      "id": "att35",
+      "type": "likert",
+      "prompt": "I look for signs that someone is losing interest.",
+      "dimension": "anxious",
+      "reverse": false
+    },
+    {
+      "id": "att36",
+      "type": "likert",
+      "prompt": "I assume things are fine until I am told otherwise.",
+      "dimension": "anxious",
+      "reverse": true
+    },
+    {
+      "id": "att37",
+      "type": "likert",
+      "prompt": "I keep my options open in relationships.",
+      "dimension": "avoidant",
+      "reverse": false
+    },
+    {
+      "id": "att38",
+      "type": "likert",
+      "prompt": "I commit fully once I decide someone matters.",
+      "dimension": "avoidant",
+      "reverse": true
+    },
+    {
+      "id": "att39",
+      "type": "likert",
+      "prompt": "I expect people to hurt me even when they have been kind.",
+      "dimension": "fearful",
+      "reverse": false
+    },
+    {
+      "id": "att40",
+      "type": "likert",
+      "prompt": "I take kindness at face value.",
+      "dimension": "fearful",
+      "reverse": true
+    }
+  ]
+}

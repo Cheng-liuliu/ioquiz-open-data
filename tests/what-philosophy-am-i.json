@@ -1,0 +1,554 @@
+{
+  "slug": "what-philosophy-am-i",
+  "title": "What Philosophy Am I?",
+  "description": "This what philosophy am I quiz matches you to one of eight Western philosophies, from Stoicism to existentialism.",
+  "url": "https://ioquiz.com/tests/what-philosophy-am-i",
+  "category": "Personality",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Eight Western philosophical traditions",
+    "license": "Original items; ideas are in the public domain",
+    "note": "The eight schools follow standard summaries in the Stanford Encyclopedia of Philosophy. All scenarios and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "stoicism",
+        "label": "Stoicism"
+      },
+      {
+        "id": "epicureanism",
+        "label": "Epicureanism"
+      },
+      {
+        "id": "existentialism",
+        "label": "Existentialism"
+      },
+      {
+        "id": "absurdism",
+        "label": "Absurdism"
+      },
+      {
+        "id": "nihilism",
+        "label": "Nihilism"
+      },
+      {
+        "id": "utilitarianism",
+        "label": "Utilitarianism"
+      },
+      {
+        "id": "virtue_ethics",
+        "label": "Virtue ethics"
+      },
+      {
+        "id": "kantian_ethics",
+        "label": "Kantian ethics"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "w1",
+      "type": "single_choice",
+      "prompt": "A trip you planned for months is canceled at the last minute. Your first thought is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Of course it was canceled. Life loves a joke, and I may as well laugh.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "b",
+          "label": "Fine. A quiet week with good food and good company is just as good.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "c",
+          "label": "I can't change that, so what can I still do with the week?",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "d",
+          "label": "Now I get to choose what I really want to do, not what I had planned.",
+          "value": 1,
+          "dimension": "existentialism"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "type": "single_choice",
+      "prompt": "Someone says life has no built-in meaning. You think:",
+      "options": [
+        {
+          "id": "a",
+          "label": "That sounds right, and it doesn't trouble me much.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "b",
+          "label": "Meaning comes from becoming a good person and living well over time.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "c",
+          "label": "Maybe, but suffering is real, and reducing it matters more than the question.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "d",
+          "label": "Even without a cosmic meaning, there are things I must do and must not do.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "type": "single_choice",
+      "prompt": "You have worked hard for a year and nothing seems to be paying off. You tell yourself:",
+      "options": [
+        {
+          "id": "a",
+          "label": "I decide what this effort is for, and I can change it.",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "b",
+          "label": "My effort is mine to give. The result is not. I keep my standards either way.",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "c",
+          "label": "Skill comes from practice. I keep practicing and let the habit do its work.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "d",
+          "label": "In the grand scheme it doesn't matter whether it pays off.",
+          "value": 1,
+          "dimension": "nihilism"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "type": "single_choice",
+      "prompt": "You find a wallet with a lot of cash and an ID in it. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Return it. A small hassle for me is a big relief for them.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "b",
+          "label": "Return it. A clear conscience is the cheapest comfort there is.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "c",
+          "label": "Return it. Keeping what isn't mine is not an option, whatever I would gain.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "d",
+          "label": "Return it, and wonder why the universe handed me this strange little test.",
+          "value": 1,
+          "dimension": "absurdism"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "type": "single_choice",
+      "prompt": "A friend asks what you want from life. You say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Peace of mind, whatever happens.",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "b",
+          "label": "Honestly? I don't expect a grand purpose, and I'm fine with that.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "c",
+          "label": "Good friends, good food, enough money and nothing to dread.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "d",
+          "label": "To leave the world with a little less suffering than I found.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "type": "single_choice",
+      "prompt": "You must choose between a job that pays well and one that feels meaningful. You ask:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Whichever I pick, I will never know for sure if it was right, and I accept that.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "b",
+          "label": "Which one lets me keep my word and my principles?",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "c",
+          "label": "Which choice would I stand behind as truly mine, without hiding behind \"I had to\"?",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "d",
+          "label": "Which one helps me become the person I want to be?",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "type": "single_choice",
+      "prompt": "A sudden setback wrecks your plans for the year. You say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Plans were never guaranteed to matter. I'll shrug and see what comes next.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "b",
+          "label": "I made commitments, and I will honor them however messy this gets.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "c",
+          "label": "Absurd, and a little funny. I'll shake my fist and keep going anyway.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "d",
+          "label": "Adversity is the training ground. I'll respond well.",
+          "value": 1,
+          "dimension": "stoicism"
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "type": "single_choice",
+      "prompt": "You have a completely free Saturday. You would happily:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cook, linger over a long lunch and see one or two close friends.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "b",
+          "label": "Try something new that feels genuinely like me.",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "c",
+          "label": "Work on a skill or a habit I care about.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "d",
+          "label": "Volunteer, or help someone who needs it. Time well spent adds up.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "type": "single_choice",
+      "prompt": "Facing a hard decision, the voice you trust most says:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Could I accept it if everyone in my position did the same?",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "b",
+          "label": "What would a wise and fair person do here?",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "c",
+          "label": "Think clearly, stay calm and do what reason says is right.",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "d",
+          "label": "Pick what lets you sleep soundly and keeps your people close.",
+          "value": 1,
+          "dimension": "epicureanism"
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "type": "single_choice",
+      "prompt": "Someone tells you the universe doesn't care what you do. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Then it's up to us to care for each other, since nobody else will.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "b",
+          "label": "That's the point. I'm free to make my own meaning.",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "c",
+          "label": "Correct. And that means I can stop pretending it does.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "d",
+          "label": "True! So I'll keep living at full volume anyway.",
+          "value": 1,
+          "dimension": "absurdism"
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "type": "single_choice",
+      "prompt": "A rule would hurt one person but help many. You lean toward:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Following the principle. People should not be used as a means to an end.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "b",
+          "label": "Staying calm, thinking it through and accepting whatever outcome follows.",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "c",
+          "label": "Doing what helps the most people, even if it costs the few.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "d",
+          "label": "Owning the choice fully. I can't hand my responsibility to a rule.",
+          "value": 1,
+          "dimension": "existentialism"
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "type": "single_choice",
+      "prompt": "You have just made a mistake in front of other people. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Let it go quickly. An embarrassing minute isn't worth a ruined evening.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "b",
+          "label": "Laugh. We are all improvising in a universe that wrote no script.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "c",
+          "label": "It won't matter in a hundred years, and it hardly matters now.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "d",
+          "label": "Own it, learn from it and add it to my practice for next time.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "type": "single_choice",
+      "prompt": "What bothers you most about modern life?",
+      "options": [
+        {
+          "id": "a",
+          "label": "How little attention goes to character and craft.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "b",
+          "label": "How much preventable suffering is simply ignored.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "c",
+          "label": "The pretense that it all makes sense.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "d",
+          "label": "How much of our worry goes to things we can't control.",
+          "value": 1,
+          "dimension": "stoicism"
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "type": "single_choice",
+      "prompt": "You get praised for something you didn't really earn. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell the truth. I don't want a self built on a false story.",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "b",
+          "label": "Accept it. Praise and blame are mostly social noise.",
+          "value": 1,
+          "dimension": "nihilism"
+        },
+        {
+          "id": "c",
+          "label": "Correct the record. Honesty doesn't depend on the outcome.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        },
+        {
+          "id": "d",
+          "label": "Enjoy it a little, then go home to the people who know me.",
+          "value": 1,
+          "dimension": "epicureanism"
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "type": "single_choice",
+      "prompt": "A stranger asks for help with something inconvenient. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Help if it is right and in my power, then let it go.",
+          "value": 1,
+          "dimension": "stoicism"
+        },
+        {
+          "id": "b",
+          "label": "Help if it does more good than the inconvenience costs me.",
+          "value": 1,
+          "dimension": "utilitarianism"
+        },
+        {
+          "id": "c",
+          "label": "Decide freely, then fully own the choice either way.",
+          "value": 1,
+          "dimension": "existentialism"
+        },
+        {
+          "id": "d",
+          "label": "Help if I would want that to be the rule for everyone, including me.",
+          "value": 1,
+          "dimension": "kantian_ethics"
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "type": "single_choice",
+      "prompt": "Looking back on your life at 80, you hope to say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "I became someone I'm proud of.",
+          "value": 1,
+          "dimension": "virtue_ethics"
+        },
+        {
+          "id": "b",
+          "label": "I lived it fully and laughed at the whole thing.",
+          "value": 1,
+          "dimension": "absurdism"
+        },
+        {
+          "id": "c",
+          "label": "I had good friends, few regrets and plenty of peaceful days.",
+          "value": 1,
+          "dimension": "epicureanism"
+        },
+        {
+          "id": "d",
+          "label": "I didn't need a reason for it to be worth living.",
+          "value": 1,
+          "dimension": "nihilism"
+        }
+      ]
+    }
+  ]
+}

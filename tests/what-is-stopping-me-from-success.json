@@ -1,0 +1,608 @@
+{
+  "slug": "what-is-stopping-me-from-success",
+  "title": "What Is Stopping Me from Success?",
+  "description": "This what is stopping me from success quiz finds which of six blockers holds you back most, and the smallest step past it.",
+  "url": "https://ioquiz.com/tests/what-is-stopping-me-from-success",
+  "category": "Career & Work",
+  "itemCount": 18,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original blocker situations",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All eighteen situations are original to ioquiz. They do not reproduce any published scale or other quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "fear",
+        "label": "Fear of being judged"
+      },
+      {
+        "id": "start",
+        "label": "No way to start"
+      },
+      {
+        "id": "borrowed",
+        "label": "A goal that is not yours"
+      },
+      {
+        "id": "prep",
+        "label": "Preparing forever"
+      },
+      {
+        "id": "others",
+        "label": "Other people's needs"
+      },
+      {
+        "id": "drain",
+        "label": "Running on empty"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "ss1",
+      "type": "single_choice",
+      "prompt": "Think of a goal you keep not reaching. A week goes by and you have done nothing on it. Why?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I did not know what the first step was, so I did not start",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "b",
+          "label": "I am not sure I even want it, I just feel I should",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "c",
+          "label": "Other people needed me first, as usual",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "d",
+          "label": "I was too tired to do anything at the end of the day",
+          "value": 1,
+          "dimension": "drain"
+        }
+      ]
+    },
+    {
+      "id": "ss2",
+      "type": "single_choice",
+      "prompt": "You are about to share a piece of your work for the first time. What happens?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I wonder why I am doing this at all",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "b",
+          "label": "I polish it one more time, and then again",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "c",
+          "label": "I can barely face it, I am exhausted",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "d",
+          "label": "I hold it back, because someone might not like it",
+          "value": 1,
+          "dimension": "fear"
+        }
+      ]
+    },
+    {
+      "id": "ss3",
+      "type": "single_choice",
+      "prompt": "Someone you know gets the thing you have been working toward. What is your first thought?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I should be more ready before I try again",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "b",
+          "label": "I have been giving my time to everyone but myself",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "c",
+          "label": "Everyone will see I have not got there yet",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "d",
+          "label": "I have been drifting, without any real plan",
+          "value": 1,
+          "dimension": "start"
+        }
+      ]
+    },
+    {
+      "id": "ss4",
+      "type": "single_choice",
+      "prompt": "You get a free Saturday for your goal. How does it go?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I sleep, and then feel guilty",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "b",
+          "label": "I lose an hour deciding where to start, and the day goes",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "c",
+          "label": "I do something else that feels more urgent",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "d",
+          "label": "A friend calls and I spend the day helping them",
+          "value": 1,
+          "dimension": "others"
+        }
+      ]
+    },
+    {
+      "id": "ss5",
+      "type": "single_choice",
+      "prompt": "What is the sentence you tell yourself most often about your goal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "'What if people think it is rubbish?'",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "b",
+          "label": "'It is what I am supposed to want.'",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "c",
+          "label": "'I just need to learn one more thing first.'",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "d",
+          "label": "'I am too tired for this.'",
+          "value": 1,
+          "dimension": "drain"
+        }
+      ]
+    },
+    {
+      "id": "ss6",
+      "type": "single_choice",
+      "prompt": "You get a chance to apply for something above your level. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not know how to start the application, and let it close",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "b",
+          "label": "Wait until I have more qualifications",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "c",
+          "label": "Think about how it would affect my family or team and say no",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "d",
+          "label": "Talk myself out of it, because I could be turned down",
+          "value": 1,
+          "dimension": "fear"
+        }
+      ]
+    },
+    {
+      "id": "ss7",
+      "type": "single_choice",
+      "prompt": "A project of yours is half done. What stops you from finishing?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Everyone else's tasks got in the way",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "b",
+          "label": "I am burned out and cannot find the push",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "c",
+          "label": "I never set a way to finish it",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "d",
+          "label": "I lost interest because it was never really mine",
+          "value": 1,
+          "dimension": "borrowed"
+        }
+      ]
+    },
+    {
+      "id": "ss8",
+      "type": "single_choice",
+      "prompt": "What does your calendar say about you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Packed, with no breaks and no sleep to spare",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "b",
+          "label": "Lots of time on safe things I know I can do well",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "c",
+          "label": "A lot of time on things I do for other people's expectations",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "d",
+          "label": "Lots of courses, plans and reading, little output",
+          "value": 1,
+          "dimension": "prep"
+        }
+      ]
+    },
+    {
+      "id": "ss9",
+      "type": "single_choice",
+      "prompt": "Someone asks how your goal is going. What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Change the subject, in case they judge it",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "b",
+          "label": "'I am getting there' without being able to say how",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "c",
+          "label": "'I am still researching it'",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "d",
+          "label": "'I have been busy helping others'",
+          "value": 1,
+          "dimension": "others"
+        }
+      ]
+    },
+    {
+      "id": "ss10",
+      "type": "single_choice",
+      "prompt": "You make a plan with three steps. What happens to it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I realize halfway that I am doing it for someone else's approval",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "b",
+          "label": "Someone else's request replaces it",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "c",
+          "label": "I cannot get through the first step before I crash",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "d",
+          "label": "The plan stays in my notes and I never look at it",
+          "value": 1,
+          "dimension": "start"
+        }
+      ]
+    },
+    {
+      "id": "ss11",
+      "type": "single_choice",
+      "prompt": "What would happen if you failed publicly at your goal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "It would prove I was not ready, so I keep getting ready",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "b",
+          "label": "I would not have the energy to try again",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "c",
+          "label": "It would be unbearable, so I keep it private",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "d",
+          "label": "Part of me might feel relieved",
+          "value": 1,
+          "dimension": "borrowed"
+        }
+      ]
+    },
+    {
+      "id": "ss12",
+      "type": "single_choice",
+      "prompt": "Your best friend says 'you could do so much more'. How do you feel?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Guilty, because I spend my time elsewhere",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "b",
+          "label": "Exposed. I would be seen trying",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "c",
+          "label": "Frustrated, because I know it and cannot find a way in",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "d",
+          "label": "I know. I just need to be ready first",
+          "value": 1,
+          "dimension": "prep"
+        }
+      ]
+    },
+    {
+      "id": "ss13",
+      "type": "single_choice",
+      "prompt": "You wake up Monday with a free day and a goal. What is your honest first move?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make coffee and wait for motivation",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "b",
+          "label": "Do the thing I was told is the best use of the day",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "c",
+          "label": "Check messages and respond to the needs of others",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "d",
+          "label": "Lie there, wishing I could rest more",
+          "value": 1,
+          "dimension": "drain"
+        }
+      ]
+    },
+    {
+      "id": "ss14",
+      "type": "single_choice",
+      "prompt": "You see a new opportunity and need to move quickly. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wonder if it is actually for me",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "b",
+          "label": "Ask for time to prepare properly",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "c",
+          "label": "Feel the dread of another demand",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "d",
+          "label": "Worry about being exposed if I get it wrong",
+          "value": 1,
+          "dimension": "fear"
+        }
+      ]
+    },
+    {
+      "id": "ss15",
+      "type": "single_choice",
+      "prompt": "When did you last feel proud of progress on this goal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "When I finished the research, though there was no output",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "b",
+          "label": "When I helped someone else do theirs",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "c",
+          "label": "Long ago. I stopped showing anyone",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "d",
+          "label": "Never really. I have never had a routine",
+          "value": 1,
+          "dimension": "start"
+        }
+      ]
+    },
+    {
+      "id": "ss16",
+      "type": "single_choice",
+      "prompt": "If you could change one thing about how you work on your goal, what would it be?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sleep, recover and stop pushing",
+          "value": 1,
+          "dimension": "drain"
+        },
+        {
+          "id": "b",
+          "label": "Have a simple system to begin each day",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "c",
+          "label": "Be sure it is my goal",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "d",
+          "label": "Say no more often",
+          "value": 1,
+          "dimension": "others"
+        }
+      ]
+    },
+    {
+      "id": "ss17",
+      "type": "single_choice",
+      "prompt": "What would the closest person to you say is in your way?",
+      "options": [
+        {
+          "id": "a",
+          "label": "You care too much what others think",
+          "value": 1,
+          "dimension": "fear"
+        },
+        {
+          "id": "b",
+          "label": "You are chasing someone else's dream",
+          "value": 1,
+          "dimension": "borrowed"
+        },
+        {
+          "id": "c",
+          "label": "You never feel ready",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "d",
+          "label": "You never stop working",
+          "value": 1,
+          "dimension": "drain"
+        }
+      ]
+    },
+    {
+      "id": "ss18",
+      "type": "single_choice",
+      "prompt": "It is the end of the year. What is the pattern you see?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I meant to start and did not set it up",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "b",
+          "label": "I spent the year getting ready",
+          "value": 1,
+          "dimension": "prep"
+        },
+        {
+          "id": "c",
+          "label": "I gave the year to other people",
+          "value": 1,
+          "dimension": "others"
+        },
+        {
+          "id": "d",
+          "label": "I stopped before anyone could see the result",
+          "value": 1,
+          "dimension": "fear"
+        }
+      ]
+    }
+  ]
+}

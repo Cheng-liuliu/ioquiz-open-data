@@ -1,0 +1,608 @@
+{
+  "slug": "what-is-my-hidden-talent",
+  "title": "What Is My Hidden Talent?",
+  "description": "This hidden talent quiz finds which of six odd, specific talents you have without trying, from reading people to fixing things, and where to use it.",
+  "url": "https://ioquiz.com/tests/what-is-my-hidden-talent",
+  "category": "Personality",
+  "itemCount": 18,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original talent situations",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All eighteen situations are original to ioquiz. They do not reproduce any other quiz or published scale."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "read",
+        "label": "Reading people"
+      },
+      {
+        "id": "calm",
+        "label": "Calming a room"
+      },
+      {
+        "id": "value",
+        "label": "Spotting value"
+      },
+      {
+        "id": "way",
+        "label": "Sense of direction"
+      },
+      {
+        "id": "words",
+        "label": "Winning people over"
+      },
+      {
+        "id": "fix",
+        "label": "Fixing things on the spot"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "ht1",
+      "type": "single_choice",
+      "prompt": "You walk into a party where you know almost nobody. What do you end up knowing within ten minutes?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Who needs a drink, a chair or someone to talk to, and I have already helped",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "b",
+          "label": "Where the best food is and which bottle on the table is actually good",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "c",
+          "label": "Three new people who are now telling me their life stories",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "d",
+          "label": "What is broken, jammed or about to spill, and I have quietly fixed it",
+          "value": 1,
+          "dimension": "fix"
+        }
+      ]
+    },
+    {
+      "id": "ht2",
+      "type": "single_choice",
+      "prompt": "Friends are lost in a new city. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find the nearest place that is cheaper than the tourist ones",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "b",
+          "label": "Just start walking, and I am usually right",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "c",
+          "label": "Work out a plan from the three things we can see",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "d",
+          "label": "Notice that one of us is stressed and ask what is wrong",
+          "value": 1,
+          "dimension": "read"
+        }
+      ]
+    },
+    {
+      "id": "ht3",
+      "type": "single_choice",
+      "prompt": "Something goes wrong at work and everyone panics. What is your role?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I picture the whole system and where the break is",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "b",
+          "label": "I explain it to the people upset in a way that makes sense to them",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "c",
+          "label": "I see who is actually upset and who is performing it",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "d",
+          "label": "I make the room breathe again",
+          "value": 1,
+          "dimension": "calm"
+        }
+      ]
+    },
+    {
+      "id": "ht4",
+      "type": "single_choice",
+      "prompt": "What do friends say you are weirdly good at?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Making something work with whatever is lying around",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "b",
+          "label": "Making people feel better after a bad day",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "c",
+          "label": "Finding the best deal, or knowing what something is really worth",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "d",
+          "label": "Getting people to say yes to something they did not plan to",
+          "value": 1,
+          "dimension": "words"
+        }
+      ]
+    },
+    {
+      "id": "ht5",
+      "type": "single_choice",
+      "prompt": "You are buying something for the house and there are fifty options. How do you decide?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I read the reviews, and I read the people who wrote them",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "b",
+          "label": "I can tell in thirty seconds which one is overpriced",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "c",
+          "label": "I imagine it in the room and see whether it fits",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "d",
+          "label": "I check how it is built, and whether I could repair it",
+          "value": 1,
+          "dimension": "fix"
+        }
+      ]
+    },
+    {
+      "id": "ht6",
+      "type": "single_choice",
+      "prompt": "A friend is telling you about their day. What do you notice?",
+      "options": [
+        {
+          "id": "a",
+          "label": "How their voice changes when they get to the hard part",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "b",
+          "label": "Where it happened and how they got there",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "c",
+          "label": "How I could say it back so they feel heard",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "d",
+          "label": "The one thing they are not saying",
+          "value": 1,
+          "dimension": "read"
+        }
+      ]
+    },
+    {
+      "id": "ht7",
+      "type": "single_choice",
+      "prompt": "You are stuck in a long queue with a problem at the front. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell the person at the desk a story that makes them help me first",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "b",
+          "label": "Work out what is wrong and solve it before I get there",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "c",
+          "label": "Chat with the people around me, and the mood drops",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "d",
+          "label": "Calculate which line is going to be faster, and switch",
+          "value": 1,
+          "dimension": "value"
+        }
+      ]
+    },
+    {
+      "id": "ht8",
+      "type": "single_choice",
+      "prompt": "What were you praised for as a kid?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Being handy, and always taking things apart",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "b",
+          "label": "Being sensitive, or 'old for your age'",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "c",
+          "label": "Being good with money or knowing what things cost",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "d",
+          "label": "Finding the way back when everyone else was lost",
+          "value": 1,
+          "dimension": "way"
+        }
+      ]
+    },
+    {
+      "id": "ht9",
+      "type": "single_choice",
+      "prompt": "Two friends are in an argument and both turn to you. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Work out what each is really upset about, which is rarely what they say",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "b",
+          "label": "Slow it down until they hear each other",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "c",
+          "label": "Take one of them for a walk",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "d",
+          "label": "Find the sentence that makes both feel understood",
+          "value": 1,
+          "dimension": "words"
+        }
+      ]
+    },
+    {
+      "id": "ht10",
+      "type": "single_choice",
+      "prompt": "You are handed a messy spreadsheet, a messy room and a messy plan. Which do you reach for first?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The spreadsheet, and I find the mistake that costs the most",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "b",
+          "label": "I would call a meeting and sell everyone on a new one",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "c",
+          "label": "Whichever is easiest to fix right now, then the next",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "d",
+          "label": "The room. It affects how we feel",
+          "value": 1,
+          "dimension": "calm"
+        }
+      ]
+    },
+    {
+      "id": "ht11",
+      "type": "single_choice",
+      "prompt": "What is the first thing you notice about a new person?",
+      "options": [
+        {
+          "id": "a",
+          "label": "How they move through the space",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "b",
+          "label": "What they are carrying, holding or fiddling with",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "c",
+          "label": "Whether what they say matches what they do",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "d",
+          "label": "What they are wearing, and what it cost",
+          "value": 1,
+          "dimension": "value"
+        }
+      ]
+    },
+    {
+      "id": "ht12",
+      "type": "single_choice",
+      "prompt": "You are in a car and the GPS fails. What happens?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I stop and talk to someone, and we get directions and a coffee",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "b",
+          "label": "I ask the passenger how they feel about being lost",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "c",
+          "label": "I tell everyone it is fine, and they believe me",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "d",
+          "label": "I know roughly where we are and which way is north",
+          "value": 1,
+          "dimension": "way"
+        }
+      ]
+    },
+    {
+      "id": "ht13",
+      "type": "single_choice",
+      "prompt": "What do you do when a negotiation is not going your way?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Slow everything down and take the heat out",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "b",
+          "label": "Know exactly what the deal is worth and walk if it is not",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "c",
+          "label": "Say it so they want to agree",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "d",
+          "label": "Offer a practical fix nobody had thought of",
+          "value": 1,
+          "dimension": "fix"
+        }
+      ]
+    },
+    {
+      "id": "ht14",
+      "type": "single_choice",
+      "prompt": "A child is crying in a shop. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wait, because you know it will end in two minutes",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "b",
+          "label": "Look for where the parent is",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "c",
+          "label": "Find what is broken and fix it",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "d",
+          "label": "Notice what is really wrong, which is not the toy",
+          "value": 1,
+          "dimension": "read"
+        }
+      ]
+    },
+    {
+      "id": "ht15",
+      "type": "single_choice",
+      "prompt": "You are asked to plan a trip for a group. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Map the whole route in my head and find the shortcut",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "b",
+          "label": "Sell the plan to the group so everyone is excited",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "c",
+          "label": "Work out what each person secretly wants and plan around it",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "d",
+          "label": "Make sure everyone feels relaxed and taken care of",
+          "value": 1,
+          "dimension": "calm"
+        }
+      ]
+    },
+    {
+      "id": "ht16",
+      "type": "single_choice",
+      "prompt": "You hear a story that seems too good to be true. What is your reaction?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I look for the part that does not work",
+          "value": 1,
+          "dimension": "fix"
+        },
+        {
+          "id": "b",
+          "label": "I let them finish, and make it feel safe to tell the truth",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "c",
+          "label": "I look for who gains money from it being true",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "d",
+          "label": "I retell it better",
+          "value": 1,
+          "dimension": "words"
+        }
+      ]
+    },
+    {
+      "id": "ht17",
+      "type": "single_choice",
+      "prompt": "A coworker seems fine, but something feels off. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quietly work out what changed, from the small signs",
+          "value": 1,
+          "dimension": "read"
+        },
+        {
+          "id": "b",
+          "label": "Wonder if they have money trouble, because I can see how they spend",
+          "value": 1,
+          "dimension": "value"
+        },
+        {
+          "id": "c",
+          "label": "Think about where they were on the day it changed",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "d",
+          "label": "Look for something I can practically take off their plate",
+          "value": 1,
+          "dimension": "fix"
+        }
+      ]
+    },
+    {
+      "id": "ht18",
+      "type": "single_choice",
+      "prompt": "What do you do when you are bored?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check on whoever is down",
+          "value": 1,
+          "dimension": "calm"
+        },
+        {
+          "id": "b",
+          "label": "Wander without a map",
+          "value": 1,
+          "dimension": "way"
+        },
+        {
+          "id": "c",
+          "label": "Chat with a stranger",
+          "value": 1,
+          "dimension": "words"
+        },
+        {
+          "id": "d",
+          "label": "Watch people, and make up their stories",
+          "value": 1,
+          "dimension": "read"
+        }
+      ]
+    }
+  ]
+}

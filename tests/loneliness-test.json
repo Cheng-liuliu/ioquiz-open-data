@@ -1,0 +1,176 @@
+{
+  "slug": "loneliness-test",
+  "title": "Loneliness Test",
+  "description": "This loneliness test measures how lonely you have felt over the last few months and gives you a score from 0 to 100.",
+  "url": "https://ioquiz.com/tests/loneliness-test",
+  "category": "Mental Health",
+  "itemCount": 20,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz items modeled on the UCLA Loneliness Scale",
+    "license": "Site original content",
+    "note": "All 20 statements are original to ioquiz. They follow the content areas and frequency format of the UCLA Loneliness Scale (Russell, 1996) without reproducing its wording or scoring key; do not reproduce UCLA items here."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 4,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often"
+    ],
+    "scaleHint": "In the last few months, how often has this been true?",
+    "lowLabel": "Connected",
+    "highLabel": "Isolated",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "type": "likert",
+      "prompt": "I have felt that I lack companionship.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l2",
+      "type": "likert",
+      "prompt": "There has been someone I could turn to when I needed to talk.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l3",
+      "type": "likert",
+      "prompt": "I have felt left out of things going on around me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l4",
+      "type": "likert",
+      "prompt": "I have felt close to at least a few people.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l5",
+      "type": "likert",
+      "prompt": "I have felt alone even when other people were around.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l6",
+      "type": "likert",
+      "prompt": "I have felt part of a group of friends.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l7",
+      "type": "likert",
+      "prompt": "My relationships have felt less meaningful than I want them to be.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l8",
+      "type": "likert",
+      "prompt": "There have been people who really understand me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l9",
+      "type": "likert",
+      "prompt": "I have felt isolated from others.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l10",
+      "type": "likert",
+      "prompt": "I have had people to spend time with when I wanted company.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l11",
+      "type": "likert",
+      "prompt": "I have felt like I am on the outside of conversations happening around me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l12",
+      "type": "likert",
+      "prompt": "I have had someone to share an ordinary meal with.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l13",
+      "type": "likert",
+      "prompt": "I have gone whole days without a real conversation.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l14",
+      "type": "likert",
+      "prompt": "People around me have asked how I am doing and meant it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l15",
+      "type": "likert",
+      "prompt": "I have felt that nobody knows what my week is actually like.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l16",
+      "type": "likert",
+      "prompt": "There are people who would notice if I went quiet for a week.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l17",
+      "type": "likert",
+      "prompt": "Invitations have been rare lately.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l18",
+      "type": "likert",
+      "prompt": "I have felt understood without having to explain much.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "l19",
+      "type": "likert",
+      "prompt": "I have kept a problem to myself because there was nobody to tell.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l20",
+      "type": "likert",
+      "prompt": "I have been included in plans without having to ask.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

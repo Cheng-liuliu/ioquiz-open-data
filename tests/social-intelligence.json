@@ -1,0 +1,483 @@
+{
+  "slug": "social-intelligence",
+  "title": "Social Intelligence Test",
+  "description": "This social intelligence test measures how well you read people, time a conversation, persuade without pushing and repair what goes wrong.",
+  "url": "https://ioquiz.com/tests/social-intelligence",
+  "category": "Career & Work",
+  "itemCount": 28,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz items built on social-intelligence research",
+    "license": "Site original content",
+    "note": "All 28 items are original to ioquiz. The four areas follow the practical split used by social-intelligence researchers (reading, timing, influence, repair); the situations are written for this site and are not taken from any published situational-judgment test. Do not reproduce other instruments' items here."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "reading",
+        "label": "Reading",
+        "lowLabel": "Takes words literally",
+        "highLabel": "Reads the room"
+      },
+      {
+        "id": "timing",
+        "label": "Timing",
+        "lowLabel": "Says it now",
+        "highLabel": "Picks the moment"
+      },
+      {
+        "id": "influence",
+        "label": "Influence",
+        "lowLabel": "Pushes",
+        "highLabel": "Makes it easy to agree"
+      },
+      {
+        "id": "repair",
+        "label": "Repair",
+        "lowLabel": "Lets it fade",
+        "highLabel": "Rebuilds trust"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "so1",
+      "type": "likert",
+      "prompt": "I notice when someone's tone changes before they say anything is wrong.",
+      "dimension": "reading",
+      "reverse": false
+    },
+    {
+      "id": "so9",
+      "type": "likert",
+      "prompt": "I know when to stop pushing a point in a meeting.",
+      "dimension": "timing",
+      "reverse": false
+    },
+    {
+      "id": "so17",
+      "type": "likert",
+      "prompt": "I can explain an idea in terms the other person already cares about.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "so25",
+      "type": "likert",
+      "prompt": "I can apologize for a specific thing without explaining it away.",
+      "dimension": "repair",
+      "reverse": false
+    },
+    {
+      "id": "so4",
+      "type": "likert",
+      "prompt": "I notice who is being left out of a conversation.",
+      "dimension": "reading",
+      "reverse": false
+    },
+    {
+      "id": "so12",
+      "type": "likert",
+      "prompt": "I notice when a joke has landed badly and change course.",
+      "dimension": "timing",
+      "reverse": false
+    },
+    {
+      "id": "so18",
+      "type": "likert",
+      "prompt": "I can disagree with someone without making them defensive.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "so26",
+      "type": "likert",
+      "prompt": "I check back after a disagreement instead of waiting for it to blow over.",
+      "dimension": "repair",
+      "reverse": false
+    },
+    {
+      "id": "so7",
+      "type": "likert",
+      "prompt": "I find it hard to tell whether a room is tense or just quiet.",
+      "dimension": "reading",
+      "reverse": true
+    },
+    {
+      "id": "so16",
+      "type": "likert",
+      "prompt": "I find it hard to tell when a conversation has gone on too long.",
+      "dimension": "timing",
+      "reverse": true
+    },
+    {
+      "id": "so23",
+      "type": "likert",
+      "prompt": "I avoid asking for things because I expect to be refused.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "so31",
+      "type": "likert",
+      "prompt": "I avoid the person I argued with until the awkwardness fades.",
+      "dimension": "repair",
+      "reverse": true
+    },
+    {
+      "id": "so6",
+      "type": "likert",
+      "prompt": "I am often surprised when someone turns out to be upset.",
+      "dimension": "reading",
+      "reverse": true
+    },
+    {
+      "id": "so14",
+      "type": "likert",
+      "prompt": "I keep explaining after the other person has understood.",
+      "dimension": "timing",
+      "reverse": true
+    },
+    {
+      "id": "so21",
+      "type": "likert",
+      "prompt": "I repeat my argument louder when it is not landing.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "so29",
+      "type": "likert",
+      "prompt": "I let a disagreement cool down by never mentioning it again.",
+      "dimension": "repair",
+      "reverse": true
+    },
+    {
+      "id": "sc1",
+      "type": "single_choice",
+      "prompt": "A colleague says \"fine, whatever you think\" and changes the subject. What do you take from that?",
+      "dimension": "reading",
+      "options": [
+        {
+          "id": "a",
+          "label": "They have stopped arguing and are probably not fine with it, so I check in later.",
+          "value": 5,
+          "dimension": "reading"
+        },
+        {
+          "id": "b",
+          "label": "Nothing yet; I wait to see how they behave over the next few days.",
+          "value": 3,
+          "dimension": "reading"
+        },
+        {
+          "id": "c",
+          "label": "They said it was fine, so I move on.",
+          "value": 1,
+          "dimension": "reading"
+        }
+      ]
+    },
+    {
+      "id": "sc4",
+      "type": "single_choice",
+      "prompt": "You spot an error in your manager's plan five minutes before they present it to a client.",
+      "dimension": "timing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say it quietly now, in one sentence, so they can decide.",
+          "value": 5,
+          "dimension": "timing"
+        },
+        {
+          "id": "b",
+          "label": "Wait until after the meeting and raise it then.",
+          "value": 3,
+          "dimension": "timing"
+        },
+        {
+          "id": "c",
+          "label": "Raise it in front of the client, because accuracy matters.",
+          "value": 1,
+          "dimension": "timing"
+        }
+      ]
+    },
+    {
+      "id": "sc7",
+      "type": "single_choice",
+      "prompt": "You want a teammate to take over a task you have been running.",
+      "dimension": "influence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Frame it around what they said they wanted to learn, then hand over the parts they can own.",
+          "value": 5,
+          "dimension": "influence"
+        },
+        {
+          "id": "b",
+          "label": "Ask them directly and explain the deadline.",
+          "value": 3,
+          "dimension": "influence"
+        },
+        {
+          "id": "c",
+          "label": "Tell them it is their responsibility now.",
+          "value": 1,
+          "dimension": "influence"
+        }
+      ]
+    },
+    {
+      "id": "sc10",
+      "type": "single_choice",
+      "prompt": "You made a sharp comment in a meeting and saw the person's face change.",
+      "dimension": "repair",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say afterwards, specifically, what I said and that it was unfair.",
+          "value": 5,
+          "dimension": "repair"
+        },
+        {
+          "id": "b",
+          "label": "Send a short message saying sorry if it came out wrong.",
+          "value": 3,
+          "dimension": "repair"
+        },
+        {
+          "id": "c",
+          "label": "Let it go; drawing attention to it would make it worse.",
+          "value": 1,
+          "dimension": "repair"
+        }
+      ]
+    },
+    {
+      "id": "sc2",
+      "type": "single_choice",
+      "prompt": "In a meeting, two people go quiet right after the manager speaks. What do you notice first?",
+      "dimension": "reading",
+      "options": [
+        {
+          "id": "a",
+          "label": "Who stopped talking, and what they were saying just before they stopped.",
+          "value": 5,
+          "dimension": "reading"
+        },
+        {
+          "id": "b",
+          "label": "That the room got quieter, without working out why.",
+          "value": 3,
+          "dimension": "reading"
+        },
+        {
+          "id": "c",
+          "label": "Nothing unusual; quiet is normal in meetings.",
+          "value": 1,
+          "dimension": "reading"
+        }
+      ]
+    },
+    {
+      "id": "sc5",
+      "type": "single_choice",
+      "prompt": "A colleague starts telling you about something upsetting at 5:55pm on a Friday.",
+      "dimension": "timing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Listen for a few minutes, then ask if they want to talk properly on Monday.",
+          "value": 5,
+          "dimension": "timing"
+        },
+        {
+          "id": "b",
+          "label": "Let them finish and head home, without raising next week.",
+          "value": 3,
+          "dimension": "timing"
+        },
+        {
+          "id": "c",
+          "label": "Change the subject; the week is over.",
+          "value": 1,
+          "dimension": "timing"
+        }
+      ]
+    },
+    {
+      "id": "sc8",
+      "type": "single_choice",
+      "prompt": "A colleague disagrees with your proposal in front of the team.",
+      "dimension": "influence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restate their point accurately, then say where I agree and where I do not.",
+          "value": 5,
+          "dimension": "influence"
+        },
+        {
+          "id": "b",
+          "label": "Defend the proposal with the data behind it.",
+          "value": 3,
+          "dimension": "influence"
+        },
+        {
+          "id": "c",
+          "label": "Repeat my point with more emphasis.",
+          "value": 1,
+          "dimension": "influence"
+        }
+      ]
+    },
+    {
+      "id": "sc11",
+      "type": "single_choice",
+      "prompt": "A project with a colleague went badly and you have not spoken since.",
+      "dimension": "repair",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask for ten minutes to go through what happened without assigning blame.",
+          "value": 5,
+          "dimension": "repair"
+        },
+        {
+          "id": "b",
+          "label": "Wait for them to bring it up.",
+          "value": 3,
+          "dimension": "repair"
+        },
+        {
+          "id": "c",
+          "label": "Keep things professional and avoid the topic.",
+          "value": 1,
+          "dimension": "repair"
+        }
+      ]
+    },
+    {
+      "id": "sc3",
+      "type": "single_choice",
+      "prompt": "A friend describes their weekend in detail but keeps leaving out the person they were with.",
+      "dimension": "reading",
+      "options": [
+        {
+          "id": "a",
+          "label": "The omission is the point; something about that person is unresolved.",
+          "value": 5,
+          "dimension": "reading"
+        },
+        {
+          "id": "b",
+          "label": "They probably forgot, so I ask one neutral question.",
+          "value": 3,
+          "dimension": "reading"
+        },
+        {
+          "id": "c",
+          "label": "I take the story as it is told.",
+          "value": 1,
+          "dimension": "reading"
+        }
+      ]
+    },
+    {
+      "id": "sc6",
+      "type": "single_choice",
+      "prompt": "You have explained a process twice and the other person is nodding along.",
+      "dimension": "timing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stop and ask them to walk me through it back.",
+          "value": 5,
+          "dimension": "timing"
+        },
+        {
+          "id": "b",
+          "label": "Finish the explanation, then ask whether it made sense.",
+          "value": 3,
+          "dimension": "timing"
+        },
+        {
+          "id": "c",
+          "label": "Say it a third time, more slowly.",
+          "value": 1,
+          "dimension": "timing"
+        }
+      ]
+    },
+    {
+      "id": "sc9",
+      "type": "single_choice",
+      "prompt": "You need a favor from someone who is already busy.",
+      "dimension": "influence",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask for one specific small thing, name the deadline, and offer to do the part they dislike.",
+          "value": 5,
+          "dimension": "influence"
+        },
+        {
+          "id": "b",
+          "label": "Ask whether they have time, and wait for them to suggest something.",
+          "value": 3,
+          "dimension": "influence"
+        },
+        {
+          "id": "c",
+          "label": "Send a long message about how much it would help me.",
+          "value": 1,
+          "dimension": "influence"
+        }
+      ]
+    },
+    {
+      "id": "sc12",
+      "type": "single_choice",
+      "prompt": "You promised something, missed the deadline, and nobody has asked about it yet.",
+      "dimension": "repair",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell them before they ask, say what slipped, and give a new date.",
+          "value": 5,
+          "dimension": "repair"
+        },
+        {
+          "id": "b",
+          "label": "Deliver it late with an apology and an explanation.",
+          "value": 3,
+          "dimension": "repair"
+        },
+        {
+          "id": "c",
+          "label": "Deliver it late and hope nobody noticed the timing.",
+          "value": 1,
+          "dimension": "repair"
+        }
+      ]
+    }
+  ]
+}

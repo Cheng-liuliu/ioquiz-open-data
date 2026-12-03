@@ -1,0 +1,1105 @@
+{
+  "slug": "english-idioms",
+  "title": "English Idioms Test",
+  "description": "This English idioms quiz checks whether you really know what 36 common idioms mean, and explains each phrase after you answer.",
+  "url": "https://ioquiz.com/tests/english-idioms",
+  "category": "Language & Words",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "What does \"bite the bullet\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Do something unpleasant that you have been avoiding",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Speak more forcefully",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Accept blame for something",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Take a risk without preparation",
+          "value": 0
+        }
+      ],
+      "explanation": "To bite the bullet is to do something unpleasant you have been avoiding. The image is of a soldier biting a bullet during surgery, so it carries reluctance and endurance rather than risk-taking."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "What does \"under the weather\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "Feeling slightly unwell",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Caught in bad conditions",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "In a difficult situation",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Out of touch with the news",
+          "value": 0
+        }
+      ],
+      "explanation": "Under the weather means feeling slightly unwell. The literal reading suggests being outdoors in bad conditions, which is why that option is the standard wrong answer."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "What does \"break the ice\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "b",
+          "label": "Say something shocking on purpose",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "End a disagreement",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Be the first to take a risk",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Start a conversation in an awkward situation",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "To break the ice means to start a conversation in an awkward situation. It is about removing the initial stiffness, not about saying something shocking, which is the distractor built from the word 'break'."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "What does \"once in a blue moon\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "b",
+          "label": "At night",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Very rarely",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Only under perfect conditions",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "At an unexpected moment",
+          "value": 0
+        }
+      ],
+      "explanation": "Once in a blue moon means very rarely. A blue moon is a second full moon in a calendar month, which happens roughly every two or three years, so the phrase is a literal frequency comparison."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "What does \"hit the sack\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "Go to bed",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Give up on a plan",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Lose your temper",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Start working hard",
+          "value": 0
+        }
+      ],
+      "explanation": "To hit the sack means to go to bed. 'Sack' here is an old word for a bed or sleeping bag, so the phrase has nothing to do with giving up or with hitting anything."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "What does \"cost an arm and a leg\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "b",
+          "label": "Be physically demanding",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Require a large sacrifice",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Be extremely expensive",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Be worth the effort",
+          "value": 0
+        }
+      ],
+      "explanation": "To cost an arm and a leg means to be extremely expensive. The distractor about sacrifice borrows the bodily image, but the phrase is used about price rather than about what something demands of you."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "What does \"let the cat out of the bag\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "b",
+          "label": "Start a conflict",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Allow something to get out of control",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Say something embarrassing",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Reveal a secret by accident",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "To let the cat out of the bag means to reveal a secret, usually by accident. The 'by accident' part is essential: deliberately revealing a secret would be spilling it on purpose, not letting the cat out."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "What does \"sitting on the fence\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "b",
+          "label": "Being on good terms with both neighbors",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Watching a dispute from safety",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Waiting for more information",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Refusing to take sides",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Sitting on the fence means refusing to take sides. It implies avoidance rather than careful waiting, which is why 'waiting for more information' is the flattering wrong answer."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What does \"burn your bridges\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "c",
+          "label": "Get past a hard obstacle quickly",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Leave a job without notice",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Destroy a relationship or option you may need later",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "End a partnership unfairly",
+          "value": 0
+        }
+      ],
+      "explanation": "To burn your bridges means to destroy an option or relationship you might need later. The image is of an army destroying the route behind it, so there is no way back. 'Leave a job without notice' can be one way to do it, but the idiom covers any option you close off for good."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "What does \"cutting corners\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "b",
+          "label": "Taking a shortcut that is equally good",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Working faster than agreed",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Skipping unnecessary steps",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Doing something badly to save time or money",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Cutting corners means doing something badly to save time or money. A legitimate shortcut is not cutting corners, because the phrase always carries a judgment about quality, which is what separates it from the neutral alternative."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "What does \"hit the nail on the head\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "c",
+          "label": "Say or identify exactly what is right",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Make a harsh criticism",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Fix something quickly with force",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Finish a job ahead of schedule",
+          "value": 0
+        }
+      ],
+      "explanation": "To hit the nail on the head is to describe or identify something exactly right, from the image of striking a nail cleanly on its head. The tempting 'fix something quickly with force' reading takes the literal hammer image as repair, but the idiom is about the accuracy of a statement or diagnosis, not about mending or speed."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "What does \"burn the midnight oil\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Work or study late into the night",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Waste money on something useless",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Argue until an agreement is reached",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Start a project in a great hurry",
+          "value": 0
+        }
+      ],
+      "explanation": "To burn the midnight oil means to work or study late into the night, from the image of an oil lamp still lit long after dark. 'Start a project in a great hurry' borrows the energy that hard work implies, but the phrase specifies the late hour, not the speed or the starting point. It says nothing at all about waste or money."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "What does \"beat around the bush\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "d",
+          "label": "Clear away every obstacle",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Speak aggressively to someone",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Search somewhere very thoroughly",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Avoid saying the main thing directly",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "To beat around the bush means to avoid the main point and talk around it, from beating bushes to flush out game without going straight in. 'Search somewhere very thoroughly' is the literal reading and the usual wrong answer; the idiom is about evasive or indirect speech, not about looking for anything."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "What does \"the ball is in your court\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "b",
+          "label": "You are to blame for the problem",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "You have lost the argument",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "It is your turn to decide or act",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "You should wait for someone else",
+          "value": 0
+        }
+      ],
+      "explanation": "From tennis, 'the ball is in your court' means the next move is yours: it is your turn to decide or respond. 'You are to blame for the problem' misreads the phrase as assigning fault, but it assigns the next action rather than responsibility for what happened before. Waiting for someone else is the opposite of what it asks for."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "What does \"throw in the towel\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask for a short pause in a fight",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Admit defeat and give up",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Offer help to someone struggling",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Start a contest again from the beginning",
+          "value": 0
+        }
+      ],
+      "explanation": "From boxing, where a fighter's corner throws a towel into the ring to stop the bout, 'throw in the towel' means to admit defeat and give up. 'Ask for a short pause in a fight' takes the literal gesture too narrowly: the towel ends the contest rather than interrupting it, which is why that near-miss is so persuasive."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "What does \"a blessing in disguise\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "A reward given in secret",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A problem that stays hidden for years",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Something bad at first that turns out well",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "An unlucky event with no upside",
+          "value": 0
+        }
+      ],
+      "explanation": "A blessing in disguise is something that seems unfortunate at the time but later proves beneficial. 'A problem that stays hidden for years' takes 'disguise' literally as concealment, but the phrase is about a reversal of judgment over time, not about anything being kept secret. 'An unlucky event with no upside' states the opposite of the meaning."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "What does \"the last straw\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "b",
+          "label": "The most important reason for a decision",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "The final small problem that exhausts your patience",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "A minor detail that can safely be ignored",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The last item on a long list",
+          "value": 0
+        }
+      ],
+      "explanation": "The last straw is the final, often small, annoyance that makes an accumulated situation unbearable, from the straw that breaks the camel's back. 'The most important reason for a decision' inverts this: the point is that the trigger is trivial, and its weight comes entirely from everything that came before it."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What does \"read between the lines\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Read a text very quickly",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Infer a meaning that is not stated openly",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Find a hidden spelling mistake",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Check the exact wording for errors",
+          "value": 0
+        }
+      ],
+      "explanation": "To read between the lines is to infer a meaning that the writer has implied rather than stated, as if it were written in the white space between the lines. 'Check the exact wording for errors' is the opposite move: the idiom is about what is absent from the words, not about attending to the words more closely."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "What does \"miss the boat\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make a mistake while traveling",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Arrive slightly behind schedule",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lose an opportunity by acting too late",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Change a plan at the last moment",
+          "value": 0
+        }
+      ],
+      "explanation": "To miss the boat is to lose an opportunity because you did not act in time. 'Make a mistake while traveling' reads the phrase literally, and 'arrive slightly behind schedule' is far too mild: the idiom implies the chance is gone for good rather than merely delayed. Changing a plan is unrelated to the lost opening."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "What does \"back to square one\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Return to an earlier plan on purpose",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Start again from the beginning with no progress",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Repeat a task to check it was done right",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Go back one single step",
+          "value": 0
+        }
+      ],
+      "explanation": "'Back to square one' means to return to the very beginning after earlier work has come to nothing, from the numbered starting squares of a board game. 'Go back one single step' understates it: the phrase means all progress is lost, not that one move is retraced. A deliberate return to an old plan is a choice, not a setback."
+    },
+    {
+      "id": "id21",
+      "type": "single_choice",
+      "prompt": "What does \"spill the beans\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start an argument",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Reveal a secret",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Make a mess",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Waste food",
+          "value": 0
+        }
+      ],
+      "explanation": "'Spill the beans' means to reveal a secret, often accidentally. The image of scattered beans suggests a mess, which is why 'make a mess' is the trap, but the idiom is about information escaping rather than about untidiness or wasted food."
+    },
+    {
+      "id": "id22",
+      "type": "single_choice",
+      "prompt": "What does \"jump on the bandwagon\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start a new trend",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Refuse to take part",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Change the subject",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Join something because it is popular",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "To 'jump on the bandwagon' is to join something because it has become popular, not because you were convinced on the merits. Starting a new trend is the opposite, and refusing to take part contradicts the phrase entirely."
+    },
+    {
+      "id": "id23",
+      "type": "single_choice",
+      "prompt": "What does \"a piece of cake\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Very sweet",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A small reward",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A difficult choice",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Very easy",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'A piece of cake' means something very easy to do. 'Very sweet' is a literal reading of the food, while 'a small reward' treats the phrase as though it named a prize instead of a level of difficulty."
+    },
+    {
+      "id": "id24",
+      "type": "single_choice",
+      "prompt": "What does \"call it a day\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make a decision",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Announce a plan",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Take a holiday",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Stop working for now",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'Call it a day' means to stop working for now. It says nothing about reaching a decision or announcing a plan, and it does not imply a holiday; the sense is simply that this session's work is finished."
+    },
+    {
+      "id": "id25",
+      "type": "single_choice",
+      "prompt": "What does \"hit the ground running\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start quickly and effectively",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Arrive late",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Fail immediately",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Travel light",
+          "value": 0
+        }
+      ],
+      "explanation": "'Hit the ground running' means to start a new task quickly and effectively, with no settling-in period. 'Arrive late' and 'fail immediately' reverse the meaning, and 'travel light' reads the words as a literal description of a journey."
+    },
+    {
+      "id": "id26",
+      "type": "single_choice",
+      "prompt": "What does \"in the same boat\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "In the same difficult situation",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Traveling together",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Agreeing completely",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Sharing a cost",
+          "value": 0
+        }
+      ],
+      "explanation": "'In the same boat' means sharing the same difficult situation or problem. 'Traveling together' is the literal image, and 'agreeing completely' confuses shared circumstances with shared opinions; the phrase usually turns up in a complaint."
+    },
+    {
+      "id": "id27",
+      "type": "single_choice",
+      "prompt": "What does \"pull someone's leg\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tease them",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Help them walk",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Slow them down",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Cheat them",
+          "value": 0
+        }
+      ],
+      "explanation": "To 'pull someone's leg' is to tease them good-naturedly, usually by telling them something untrue for a moment. 'Help them walk' and 'slow them down' take the verb literally, while 'cheat them' is far too serious for this idiom."
+    },
+    {
+      "id": "id28",
+      "type": "single_choice",
+      "prompt": "What does \"on the ball\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Late and rushed",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lucky",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Overconfident",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Alert and competent",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Someone 'on the ball' is alert and on top of what is happening. 'Late and rushed' is the opposite; 'lucky' and 'overconfident' describe outcomes or attitudes rather than attentiveness. The phrase comes from watching a moving ball."
+    },
+    {
+      "id": "id29",
+      "type": "single_choice",
+      "prompt": "What does \"take it with a pinch of salt\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Accept it immediately",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Repeat it exactly",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Not fully believe it",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Add flavor to it",
+          "value": 0
+        }
+      ],
+      "explanation": "To take a claim 'with a pinch of salt' is to treat it as possibly exaggerated and not fully believe it. 'Accept it immediately' is the opposite, and 'add flavor to it' is a literal reading of the seasoning metaphor."
+    },
+    {
+      "id": "id30",
+      "type": "single_choice",
+      "prompt": "What does \"go the extra mile\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Do more than required",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Travel further than planned",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Take a longer route",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Charge more",
+          "value": 0
+        }
+      ],
+      "explanation": "'Go the extra mile' means to make more effort than is required. The distance words invite the literal traps about travel and routes, but the mile stands for effort, and 'charge more' is about price rather than work."
+    },
+    {
+      "id": "id31",
+      "type": "single_choice",
+      "prompt": "What does \"a wild goose chase\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "A fast race",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A difficult hunt",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A clever plan",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A pointless search",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'A wild goose chase' is a pointless or hopeless search. 'A fast race' and 'a difficult hunt' keep the chasing image; what defines the idiom is not speed or difficulty but the fact that the search cannot succeed."
+    },
+    {
+      "id": "id32",
+      "type": "single_choice",
+      "prompt": "What does \"keep an eye on\" mean?",
+      "topic": "Daily life",
+      "options": [
+        {
+          "id": "a",
+          "label": "Watch carefully",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Ignore completely",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Remember vaguely",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Look away",
+          "value": 0
+        }
+      ],
+      "explanation": "To 'keep an eye on' something is to watch it carefully. 'Ignore completely' and 'look away' mean the opposite, and 'remember vaguely' describes memory rather than attention. The single eye is figurative, not a literal instruction."
+    },
+    {
+      "id": "id33",
+      "type": "single_choice",
+      "prompt": "What does \"up in the air\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Broken",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Excited",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Undecided",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Flying",
+          "value": 0
+        }
+      ],
+      "explanation": "If a plan is 'up in the air', it is still undecided and could change. 'Flying' is the literal trap; 'broken' and 'excited' describe the state of an object or a person rather than an unresolved decision."
+    },
+    {
+      "id": "id34",
+      "type": "single_choice",
+      "prompt": "What does \"cut to the chase\" mean?",
+      "topic": "Conversation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start a fight",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "End a meeting",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Change plans",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Get to the point",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "'Cut to the chase' means to skip the preliminaries and get to the point. It does not mean starting a fight or ending a meeting; the phrase comes from film editing, jumping straight to the exciting scene."
+    },
+    {
+      "id": "id35",
+      "type": "single_choice",
+      "prompt": "What does \"cross that bridge when we come to it\" mean?",
+      "topic": "Risk and decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Build a plan now",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Change direction",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Deal with it later",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Avoid it forever",
+          "value": 0
+        }
+      ],
+      "explanation": "'Cross that bridge when we come to it' means to deal with a difficulty when it actually arrives rather than worrying now. 'Build a plan now' is the opposite, and 'avoid it forever' drops the promise to face it eventually."
+    },
+    {
+      "id": "id36",
+      "type": "single_choice",
+      "prompt": "What does \"bite off more than you can chew\" mean?",
+      "topic": "Work and effort",
+      "options": [
+        {
+          "id": "a",
+          "label": "Speak too loudly",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Spend too much",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Take on too much",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Eat too quickly",
+          "value": 0
+        }
+      ],
+      "explanation": "To 'bite off more than you can chew' is to take on more than you can manage. 'Eat too quickly' is the literal trap, while 'spend too much' and 'speak too loudly' name different kinds of overdoing it."
+    }
+  ]
+}

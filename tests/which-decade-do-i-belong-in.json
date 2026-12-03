@@ -1,0 +1,1202 @@
+{
+  "slug": "which-decade-do-i-belong-in",
+  "title": "Which Decade Do I Belong In?",
+  "description": "This which decade do I belong in quiz uses your taste in music, fashion, tech and nights out to find your decade, from the 1950s to the 2000s.",
+  "url": "https://ioquiz.com/tests/which-decade-do-i-belong-in",
+  "category": "Fun Quizzes",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz decade quiz",
+    "license": "Site original content",
+    "note": "Original questions and answers written by ioquiz; each answer refers to a widely documented trend of its decade."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "d1950s",
+        "label": "1950s"
+      },
+      {
+        "id": "d1960s",
+        "label": "1960s"
+      },
+      {
+        "id": "d1970s",
+        "label": "1970s"
+      },
+      {
+        "id": "d1980s",
+        "label": "1980s"
+      },
+      {
+        "id": "d1990s",
+        "label": "1990s"
+      },
+      {
+        "id": "d2000s",
+        "label": "2000s"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Pick a night out.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "70s",
+          "label": "Roller disco",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "An arcade, then the mall",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "A grunge show in a small club",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "A packed club with a DJ and flip phones out",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Pick a way to listen to music.",
+      "topic": "Music",
+      "options": [
+        {
+          "id": "50s",
+          "label": "A jukebox at the diner",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "90s",
+          "label": "A CD player that skips",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "An iPod with 1,000 songs",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "60s",
+          "label": "A transistor radio",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "Pick an outfit.",
+      "topic": "Fashion",
+      "options": [
+        {
+          "id": "60s",
+          "label": "Mod minidress or a skinny tie",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "Shoulder pads and neon",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "50s",
+          "label": "Poodle skirt or a pressed suit",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "70s",
+          "label": "Bell-bottoms and platform shoes",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Pick a hairstyle.",
+      "topic": "Fashion",
+      "options": [
+        {
+          "id": "80s",
+          "label": "Big permed hair",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "60s",
+          "label": "Beehive or a mop-top",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "90s",
+          "label": "The Rachel or curtains",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "Frosted tips or side bangs",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Pick a TV evening.",
+      "topic": "Screen",
+      "options": [
+        {
+          "id": "00s",
+          "label": "A reality show where people get voted off",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "70s",
+          "label": "A sitcom about a family in a city apartment",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "A soap opera about rich oil families",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "50s",
+          "label": "A Western on a black-and-white set",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "Pick a way to keep in touch.",
+      "topic": "Tech",
+      "options": [
+        {
+          "id": "90s",
+          "label": "A message on the pager",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "70s",
+          "label": "A postcard from a road trip",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "50s",
+          "label": "A handwritten letter",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "A party line telephone",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Pick a car.",
+      "topic": "Style",
+      "options": [
+        {
+          "id": "60s",
+          "label": "A convertible with the top down",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "70s",
+          "label": "A muscle car",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "90s",
+          "label": "A minivan",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "A hybrid",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Pick a dance.",
+      "topic": "Music",
+      "options": [
+        {
+          "id": "50s",
+          "label": "The jitterbug",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "80s",
+          "label": "Breakdancing",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "The Macarena",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "70s",
+          "label": "The hustle",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "Pick a snack.",
+      "topic": "Food",
+      "options": [
+        {
+          "id": "80s",
+          "label": "Microwave popcorn",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "00s",
+          "label": "A frozen coffee drink",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "A milkshake at the soda fountain",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "A TV dinner",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Pick a game to play.",
+      "topic": "Games",
+      "options": [
+        {
+          "id": "70s",
+          "label": "Pong",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "60s",
+          "label": "Twister",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "Pac-Man at the arcade",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "00s",
+          "label": "Online games with a headset",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "Pick a way to spend a Saturday.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "90s",
+          "label": "Renting a video for the weekend",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "70s",
+          "label": "A road trip in a van",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "00s",
+          "label": "Burning CDs for everyone",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "A family picnic",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "Pick a movie night.",
+      "topic": "Screen",
+      "options": [
+        {
+          "id": "50s",
+          "label": "A big musical at the picture palace",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "90s",
+          "label": "A movie about a ship that sinks",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "60s",
+          "label": "A spy thriller",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "A teen movie about detention",
+          "value": 1,
+          "dimension": "d1980s"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "Pick a dream job.",
+      "topic": "Values",
+      "options": [
+        {
+          "id": "60s",
+          "label": "An astronaut",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "70s",
+          "label": "Starting a band",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "A Wall Street trader",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "Something with computers",
+          "value": 1,
+          "dimension": "d1990s"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Pick a way to take photos.",
+      "topic": "Tech",
+      "options": [
+        {
+          "id": "00s",
+          "label": "A digital camera, then upload them all",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "80s",
+          "label": "A disposable camera",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "A camcorder",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "50s",
+          "label": "A box camera",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "Pick a home decor style.",
+      "topic": "Style",
+      "options": [
+        {
+          "id": "70s",
+          "label": "Shag carpet and wood paneling",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "00s",
+          "label": "Everything minimal and white",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "Pastel kitchen with a chrome dinette",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "Space-age chairs",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Pick a slang word.",
+      "topic": "Language",
+      "options": [
+        {
+          "id": "80s",
+          "label": "Totally tubular",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "70s",
+          "label": "Far out",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "90s",
+          "label": "As if!",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "That's hot",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "Pick a celebrity crush style.",
+      "topic": "Screen",
+      "options": [
+        {
+          "id": "90s",
+          "label": "A boy band member",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "60s",
+          "label": "A member of a mop-top band",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "00s",
+          "label": "A teen pop star",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "A movie star with slicked hair",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "Pick a toy.",
+      "topic": "Games",
+      "options": [
+        {
+          "id": "50s",
+          "label": "A hula hoop",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "80s",
+          "label": "A Rubik's Cube",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "60s",
+          "label": "An Etch A Sketch",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "70s",
+          "label": "A pet rock",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Pick a way to find information.",
+      "topic": "Tech",
+      "options": [
+        {
+          "id": "00s",
+          "label": "An online encyclopedia anyone can edit",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "60s",
+          "label": "The library card catalog",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "The phone book",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "Dial-up internet and a slow search engine",
+          "value": 1,
+          "dimension": "d1990s"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "Pick a big worry.",
+      "topic": "Values",
+      "options": [
+        {
+          "id": "70s",
+          "label": "Gas lines",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "The stock market crash",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "00s",
+          "label": "Too much screen time",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "The bomb",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "prompt": "Pick a meal out.",
+      "topic": "Food",
+      "options": [
+        {
+          "id": "60s",
+          "label": "A drive-in with carhops",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "90s",
+          "label": "A themed restaurant with a gift shop",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "50s",
+          "label": "A diner booth with a jukebox",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "70s",
+          "label": "A salad bar",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "prompt": "Pick a concert.",
+      "topic": "Music",
+      "options": [
+        {
+          "id": "90s",
+          "label": "A grunge or hip-hop show",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "60s",
+          "label": "A festival in a muddy field",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "70s",
+          "label": "A stadium rock show",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "00s",
+          "label": "An indie band in a small venue",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "prompt": "Pick a phone.",
+      "topic": "Tech",
+      "options": [
+        {
+          "id": "80s",
+          "label": "A brick-sized mobile phone",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "70s",
+          "label": "A push-button phone",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "90s",
+          "label": "A cordless home phone",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "50s",
+          "label": "A rotary phone in the hall",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "prompt": "Pick a hobby.",
+      "topic": "Values",
+      "options": [
+        {
+          "id": "00s",
+          "label": "Blogging",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "80s",
+          "label": "Aerobics in leg warmers",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "50s",
+          "label": "Stamp collecting",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "Learning guitar",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "prompt": "Pick a way to get the news.",
+      "topic": "Tech",
+      "options": [
+        {
+          "id": "60s",
+          "label": "The nightly network news",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "70s",
+          "label": "A newsmagazine",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "Cable news, all day",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "00s",
+          "label": "A blog or an online forum",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "prompt": "Pick a sport to watch.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "50s",
+          "label": "Baseball on the radio",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "90s",
+          "label": "Football with friends",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "Extreme sports on TV",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "70s",
+          "label": "Tennis",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "prompt": "Pick a shoe.",
+      "topic": "Fashion",
+      "options": [
+        {
+          "id": "80s",
+          "label": "High-top sneakers",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "Chunky sneakers",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "50s",
+          "label": "Saddle shoes",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "Go-go boots",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "prompt": "Pick a drink.",
+      "topic": "Food",
+      "options": [
+        {
+          "id": "70s",
+          "label": "A tequila sunrise",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "60s",
+          "label": "A soda in a glass bottle",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "A diet cola",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "A clear cola",
+          "value": 1,
+          "dimension": "d1990s"
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "prompt": "Pick a vacation.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "90s",
+          "label": "A cruise",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "80s",
+          "label": "A theme park",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "00s",
+          "label": "A cheap flight to a city break",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "50s",
+          "label": "A family road trip on the new highways",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "single_choice",
+      "prompt": "Pick an attitude.",
+      "topic": "Values",
+      "options": [
+        {
+          "id": "00s",
+          "label": "Be yourself online",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "70s",
+          "label": "Do your own thing",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "50s",
+          "label": "Settle down and do things properly",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "Question everything",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "prompt": "Pick a magazine or read.",
+      "topic": "Screen",
+      "options": [
+        {
+          "id": "70s",
+          "label": "A rock music magazine",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "A teen magazine with a poster inside",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "90s",
+          "label": "A video game magazine",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "A celebrity gossip site",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "prompt": "Pick a party theme.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "50s",
+          "label": "A cocktail party with canapes",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "90s",
+          "label": "A rave",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "A costume party with a playlist on shuffle",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "60s",
+          "label": "A beach party",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "prompt": "Pick an accessory.",
+      "topic": "Fashion",
+      "options": [
+        {
+          "id": "60s",
+          "label": "Love beads",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "80s",
+          "label": "A scrunchie",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "50s",
+          "label": "Cat-eye glasses",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "70s",
+          "label": "A mood ring",
+          "value": 1,
+          "dimension": "d1970s"
+        }
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "prompt": "Pick how you would want to be remembered.",
+      "topic": "Values",
+      "options": [
+        {
+          "id": "80s",
+          "label": "Ambitious",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "60s",
+          "label": "Idealistic",
+          "value": 1,
+          "dimension": "d1960s"
+        },
+        {
+          "id": "90s",
+          "label": "Laid-back",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "00s",
+          "label": "Connected",
+          "value": 1,
+          "dimension": "d2000s"
+        }
+      ]
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "prompt": "Pick a car song moment.",
+      "topic": "Music",
+      "options": [
+        {
+          "id": "00s",
+          "label": "Pop-punk from a burned CD",
+          "value": 1,
+          "dimension": "d2000s"
+        },
+        {
+          "id": "70s",
+          "label": "Classic rock on the 8-track",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "80s",
+          "label": "Synth-pop on a cassette",
+          "value": 1,
+          "dimension": "d1980s"
+        },
+        {
+          "id": "50s",
+          "label": "Crooners on the radio",
+          "value": 1,
+          "dimension": "d1950s"
+        }
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "prompt": "Pick a way to meet new people.",
+      "topic": "Going out",
+      "options": [
+        {
+          "id": "90s",
+          "label": "A chat room",
+          "value": 1,
+          "dimension": "d1990s"
+        },
+        {
+          "id": "70s",
+          "label": "A disco floor",
+          "value": 1,
+          "dimension": "d1970s"
+        },
+        {
+          "id": "50s",
+          "label": "A church social",
+          "value": 1,
+          "dimension": "d1950s"
+        },
+        {
+          "id": "60s",
+          "label": "A college coffeehouse",
+          "value": 1,
+          "dimension": "d1960s"
+        }
+      ]
+    }
+  ]
+}

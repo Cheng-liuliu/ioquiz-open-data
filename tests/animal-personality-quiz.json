@@ -1,0 +1,339 @@
+{
+  "slug": "animal-personality-quiz",
+  "title": "Animal Personality Quiz",
+  "description": "This animal personality quiz shows whether you move through a group like a wolf, dolphin, owl or bear, especially under pressure.",
+  "url": "https://ioquiz.com/tests/animal-personality-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original implementation of published paradigms",
+    "license": "Site original implementation",
+    "note": "The task is an original implementation of a published paradigm (simple reaction time, Stroop, digit span, Corsi-style visual memory, color discrimination or WPM). Scoring details are printed on the page."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "wolf",
+        "label": "Wolf",
+        "lowLabel": "Solo",
+        "highLabel": "Leads the pack"
+      },
+      {
+        "id": "dolphin",
+        "label": "Dolphin",
+        "lowLabel": "Reserved",
+        "highLabel": "Social"
+      },
+      {
+        "id": "owl",
+        "label": "Owl",
+        "lowLabel": "Thinks aloud",
+        "highLabel": "Watches first"
+      },
+      {
+        "id": "bear",
+        "label": "Bear",
+        "lowLabel": "Easily shaken",
+        "highLabel": "Steady presence"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "w1",
+      "type": "likert",
+      "prompt": "I am at my best with a team I trust.",
+      "dimension": "wolf",
+      "reverse": false
+    },
+    {
+      "id": "w2",
+      "type": "likert",
+      "prompt": "I push for a decision when a group stalls.",
+      "dimension": "wolf",
+      "reverse": false
+    },
+    {
+      "id": "w3",
+      "type": "likert",
+      "prompt": "I would rather work alone than coordinate with other people.",
+      "dimension": "wolf",
+      "reverse": true
+    },
+    {
+      "id": "w4",
+      "type": "likert",
+      "prompt": "I avoid taking the lead even when I could.",
+      "dimension": "wolf",
+      "reverse": true
+    },
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I start conversations with people I do not know.",
+      "dimension": "dolphin",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I look for the funny angle in a dull situation.",
+      "dimension": "dolphin",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "Small talk genuinely tires me out.",
+      "dimension": "dolphin",
+      "reverse": true
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I keep my playful side hidden at work.",
+      "dimension": "dolphin",
+      "reverse": true
+    },
+    {
+      "id": "o1",
+      "type": "likert",
+      "prompt": "I watch a group for a while before I join in.",
+      "dimension": "owl",
+      "reverse": false
+    },
+    {
+      "id": "o2",
+      "type": "likert",
+      "prompt": "I need time alone to think clearly.",
+      "dimension": "owl",
+      "reverse": false
+    },
+    {
+      "id": "o3",
+      "type": "likert",
+      "prompt": "I think out loud more than I think quietly.",
+      "dimension": "owl",
+      "reverse": true
+    },
+    {
+      "id": "o4",
+      "type": "likert",
+      "prompt": "Long stretches alone make me restless.",
+      "dimension": "owl",
+      "reverse": true
+    },
+    {
+      "id": "b1",
+      "type": "likert",
+      "prompt": "People come to me when something has gone wrong.",
+      "dimension": "bear",
+      "reverse": false
+    },
+    {
+      "id": "b2",
+      "type": "likert",
+      "prompt": "I stay calm while people around me are panicking.",
+      "dimension": "bear",
+      "reverse": false
+    },
+    {
+      "id": "b3",
+      "type": "likert",
+      "prompt": "I get swept into other people's urgency.",
+      "dimension": "bear",
+      "reverse": true
+    },
+    {
+      "id": "b4",
+      "type": "likert",
+      "prompt": "I avoid being the person others lean on.",
+      "dimension": "bear",
+      "reverse": true
+    },
+    {
+      "id": "w5",
+      "type": "likert",
+      "prompt": "I would rather be part of something good than run something alone.",
+      "dimension": "wolf",
+      "reverse": false
+    },
+    {
+      "id": "w6",
+      "type": "likert",
+      "prompt": "Coordinating with other people is more tiring than doing it myself.",
+      "dimension": "wolf",
+      "reverse": true
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I enjoy meeting people who are nothing like me.",
+      "dimension": "dolphin",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I keep conversation on the practical side.",
+      "dimension": "dolphin",
+      "reverse": true
+    },
+    {
+      "id": "o5",
+      "type": "likert",
+      "prompt": "I notice how people behave in a group before I say anything.",
+      "dimension": "owl",
+      "reverse": false
+    },
+    {
+      "id": "o6",
+      "type": "likert",
+      "prompt": "I decide quickly and rarely go back over it.",
+      "dimension": "owl",
+      "reverse": true
+    },
+    {
+      "id": "b5",
+      "type": "likert",
+      "prompt": "I stay steady when someone next to me is falling apart.",
+      "dimension": "bear",
+      "reverse": false
+    },
+    {
+      "id": "b6",
+      "type": "likert",
+      "prompt": "Other people's crises are hard for me to stay with.",
+      "dimension": "bear",
+      "reverse": true
+    },
+    {
+      "id": "w7",
+      "type": "likert",
+      "prompt": "I get a loose group moving on something we can all do together.",
+      "dimension": "wolf",
+      "reverse": false
+    },
+    {
+      "id": "w8",
+      "type": "likert",
+      "prompt": "I feel no pull to join in just because everyone else is doing something.",
+      "dimension": "wolf",
+      "reverse": true
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I take the unfamiliar route home just to see what is down there.",
+      "dimension": "dolphin",
+      "reverse": false
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I stay with the person I arrived with at a crowded gathering.",
+      "dimension": "dolphin",
+      "reverse": true
+    },
+    {
+      "id": "o7",
+      "type": "likert",
+      "prompt": "I read the details twice before I agree to something I cannot take back.",
+      "dimension": "owl",
+      "reverse": false
+    },
+    {
+      "id": "o8",
+      "type": "likert",
+      "prompt": "I give my first reaction before I have taken in what was said.",
+      "dimension": "owl",
+      "reverse": true
+    },
+    {
+      "id": "b7",
+      "type": "likert",
+      "prompt": "I slow a conversation down when everyone starts talking over each other.",
+      "dimension": "bear",
+      "reverse": false
+    },
+    {
+      "id": "b8",
+      "type": "likert",
+      "prompt": "I get fidgety and check the time when a situation drags on without a decision.",
+      "dimension": "bear",
+      "reverse": true
+    },
+    {
+      "id": "ani33",
+      "type": "likert",
+      "prompt": "I would rather share a win with a group than take one alone.",
+      "dimension": "wolf",
+      "reverse": false
+    },
+    {
+      "id": "ani34",
+      "type": "likert",
+      "prompt": "I would rather chase my own goal than a shared one.",
+      "dimension": "wolf",
+      "reverse": true
+    },
+    {
+      "id": "ani35",
+      "type": "likert",
+      "prompt": "I make a room easier to be in.",
+      "dimension": "dolphin",
+      "reverse": false
+    },
+    {
+      "id": "ani36",
+      "type": "likert",
+      "prompt": "I keep my energy level even around excited people.",
+      "dimension": "dolphin",
+      "reverse": true
+    },
+    {
+      "id": "ani37",
+      "type": "likert",
+      "prompt": "I like to understand a system before I touch it.",
+      "dimension": "owl",
+      "reverse": false
+    },
+    {
+      "id": "ani38",
+      "type": "likert",
+      "prompt": "I would rather try something than read about it.",
+      "dimension": "owl",
+      "reverse": true
+    },
+    {
+      "id": "ani39",
+      "type": "likert",
+      "prompt": "People tell me things they have not told anyone else.",
+      "dimension": "bear",
+      "reverse": false
+    },
+    {
+      "id": "ani40",
+      "type": "likert",
+      "prompt": "I change the subject when someone starts to confide in me.",
+      "dimension": "bear",
+      "reverse": true
+    }
+  ]
+}

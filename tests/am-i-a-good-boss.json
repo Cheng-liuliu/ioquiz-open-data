@@ -1,0 +1,312 @@
+{
+  "slug": "am-i-a-good-boss",
+  "title": "Am I a Good Boss? Quiz",
+  "description": "This good boss quiz rates how you actually manage people, from Bad to Great Boss, and names the skill that carries you.",
+  "url": "https://ioquiz.com/tests/am-i-a-good-boss",
+  "category": "Career & Work",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz statements on manager behaviors",
+    "license": "Site original content",
+    "note": "Original statements written by ioquiz, covering manager behaviors described in Google's Project Oxygen and Gallup's research."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Not at all like me",
+      "A little like me",
+      "Somewhat like me",
+      "Very like me",
+      "Exactly like me"
+    ],
+    "scaleHint": "How much is this like you as a boss?",
+    "dimensions": [
+      {
+        "id": "communication",
+        "label": "Communication",
+        "lowLabel": "Unclear",
+        "highLabel": "Clear"
+      },
+      {
+        "id": "fairness",
+        "label": "Fairness",
+        "lowLabel": "Inconsistent",
+        "highLabel": "Fair"
+      },
+      {
+        "id": "support",
+        "label": "Support",
+        "lowLabel": "Hands-off",
+        "highLabel": "Supportive"
+      },
+      {
+        "id": "delegation",
+        "label": "Delegation",
+        "lowLabel": "Micromanages",
+        "highLabel": "Trusts"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "My team always knows what I expect from them.",
+      "dimension": "communication",
+      "reverse": false
+    },
+    {
+      "id": "f1",
+      "type": "likert",
+      "prompt": "I give credit to the person who did the work.",
+      "dimension": "fairness",
+      "reverse": false
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I know what each person on my team wants for their career.",
+      "dimension": "support",
+      "reverse": false
+    },
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I trust my team to decide how to do their work.",
+      "dimension": "delegation",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I explain the reasons behind my decisions.",
+      "dimension": "communication",
+      "reverse": false
+    },
+    {
+      "id": "f2",
+      "type": "likert",
+      "prompt": "I apply the same rules to everyone on my team.",
+      "dimension": "fairness",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I give people work that stretches them.",
+      "dimension": "support",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I make clear decisions instead of letting things drift.",
+      "dimension": "delegation",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I give feedback soon after something happens, not months later.",
+      "dimension": "communication",
+      "reverse": false
+    },
+    {
+      "id": "f3",
+      "type": "likert",
+      "prompt": "I admit it when I make a mistake.",
+      "dimension": "fairness",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I defend my team when others criticize them unfairly.",
+      "dimension": "support",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I set priorities so people know what matters most.",
+      "dimension": "delegation",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "People on my team feel they can tell me bad news.",
+      "dimension": "communication",
+      "reverse": false
+    },
+    {
+      "id": "f4",
+      "type": "likert",
+      "prompt": "I keep my promises to my team.",
+      "dimension": "fairness",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I notice when someone is struggling and check in.",
+      "dimension": "support",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I hand over whole tasks, not just the boring parts.",
+      "dimension": "delegation",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I listen to the whole point before I respond.",
+      "dimension": "communication",
+      "reverse": false
+    },
+    {
+      "id": "f5",
+      "type": "likert",
+      "prompt": "I stay calm when things go wrong.",
+      "dimension": "fairness",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I praise good work specifically, not just with a quick thanks.",
+      "dimension": "support",
+      "reverse": false
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I deal with poor performance instead of ignoring it.",
+      "dimension": "delegation",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "My team often finds out about changes after they happen.",
+      "dimension": "communication",
+      "reverse": true
+    },
+    {
+      "id": "f6",
+      "type": "likert",
+      "prompt": "I have favorites on my team, and it shows.",
+      "dimension": "fairness",
+      "reverse": true
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I rarely have time for one-on-ones.",
+      "dimension": "support",
+      "reverse": true
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I check every detail of my team's work myself.",
+      "dimension": "delegation",
+      "reverse": true
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I tend to save up feedback for the annual review.",
+      "dimension": "communication",
+      "reverse": true
+    },
+    {
+      "id": "f7",
+      "type": "likert",
+      "prompt": "When a project fails, I look for who to blame.",
+      "dimension": "fairness",
+      "reverse": true
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I keep the interesting work for myself.",
+      "dimension": "support",
+      "reverse": true
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I redo work my team has done instead of explaining what to change.",
+      "dimension": "delegation",
+      "reverse": true
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I talk more than I listen in one-on-ones.",
+      "dimension": "communication",
+      "reverse": true
+    },
+    {
+      "id": "f8",
+      "type": "likert",
+      "prompt": "I lose my temper with people at work.",
+      "dimension": "fairness",
+      "reverse": true
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I only notice my team's work when something goes wrong.",
+      "dimension": "support",
+      "reverse": true
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I put off difficult decisions as long as I can.",
+      "dimension": "delegation",
+      "reverse": true
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "My instructions are often vague, and I fix things later.",
+      "dimension": "communication",
+      "reverse": true
+    },
+    {
+      "id": "f9",
+      "type": "likert",
+      "prompt": "I take credit for my team's ideas in front of senior people.",
+      "dimension": "fairness",
+      "reverse": true
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I expect people to be available after hours.",
+      "dimension": "support",
+      "reverse": true
+    },
+    {
+      "id": "d9",
+      "type": "likert",
+      "prompt": "I change priorities so often that people lose track.",
+      "dimension": "delegation",
+      "reverse": true
+    }
+  ]
+}

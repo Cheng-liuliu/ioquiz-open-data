@@ -1,0 +1,340 @@
+{
+  "slug": "disc-personality-test",
+  "title": "DISC Personality Test",
+  "description": "This DISC personality test finds your style, Dominance, Influence, Steadiness or Conscientiousness, with a score for all four.",
+  "url": "https://ioquiz.com/tests/disc-personality-test",
+  "category": "Personality",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz statements modeled on the DISC model",
+    "license": "Site original content",
+    "note": "Statements written by ioquiz for the four DISC styles, in the agreement format used by common free DISC tests; no proprietary DISC item wording is reproduced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Disagree",
+      "Slightly disagree",
+      "Neutral",
+      "Slightly agree",
+      "Agree"
+    ],
+    "scaleHint": "How much do you agree?",
+    "dimensions": [
+      {
+        "id": "dominance",
+        "label": "Dominance (D)",
+        "lowLabel": "Accommodating",
+        "highLabel": "Direct"
+      },
+      {
+        "id": "influence",
+        "label": "Influence (i)",
+        "lowLabel": "Reserved",
+        "highLabel": "Outgoing"
+      },
+      {
+        "id": "steadiness",
+        "label": "Steadiness (S)",
+        "lowLabel": "Restless",
+        "highLabel": "Steady"
+      },
+      {
+        "id": "conscientiousness",
+        "label": "Conscientiousness (C)",
+        "lowLabel": "Spontaneous",
+        "highLabel": "Precise"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I like to take charge when a group is unsure what to do.",
+      "dimension": "dominance",
+      "reverse": false
+    },
+    {
+      "id": "i1",
+      "type": "likert",
+      "prompt": "I enjoy meeting new people and start conversations easily.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I am patient, even when things move slowly.",
+      "dimension": "steadiness",
+      "reverse": false
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I check my work carefully for mistakes.",
+      "dimension": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I make decisions quickly, even with incomplete information.",
+      "dimension": "dominance",
+      "reverse": false
+    },
+    {
+      "id": "i2",
+      "type": "likert",
+      "prompt": "I get people excited about an idea.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I prefer a steady routine to constant change.",
+      "dimension": "steadiness",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I want to see the facts before I agree to something.",
+      "dimension": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I enjoy competing and I play to win.",
+      "dimension": "dominance",
+      "reverse": false
+    },
+    {
+      "id": "i3",
+      "type": "likert",
+      "prompt": "I like being the center of attention at social events.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I am the one who keeps the peace in a group.",
+      "dimension": "steadiness",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I follow rules and procedures closely.",
+      "dimension": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I say what I think directly, even if it causes friction.",
+      "dimension": "dominance",
+      "reverse": false
+    },
+    {
+      "id": "i4",
+      "type": "likert",
+      "prompt": "I am optimistic and see the bright side of things.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I am a loyal team player who supports others' plans.",
+      "dimension": "steadiness",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I like clear standards and high quality.",
+      "dimension": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I push hard to get results, and I expect others to do the same.",
+      "dimension": "dominance",
+      "reverse": false
+    },
+    {
+      "id": "i5",
+      "type": "likert",
+      "prompt": "I persuade people by talking them around rather than with data.",
+      "dimension": "influence",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I listen carefully before I respond.",
+      "dimension": "steadiness",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I plan things out in detail before I start.",
+      "dimension": "conscientiousness",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I prefer to let someone else lead.",
+      "dimension": "dominance",
+      "reverse": true
+    },
+    {
+      "id": "i6",
+      "type": "likert",
+      "prompt": "I prefer working alone to working with a lively group.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I get restless when every day looks the same.",
+      "dimension": "steadiness",
+      "reverse": true
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I am fine with a rough result if it is done fast.",
+      "dimension": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I avoid confrontation whenever I can.",
+      "dimension": "dominance",
+      "reverse": true
+    },
+    {
+      "id": "i7",
+      "type": "likert",
+      "prompt": "I keep my feelings and enthusiasm to myself.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I enjoy sudden changes of plan.",
+      "dimension": "steadiness",
+      "reverse": true
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I go with my gut rather than analyze the details.",
+      "dimension": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I am happy to follow a plan without changing it.",
+      "dimension": "dominance",
+      "reverse": true
+    },
+    {
+      "id": "i8",
+      "type": "likert",
+      "prompt": "Small talk with strangers feels like hard work to me.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I lose patience with people who work slowly.",
+      "dimension": "steadiness",
+      "reverse": true
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I find detailed instructions tedious and skip them.",
+      "dimension": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "id": "d9",
+      "type": "likert",
+      "prompt": "I rarely push back when someone disagrees with me.",
+      "dimension": "dominance",
+      "reverse": true
+    },
+    {
+      "id": "i9",
+      "type": "likert",
+      "prompt": "I would rather listen than tell a story.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I like to shake up how things are done.",
+      "dimension": "steadiness",
+      "reverse": true
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "I rarely double-check my facts.",
+      "dimension": "conscientiousness",
+      "reverse": true
+    },
+    {
+      "id": "d10",
+      "type": "likert",
+      "prompt": "Winning an argument matters little to me.",
+      "dimension": "dominance",
+      "reverse": true
+    },
+    {
+      "id": "i10",
+      "type": "likert",
+      "prompt": "I get drained by a lot of social contact at work.",
+      "dimension": "influence",
+      "reverse": true
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "I put my own goals ahead of keeping everyone comfortable.",
+      "dimension": "steadiness",
+      "reverse": true
+    },
+    {
+      "id": "c10",
+      "type": "likert",
+      "prompt": "I think most rules are there to be bent when needed.",
+      "dimension": "conscientiousness",
+      "reverse": true
+    }
+  ]
+}

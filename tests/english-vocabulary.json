@@ -1,0 +1,1105 @@
+{
+  "slug": "english-vocabulary",
+  "title": "English Vocabulary Test",
+  "description": "This English vocabulary test estimates how many words you know, using words that separate a working vocabulary from a precise one.",
+  "url": "https://ioquiz.com/tests/english-vocabulary",
+  "category": "Language & Words",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "What does ephemeral mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "d",
+          "label": "Physically fragile",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Difficult to understand",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Existing in large numbers",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Lasting a very short time",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Ephemeral means lasting a very short time, as in ephemeral fame or an ephemeral stream. Fragile is about physical weakness, which is the association that makes it the common wrong answer."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "What does candid mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Careful not to offend",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Honest and direct",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Uncertain and hesitant",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Cheerful in tone",
+          "value": 0
+        }
+      ],
+      "explanation": "Candid means honest and direct, sometimes bluntly so. 'Careful not to offend' is the opposite, and it is the trap for anyone reading candid as a compliment about manners."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "What does meticulous mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "b",
+          "label": "Extremely careful about detail",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Overly formal in manner",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Slow to make decisions",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Suspicious of others",
+          "value": 0
+        }
+      ],
+      "explanation": "Meticulous means extremely careful about detail. 'Slow to make decisions' borrows the slowness that careful work often involves, but meticulous describes attention, not hesitation."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "What does resilient mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "b",
+          "label": "Unwilling to change course",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Physically strong",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Emotionally detached",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Able to recover quickly from difficulty",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Resilient means recovering quickly from difficulty. 'Physically strong' is the near-miss, because resilience is often used about materials as well as people, but in personal use it describes recovery rather than strength."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "What does ambiguous mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "c",
+          "label": "Contradicting itself outright",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Deliberately misleading",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Open to more than one interpretation",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Vague to the point of meaningless",
+          "value": 0
+        }
+      ],
+      "explanation": "Ambiguous means open to more than one interpretation, which may be accidental. 'Deliberately misleading' adds an intention that the word does not carry: that would be equivocal or disingenuous."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "What does frugal mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Generous with money",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Indifferent to quality",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Unable to afford things",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Careful and sparing with money",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Frugal means careful and sparing with money, without implying poverty. 'Unable to afford things' is the usual confusion, but frugality is a choice about spending rather than a limit on it."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "What does tedious mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "b",
+          "label": "Difficult and demanding",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Sad in tone",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Boring because it goes on too long",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Poorly organized",
+          "value": 0
+        }
+      ],
+      "explanation": "Tedious means boring because it goes on too long. 'Difficult and demanding' is the trap, because hard work is often tedious too, but the word describes duration and monotony rather than difficulty."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "What does inevitable mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "b",
+          "label": "Certain to happen",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Likely but avoidable",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Unfairly imposed",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Already decided by someone else",
+          "value": 0
+        }
+      ],
+      "explanation": "Inevitable means certain to happen. 'Likely but avoidable' is the near-miss that catches people, because in practice inevitable events are often probable ones, but the word means unavoidable, not probable."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "What does obscure mean as an adjective?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "b",
+          "label": "Not well known",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Dark in color",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Deliberately hidden",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Out of date",
+          "value": 0
+        }
+      ],
+      "explanation": "As an adjective, obscure means not well known, as in an obscure journal. The same word as a verb means to hide or block, which is where 'deliberately hidden' comes from: a different part of speech, not a different sense of the adjective."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "What does pragmatic mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "b",
+          "label": "Unwilling to compromise",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Concerned with appearances",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Practical rather than idealistic",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Overly cautious",
+          "value": 0
+        }
+      ],
+      "explanation": "Pragmatic means dealing with things practically rather than by principle. 'Unwilling to compromise' is close in sound and opposite in substance, since pragmatism usually involves compromise."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "What does tenacious mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Holding firmly and persistently",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Physically tough",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Easily offended",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Careful with detail",
+          "value": 0
+        }
+      ],
+      "explanation": "Tenacious means holding firmly and persistently. 'Physically tough' is the material sense of the same root, which is why it reads as plausible; in description of people it means not letting go of a goal."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "What does cordial mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Formally correct but cold",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Warm and friendly",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Respectful of authority",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Loud and enthusiastic",
+          "value": 0
+        }
+      ],
+      "explanation": "Cordial means warm and friendly, often in a slightly formal register: a cordial welcome. 'Formally correct but cold' is the opposite reading, and it is common enough that the word now carries a faint irony in some contexts."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "What does protracted mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "a",
+          "label": "Beginning suddenly and without warning",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lasting longer than expected or usual",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Coming to an abrupt end",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Repeating at fixed intervals",
+          "value": 0
+        }
+      ],
+      "explanation": "Protracted means drawn out over a longer period than usual or expected, as in protracted negotiations or a protracted illness. It describes duration, not suddenness, which makes 'beginning suddenly and without warning' the trap. Where ephemeral points to something brief, protracted points to something stretched out and slow to finish."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "What does lucrative mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "b",
+          "label": "Requiring heavy upfront investment",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Producing a good profit",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Involving a high level of risk",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Cheap to produce or run",
+          "value": 0
+        }
+      ],
+      "explanation": "Lucrative means profitable, producing a good financial return, as in a lucrative contract or a lucrative side business. 'Requiring heavy upfront investment' and 'involving a high level of risk' describe what a venture may cost or chance, not what it earns; the word is defined by its return rather than its outlay."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "What does scrupulous mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Careful only about small practical details",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Careful to do what is right and honest",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Distrustful of other people's motives",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Reluctant to make any decision",
+          "value": 0
+        }
+      ],
+      "explanation": "Scrupulous means painstakingly honest and careful to do what is morally right, as in scrupulous record-keeping or a scrupulous referee. 'Careful only about small practical details' describes meticulous instead: scrupulous carries a moral dimension, a concern with fairness and correctness, that mere attention to detail does not."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "What does nuanced mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Needlessly complicated and hard to follow",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Stated simply and without qualification",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Marked by subtle differences of meaning or tone",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Based mainly on personal feeling",
+          "value": 0
+        }
+      ],
+      "explanation": "Nuanced means characterized by fine, subtle distinctions, as in a nuanced argument or a nuanced performance. 'Needlessly complicated and hard to follow' is the usual confusion: nuance is about precision and small shades of difference, not about difficulty, and a nuanced point can be expressed perfectly clearly."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "What does gregarious mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "c",
+          "label": "Sociable and fond of other people's company",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Eager to lead or direct a group",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Preferring to be alone",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Talkative but not especially friendly",
+          "value": 0
+        }
+      ],
+      "explanation": "Gregarious means sociable and enjoying the company of others; it comes from Latin grex, a flock, so the root sense is of seeking the herd. 'Eager to lead or direct a group' confuses wanting company with wanting control of it, and 'preferring to be alone' is the direct opposite rather than a near-synonym."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What does explicit mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Left for the reader to infer",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Repeated for extra emphasis",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Stated clearly and leaving nothing implied",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Politely hinted at rather than said",
+          "value": 0
+        }
+      ],
+      "explanation": "Explicit means fully and clearly stated, with nothing left to be guessed, as in explicit instructions or an explicit warning. Its direct opposite is implicit, which is exactly what 'left for the reader to infer' describes; 'politely hinted at rather than said' is likewise the reverse of the word, not a weaker version of it."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "What does diligent mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "c",
+          "label": "Working fast but carelessly",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Naturally talented at a task",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Eager for promotion or reward",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Steady, careful and hard-working",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Diligent means applying steady, careful effort to a task over time, as in a diligent student or diligent research. It describes effort rather than ability or speed, which rules out 'naturally talented' and 'working fast but carelessly'. Unlike meticulous, the emphasis is persistence and consistency rather than precision of detail."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "What does sporadic mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "a",
+          "label": "Happening continuously without a break",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Confined to a single short moment",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Following a fixed, predictable pattern",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Occurring at irregular, scattered intervals",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Sporadic means happening occasionally and at irregular intervals, as in sporadic rain or sporadic outages. 'Following a fixed, predictable pattern' describes periodic instead: the defining feature of sporadic is the absence of a pattern, which is why both continuous and regular are wrong. A single isolated event would be a one-off, not sporadic."
+    },
+    {
+      "id": "vc21",
+      "type": "single_choice",
+      "prompt": "What does alleviate mean?",
+      "topic": "Everyday descriptive words",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ignore completely",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Describe in detail",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Make less severe",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Make worse",
+          "value": 0
+        }
+      ],
+      "explanation": "Alleviate means to make a problem or symptom less severe, as in alleviating pain. 'Make worse' is the direct antonym, 'ignore completely' leaves it unchanged, and 'describe in detail' turns easing into reporting."
+    },
+    {
+      "id": "vc22",
+      "type": "single_choice",
+      "prompt": "What does obsolete mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "a",
+          "label": "Difficult to find",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "No longer in use",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Brand new",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Widely popular",
+          "value": 0
+        }
+      ],
+      "explanation": "Obsolete describes something no longer in use because it has been superseded, such as obsolete software or an obsolete format. 'Difficult to find' can be a consequence but is not the meaning, and 'brand new' is its opposite."
+    },
+    {
+      "id": "vc23",
+      "type": "single_choice",
+      "prompt": "What does reticent mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Eager to argue",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Quick to decide",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Easily confused",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Unwilling to speak",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Reticent means unwilling to speak or to share what one thinks, a reserve rather than a lack of opinion. 'Eager to argue' is close to the opposite, while 'quick to decide' and 'easily confused' describe judgment instead."
+    },
+    {
+      "id": "vc24",
+      "type": "single_choice",
+      "prompt": "What does astute mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wealthy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Careless",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Stubborn",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Perceptive",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Astute means perceptive and quick to read a situation, especially other people's motives. 'Wealthy' and 'stubborn' are unrelated traits; 'careless' is close to the opposite of the sharp attention the word implies."
+    },
+    {
+      "id": "vc25",
+      "type": "single_choice",
+      "prompt": "What does mundane mean?",
+      "topic": "Everyday descriptive words",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ordinary",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Exciting",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Dangerous",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Ancient",
+          "value": 0
+        }
+      ],
+      "explanation": "Mundane means ordinary and unremarkable, often with a hint of dullness. 'Exciting' is the antonym, 'dangerous' adds a risk the word does not carry, and 'ancient' confuses being everyday with being old."
+    },
+    {
+      "id": "vc26",
+      "type": "single_choice",
+      "prompt": "What does coherent mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Loud and clear",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Long and detailed",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "New and unusual",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Logical and consistent",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Coherent describes an argument or account that is logical and hangs together consistently. 'Loud and clear' is about delivery rather than structure, and a long, detailed text can be entirely incoherent."
+    },
+    {
+      "id": "vc27",
+      "type": "single_choice",
+      "prompt": "What does arduous mean?",
+      "topic": "Work, effort and money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Quick to finish",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Slightly boring",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Poorly planned",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Requiring great effort",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Arduous means requiring sustained effort and often hardship, like an arduous climb. 'Quick to finish' is the opposite, 'slightly boring' is far too mild, and 'poorly planned' blames the preparation instead of the difficulty."
+    },
+    {
+      "id": "vc28",
+      "type": "single_choice",
+      "prompt": "What does cursory mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Careful and complete",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Angry and loud",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Slow and steady",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Hasty and superficial",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Cursory means hasty and superficial, as in a cursory glance over a report. 'Careful and complete' is the antonym, 'slow and steady' also reverses the pace, and 'angry and loud' adds an emotion the word does not contain."
+    },
+    {
+      "id": "vc29",
+      "type": "single_choice",
+      "prompt": "What does lucid mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clear",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Confused",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Emotional",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Lengthy",
+          "value": 0
+        }
+      ],
+      "explanation": "Lucid means clear and easy to follow, used of explanations and of a person's thinking. 'Confused' is the direct opposite; 'emotional' and 'lengthy' describe tone and length, neither of which guarantees clarity."
+    },
+    {
+      "id": "vc30",
+      "type": "single_choice",
+      "prompt": "What does plausible mean?",
+      "topic": "Everyday descriptive words",
+      "options": [
+        {
+          "id": "a",
+          "label": "Certain",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Impossible",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Offensive",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Believable",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Plausible means believable or seemingly reasonable without being proven. 'Certain' is too strong because plausible leaves room for doubt, 'impossible' is the opposite, and 'offensive' concerns tone rather than credibility."
+    },
+    {
+      "id": "vc31",
+      "type": "single_choice",
+      "prompt": "What does abundant mean?",
+      "topic": "Everyday descriptive words",
+      "options": [
+        {
+          "id": "a",
+          "label": "Plentiful",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Scarce",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Expensive",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Hidden",
+          "value": 0
+        }
+      ],
+      "explanation": "Abundant means present in large quantities, more than enough. 'Scarce' is the antonym, while 'expensive' and 'hidden' describe price and visibility; if anything, abundance tends to push price down rather than up."
+    },
+    {
+      "id": "vc32",
+      "type": "single_choice",
+      "prompt": "What does concise mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vague",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Repetitive",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Formal",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Brief but complete",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Concise means brief but still complete, with nothing wasted and nothing missing. 'Vague' and 'repetitive' are the usual failings of writing that is not concise, and 'formal' describes register rather than length."
+    },
+    {
+      "id": "vc33",
+      "type": "single_choice",
+      "prompt": "What does volatile mean?",
+      "topic": "Time and change",
+      "options": [
+        {
+          "id": "a",
+          "label": "Very valuable",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Hard to measure",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Likely to change suddenly",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Extremely stable",
+          "value": 0
+        }
+      ],
+      "explanation": "Volatile means liable to change suddenly and unpredictably, used of prices, weather or moods. 'Extremely stable' is the opposite; 'very valuable' confuses it with precious, and 'hard to measure' is a separate problem."
+    },
+    {
+      "id": "vc34",
+      "type": "single_choice",
+      "prompt": "What does indifferent mean?",
+      "topic": "People and character",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not interested",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Openly hostile",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Deeply curious",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Easily persuaded",
+          "value": 0
+        }
+      ],
+      "explanation": "Indifferent means not interested, or not caring which way something goes. 'Openly hostile' is stronger and emotional, 'deeply curious' is the opposite, and 'easily persuaded' describes suggestibility rather than lack of interest."
+    },
+    {
+      "id": "vc35",
+      "type": "single_choice",
+      "prompt": "What does profound mean?",
+      "topic": "Everyday descriptive words",
+      "options": [
+        {
+          "id": "a",
+          "label": "Widely known",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Deep and meaningful",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Slightly amusing",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Poorly explained",
+          "value": 0
+        }
+      ],
+      "explanation": "Profound means deep and meaningful, used of ideas, effects or insight. 'Widely known' is about fame, 'slightly amusing' is trivial, and 'poorly explained' concerns clarity; none captures the depth the word names."
+    },
+    {
+      "id": "vc36",
+      "type": "single_choice",
+      "prompt": "What does superficial mean?",
+      "topic": "Clarity and detail",
+      "options": [
+        {
+          "id": "a",
+          "label": "Shallow",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Thorough",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Sensitive",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Unexpected",
+          "value": 0
+        }
+      ],
+      "explanation": "Superficial means shallow, either literally at the surface or figuratively lacking depth of thought. 'Thorough' is the antonym, while 'sensitive' and 'unexpected' describe temperament and surprise rather than depth."
+    }
+  ]
+}

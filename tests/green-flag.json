@@ -1,0 +1,313 @@
+{
+  "slug": "green-flag",
+  "title": "Am I a Red Flag or a Green Flag?",
+  "description": "This am I a red flag or a green flag test looks at how you act in relationships and gives a plain answer on which one you are.",
+  "url": "https://ioquiz.com/tests/green-flag",
+  "category": "Love & Relationships",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; the added statements are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source. Original items were not replaced."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Needs work",
+    "highLabel": "Consistent",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "g1",
+      "type": "likert",
+      "prompt": "When I am wrong, I say so without adding a justification.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "g2",
+      "type": "likert",
+      "prompt": "I bring up what is bothering me before it becomes a bigger problem.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "g3",
+      "type": "likert",
+      "prompt": "I keep the small promises I make, even when nobody would notice.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "g4",
+      "type": "likert",
+      "prompt": "I ask what the other person needs instead of assuming I know.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "g5",
+      "type": "likert",
+      "prompt": "After a disagreement, I make an effort to repair it rather than wait it out.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "I keep score of things the other person has done wrong.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "I go quiet instead of saying what is actually going on.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "I say yes to things I do not want to do, then resent it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I expect the other person to work out what I need without being told.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "I let the same problem repeat without ever naming it directly.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "g6",
+      "type": "likert",
+      "prompt": "I apologize for the specific thing rather than for the mood.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "g7",
+      "type": "likert",
+      "prompt": "I ask a question before I offer advice.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "I bring up old examples when we are arguing about something new.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r7",
+      "type": "likert",
+      "prompt": "I say I am fine when I am not.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "ipip_green-flag_0_plus",
+      "type": "likert",
+      "prompt": "I believe that others have good intentions.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:2"
+      }
+    },
+    {
+      "id": "ipip_green-flag_0_minus",
+      "type": "likert",
+      "prompt": "I use others for my own ends.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A2:m1"
+      }
+    },
+    {
+      "id": "ipip_green-flag_1_plus",
+      "type": "likert",
+      "prompt": "I trust what people say.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A1:3"
+      }
+    },
+    {
+      "id": "ipip_green-flag_1_minus",
+      "type": "likert",
+      "prompt": "I cheat to get ahead.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A2:m2"
+      }
+    },
+    {
+      "id": "ipip_green-flag_2_plus",
+      "type": "likert",
+      "prompt": "I love to help others.",
+      "dimension": "total",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:2"
+      }
+    },
+    {
+      "id": "ipip_green-flag_2_minus",
+      "type": "likert",
+      "prompt": "I take advantage of others.",
+      "dimension": "total",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A2:m3"
+      }
+    },
+    {
+      "id": "gf21",
+      "type": "likert",
+      "prompt": "I can hear criticism without defending myself immediately.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf22",
+      "type": "likert",
+      "prompt": "I let small resentments build instead of raising them.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf23",
+      "type": "likert",
+      "prompt": "I tell people what I need instead of hoping they guess.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf24",
+      "type": "likert",
+      "prompt": "I make people guess what is wrong with me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf25",
+      "type": "likert",
+      "prompt": "I notice when someone is having a hard week and say so.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf26",
+      "type": "likert",
+      "prompt": "I cancel on people when I do not feel like going.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf27",
+      "type": "likert",
+      "prompt": "I keep plans even when something better comes up.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf28",
+      "type": "likert",
+      "prompt": "I bring up past mistakes to win an argument.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf29",
+      "type": "likert",
+      "prompt": "I ask before I assume what someone meant.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf30",
+      "type": "likert",
+      "prompt": "I say what someone wants to hear rather than what I think.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf31",
+      "type": "likert",
+      "prompt": "I can disagree with someone and still treat them warmly.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf32",
+      "type": "likert",
+      "prompt": "I keep a mental list of who owes me something.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf33",
+      "type": "likert",
+      "prompt": "I follow through on the small things I said I would do.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf34",
+      "type": "likert",
+      "prompt": "I go cold rather than say that something hurt me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "gf35",
+      "type": "likert",
+      "prompt": "I apologize without waiting for the other person to apologize first.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "gf36",
+      "type": "likert",
+      "prompt": "I expect people to know what I need without being asked.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

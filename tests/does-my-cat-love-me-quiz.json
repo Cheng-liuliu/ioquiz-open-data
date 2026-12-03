@@ -1,0 +1,228 @@
+{
+  "slug": "does-my-cat-love-me-quiz",
+  "title": "Does My Cat Love Me Quiz",
+  "description": "This does my cat love me quiz reads your cat's everyday behavior to show how strong its bond with you is and how it shows love.",
+  "url": "https://ioquiz.com/tests/does-my-cat-love-me-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on cat attachment and bonding research behaviors",
+    "license": "Items are original ioquiz text",
+    "note": "The four areas follow the behaviors studied in cat and human bonding research. All items are original, written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Always"
+    ],
+    "scaleHint": "How often is this true of your cat?",
+    "dimensions": [
+      {
+        "id": "seeks",
+        "label": "Seeks you out",
+        "lowLabel": "Keeps its distance",
+        "highLabel": "Always near you"
+      },
+      {
+        "id": "affection",
+        "label": "Shows affection",
+        "lowLabel": "Reserved",
+        "highLabel": "Openly loving"
+      },
+      {
+        "id": "trust",
+        "label": "Calm and secure",
+        "lowLabel": "On guard",
+        "highLabel": "Fully at ease"
+      },
+      {
+        "id": "tuned",
+        "label": "Tuned in to you",
+        "lowLabel": "Absorbed in own world",
+        "highLabel": "Reads you closely"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "My cat comes to greet me, with a trill, a meow or a tail held high, when I come home.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "My cat gives me slow blinks, with half-closed eyes.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "My cat lies on its side or shows its belly when I am near.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u1",
+      "type": "likert",
+      "prompt": "My cat turns its ears or looks up when I say its name.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "My cat follows me from room to room.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "My cat rubs its head or cheek against me.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "My cat sleeps in the open, not hidden, when I am in the room.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u2",
+      "type": "likert",
+      "prompt": "My cat meows, chirps or trills back when I talk to it.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "My cat chooses to sit or sleep next to me, or on me.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My cat kneads me with its paws.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "My cat's ears, whiskers and body look loose and relaxed when I come close.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u3",
+      "type": "likert",
+      "prompt": "My cat looks at me before doing something, as if checking in.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "My cat joins in whatever I am doing, such as sitting on my desk, my book or my lap.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "My cat purrs when it is near me.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "My cat eats, drinks and uses its litter without fuss while I am in the room.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u4",
+      "type": "likert",
+      "prompt": "My cat comes to me to start a game of play.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "My cat comes over when I sit down.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My cat licks or grooms my hands, hair or face.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "My cat lets me pick it up or touch it without tensing.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u5",
+      "type": "likert",
+      "prompt": "My cat comes to me or stays near when I am upset.",
+      "dimension": "tuned",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "My cat waits for me at the usual times, such as when I wake or come home.",
+      "dimension": "seeks",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "My cat walks toward me with its tail upright, even slightly curled at the tip.",
+      "dimension": "affection",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "My cat settles quickly after a loud noise or a visitor when I am nearby.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "u6",
+      "type": "likert",
+      "prompt": "My cat knows my routines and shows up at the right time and place.",
+      "dimension": "tuned",
+      "reverse": false
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "slug": "which-tarot-card-are-you",
+  "title": "Which Tarot Card Are You?",
+  "description": "This which tarot card are you quiz matches you to one of the 22 Major Arcana cards, from The Fool to The World.",
+  "url": "https://ioquiz.com/tests/which-tarot-card-are-you",
+  "category": "Fun Quizzes",
+  "itemCount": 22,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "The 22 Major Arcana cards",
+    "license": "Original items; card names are traditional",
+    "note": "The 22 cards follow common modern descriptions of the Major Arcana. All questions and portraits are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "fool",
+        "label": "The Fool"
+      },
+      {
+        "id": "magician",
+        "label": "The Magician"
+      },
+      {
+        "id": "high_priestess",
+        "label": "The High Priestess"
+      },
+      {
+        "id": "empress",
+        "label": "The Empress"
+      },
+      {
+        "id": "emperor",
+        "label": "The Emperor"
+      },
+      {
+        "id": "hierophant",
+        "label": "The Hierophant"
+      },
+      {
+        "id": "lovers",
+        "label": "The Lovers"
+      },
+      {
+        "id": "chariot",
+        "label": "The Chariot"
+      },
+      {
+        "id": "strength",
+        "label": "Strength"
+      },
+      {
+        "id": "hermit",
+        "label": "The Hermit"
+      },
+      {
+        "id": "wheel_of_fortune",
+        "label": "Wheel of Fortune"
+      },
+      {
+        "id": "justice",
+        "label": "Justice"
+      },
+      {
+        "id": "hanged_man",
+        "label": "The Hanged Man"
+      },
+      {
+        "id": "death",
+        "label": "Death"
+      },
+      {
+        "id": "temperance",
+        "label": "Temperance"
+      },
+      {
+        "id": "devil",
+        "label": "The Devil"
+      },
+      {
+        "id": "tower",
+        "label": "The Tower"
+      },
+      {
+        "id": "star",
+        "label": "The Star"
+      },
+      {
+        "id": "moon",
+        "label": "The Moon"
+      },
+      {
+        "id": "sun",
+        "label": "The Sun"
+      },
+      {
+        "id": "judgment",
+        "label": "Judgment"
+      },
+      {
+        "id": "world",
+        "label": "The World"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "t1",
+      "type": "single_choice",
+      "prompt": "Your weekend plans fall through at the last minute. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mix a little rest with a little fun, and end up with a nicely balanced weekend.",
+          "value": 1,
+          "dimension": "temperance"
+        },
+        {
+          "id": "b",
+          "label": "Text someone I care about and make a new plan together.",
+          "value": 1,
+          "dimension": "lovers"
+        },
+        {
+          "id": "c",
+          "label": "Take it calmly. A quiet weekend has never hurt anyone.",
+          "value": 1,
+          "dimension": "strength"
+        },
+        {
+          "id": "d",
+          "label": "Treat it as a chance to finish something I have been putting off, and feel whole at the end.",
+          "value": 1,
+          "dimension": "world"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "single_choice",
+      "prompt": "You face a big decision with no clear answer. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Admit the current path is not working and tear it down.",
+          "value": 1,
+          "dimension": "tower"
+        },
+        {
+          "id": "b",
+          "label": "Sit with it and wait for a gut feeling to settle.",
+          "value": 1,
+          "dimension": "high_priestess"
+        },
+        {
+          "id": "c",
+          "label": "Take a few days alone to think it through properly.",
+          "value": 1,
+          "dimension": "hermit"
+        },
+        {
+          "id": "d",
+          "label": "Step back, stop pushing, and try looking at it from a completely different angle.",
+          "value": 1,
+          "dimension": "hanged_man"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "single_choice",
+      "prompt": "Your ideal Friday night is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A calm dinner where everyone gets a fair say in what we do.",
+          "value": 1,
+          "dimension": "justice"
+        },
+        {
+          "id": "b",
+          "label": "Doing nothing on purpose, and seeing which ideas drift in.",
+          "value": 1,
+          "dimension": "hanged_man"
+        },
+        {
+          "id": "c",
+          "label": "Whatever turns up. I say yes to the first odd invitation.",
+          "value": 1,
+          "dimension": "fool"
+        },
+        {
+          "id": "d",
+          "label": "A late walk, music in my ears and my thoughts wandering.",
+          "value": 1,
+          "dimension": "moon"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "single_choice",
+      "prompt": "At a new job, people would soon say you are:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The one who clears out the old system and starts it over.",
+          "value": 1,
+          "dimension": "death"
+        },
+        {
+          "id": "b",
+          "label": "The one who is friendly with everyone from day one.",
+          "value": 1,
+          "dimension": "sun"
+        },
+        {
+          "id": "c",
+          "label": "The one who sets up systems and keeps things on track.",
+          "value": 1,
+          "dimension": "emperor"
+        },
+        {
+          "id": "d",
+          "label": "The one who asks naive questions and tries things first.",
+          "value": 1,
+          "dimension": "fool"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "single_choice",
+      "prompt": "A friend is having a rough time. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay steady and patient, however long it takes.",
+          "value": 1,
+          "dimension": "strength"
+        },
+        {
+          "id": "b",
+          "label": "Offer a thoughtful word, and some space.",
+          "value": 1,
+          "dimension": "hermit"
+        },
+        {
+          "id": "c",
+          "label": "Listen to both sides honestly, then tell them what I think is fair.",
+          "value": 1,
+          "dimension": "justice"
+        },
+        {
+          "id": "d",
+          "label": "Say 'let's order pizza and be a little bad tonight. You deserve it.'",
+          "value": 1,
+          "dimension": "devil"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "single_choice",
+      "prompt": "When you walk into a room full of strangers, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for someone who seems left out and help them feel welcome.",
+          "value": 1,
+          "dimension": "empress"
+        },
+        {
+          "id": "b",
+          "label": "Feel at home anywhere, and end up chatting with people from three different groups.",
+          "value": 1,
+          "dimension": "world"
+        },
+        {
+          "id": "c",
+          "label": "Smile and start chatting. I assume people will like me.",
+          "value": 1,
+          "dimension": "sun"
+        },
+        {
+          "id": "d",
+          "label": "Hang back for a minute and read the room first.",
+          "value": 1,
+          "dimension": "high_priestess"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "single_choice",
+      "prompt": "What matters most to you in a relationship?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Real connection and shared values.",
+          "value": 1,
+          "dimension": "lovers"
+        },
+        {
+          "id": "b",
+          "label": "A partner who matches my drive, and a goal we are heading toward together.",
+          "value": 1,
+          "dimension": "chariot"
+        },
+        {
+          "id": "c",
+          "label": "Patience, and the freedom to change my mind without being rushed.",
+          "value": 1,
+          "dimension": "hanged_man"
+        },
+        {
+          "id": "d",
+          "label": "Shared traditions, commitment and the support of both our families.",
+          "value": 1,
+          "dimension": "hierophant"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "single_choice",
+      "prompt": "A project at work hits a snag. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make a plan, assign roles and follow up.",
+          "value": 1,
+          "dimension": "emperor"
+        },
+        {
+          "id": "b",
+          "label": "Check the facts, work out who is responsible and put it right.",
+          "value": 1,
+          "dimension": "justice"
+        },
+        {
+          "id": "c",
+          "label": "Make sure the team is fed and calm, then solve it together.",
+          "value": 1,
+          "dimension": "empress"
+        },
+        {
+          "id": "d",
+          "label": "Stop and ask honestly what each of us could have done differently, then move on.",
+          "value": 1,
+          "dimension": "judgment"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "single_choice",
+      "prompt": "You are learning something new. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Jump in and learn by getting it wrong.",
+          "value": 1,
+          "dimension": "fool"
+        },
+        {
+          "id": "b",
+          "label": "Look for shortcuts and use every tool available.",
+          "value": 1,
+          "dimension": "magician"
+        },
+        {
+          "id": "c",
+          "label": "Try to see how the whole subject fits together, from the basics to the edges.",
+          "value": 1,
+          "dimension": "world"
+        },
+        {
+          "id": "d",
+          "label": "Make a curriculum and a schedule, and stick to it.",
+          "value": 1,
+          "dimension": "emperor"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "single_choice",
+      "prompt": "When a plan suddenly collapses, your first thought is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "There is a lesson here, and something better will come.",
+          "value": 1,
+          "dimension": "star"
+        },
+        {
+          "id": "b",
+          "label": "It is over. Time to clear the ground and begin again.",
+          "value": 1,
+          "dimension": "death"
+        },
+        {
+          "id": "c",
+          "label": "This is a wake-up call. I need to look honestly at what happened.",
+          "value": 1,
+          "dimension": "judgment"
+        },
+        {
+          "id": "d",
+          "label": "Breathe. I have been through worse.",
+          "value": 1,
+          "dimension": "strength"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "single_choice",
+      "prompt": "Your home is best described as:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Moody and atmospheric, with dim lamps and candles.",
+          "value": 1,
+          "dimension": "moon"
+        },
+        {
+          "id": "b",
+          "label": "Tidy and ordered, with everything in its place.",
+          "value": 1,
+          "dimension": "emperor"
+        },
+        {
+          "id": "c",
+          "label": "Traditional, with family photos, heirlooms and a place for every ritual.",
+          "value": 1,
+          "dimension": "hierophant"
+        },
+        {
+          "id": "d",
+          "label": "Warm and full, with plants, food and soft chairs.",
+          "value": 1,
+          "dimension": "empress"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "single_choice",
+      "prompt": "When you cannot sleep, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give in and binge something on my phone, and feel only slightly guilty.",
+          "value": 1,
+          "dimension": "devil"
+        },
+        {
+          "id": "b",
+          "label": "Look out the window and make a quiet wish.",
+          "value": 1,
+          "dimension": "star"
+        },
+        {
+          "id": "c",
+          "label": "Lie still and listen to my own thoughts.",
+          "value": 1,
+          "dimension": "high_priestess"
+        },
+        {
+          "id": "d",
+          "label": "Get up and read or write alone, undisturbed.",
+          "value": 1,
+          "dimension": "hermit"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "single_choice",
+      "prompt": "Your favorite way to spend a free afternoon is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A long, quiet walk or a deep dive into one subject.",
+          "value": 1,
+          "dimension": "hermit"
+        },
+        {
+          "id": "b",
+          "label": "Leave it to chance: whatever comes along, I will go with it.",
+          "value": 1,
+          "dimension": "wheel_of_fortune"
+        },
+        {
+          "id": "c",
+          "label": "Outdoors, under the sky, with a sense of possibility.",
+          "value": 1,
+          "dimension": "star"
+        },
+        {
+          "id": "d",
+          "label": "Working on a project I can show off when it is done.",
+          "value": 1,
+          "dimension": "magician"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "single_choice",
+      "prompt": "An unexpected opportunity comes up. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pause, and wait for a new way of looking at it to arrive.",
+          "value": 1,
+          "dimension": "hanged_man"
+        },
+        {
+          "id": "b",
+          "label": "Feel a pull of excitement and fear, and turn it over at night.",
+          "value": 1,
+          "dimension": "moon"
+        },
+        {
+          "id": "c",
+          "label": "Say yes at once and drive straight at it.",
+          "value": 1,
+          "dimension": "chariot"
+        },
+        {
+          "id": "d",
+          "label": "Say yes if it shakes up my life, and no if it keeps things the same.",
+          "value": 1,
+          "dimension": "tower"
+        }
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "single_choice",
+      "prompt": "When you hit a setback, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for the bright side and cheer everyone else up too.",
+          "value": 1,
+          "dimension": "sun"
+        },
+        {
+          "id": "b",
+          "label": "Laugh, shrug and try something new.",
+          "value": 1,
+          "dimension": "fool"
+        },
+        {
+          "id": "c",
+          "label": "Find what I can use from it and turn it into an advantage.",
+          "value": 1,
+          "dimension": "magician"
+        },
+        {
+          "id": "d",
+          "label": "Shrug, and trust that luck turns. It always does.",
+          "value": 1,
+          "dimension": "wheel_of_fortune"
+        }
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "single_choice",
+      "prompt": "People usually come to you for:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A calm view of ups and downs, and a reminder that this will pass.",
+          "value": 1,
+          "dimension": "wheel_of_fortune"
+        },
+        {
+          "id": "b",
+          "label": "Comfort and care.",
+          "value": 1,
+          "dimension": "empress"
+        },
+        {
+          "id": "c",
+          "label": "The blunt truth no one else will say.",
+          "value": 1,
+          "dimension": "tower"
+        },
+        {
+          "id": "d",
+          "label": "Honest advice about what they really want.",
+          "value": 1,
+          "dimension": "lovers"
+        }
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "single_choice",
+      "prompt": "At a crossroads, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Back myself and make a bold move.",
+          "value": 1,
+          "dimension": "magician"
+        },
+        {
+          "id": "b",
+          "label": "Cut a tie that is not working, even if it hurts.",
+          "value": 1,
+          "dimension": "tower"
+        },
+        {
+          "id": "c",
+          "label": "Let the feelings settle, even if they are confusing.",
+          "value": 1,
+          "dimension": "moon"
+        },
+        {
+          "id": "d",
+          "label": "Choose whatever makes me feel most alive.",
+          "value": 1,
+          "dimension": "sun"
+        }
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "single_choice",
+      "prompt": "If you could have one superpower, it would be:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seeing what is hidden.",
+          "value": 1,
+          "dimension": "high_priestess"
+        },
+        {
+          "id": "b",
+          "label": "Calming any animal, or any person.",
+          "value": 1,
+          "dimension": "strength"
+        },
+        {
+          "id": "c",
+          "label": "Knowing exactly who is meant for me.",
+          "value": 1,
+          "dimension": "lovers"
+        },
+        {
+          "id": "d",
+          "label": "Healing anyone who is hurting.",
+          "value": 1,
+          "dimension": "star"
+        }
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "single_choice",
+      "prompt": "What does your best year look like?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A moment where I decide what I really want, and act on it.",
+          "value": 1,
+          "dimension": "judgment"
+        },
+        {
+          "id": "b",
+          "label": "Steady rituals, good teachers and a community around me.",
+          "value": 1,
+          "dimension": "hierophant"
+        },
+        {
+          "id": "c",
+          "label": "A big clear-out: one chapter closed, and room for a new one.",
+          "value": 1,
+          "dimension": "death"
+        },
+        {
+          "id": "d",
+          "label": "A healthy balance of work, rest, friends and time alone.",
+          "value": 1,
+          "dimension": "temperance"
+        }
+      ]
+    },
+    {
+      "id": "t20",
+      "type": "single_choice",
+      "prompt": "Which temptation is hardest for you to turn down?",
+      "options": [
+        {
+          "id": "a",
+          "label": "An invitation to somewhere I have never been, with people I have not met.",
+          "value": 1,
+          "dimension": "world"
+        },
+        {
+          "id": "b",
+          "label": "Whatever is comfortable, indulgent and a little bad for me.",
+          "value": 1,
+          "dimension": "devil"
+        },
+        {
+          "id": "c",
+          "label": "A gamble, because I like to see how it falls.",
+          "value": 1,
+          "dimension": "wheel_of_fortune"
+        },
+        {
+          "id": "d",
+          "label": "A race or competition I think I can win.",
+          "value": 1,
+          "dimension": "chariot"
+        }
+      ]
+    },
+    {
+      "id": "t21",
+      "type": "single_choice",
+      "prompt": "How do you handle a disagreement at work?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I push ahead with my plan and win people over by momentum.",
+          "value": 1,
+          "dimension": "chariot"
+        },
+        {
+          "id": "b",
+          "label": "I look for a middle path where both sides give a little.",
+          "value": 1,
+          "dimension": "temperance"
+        },
+        {
+          "id": "c",
+          "label": "I play it a bit politically, and keep my own interests in mind.",
+          "value": 1,
+          "dimension": "devil"
+        },
+        {
+          "id": "d",
+          "label": "I lay out the facts and ask what is fair to everyone.",
+          "value": 1,
+          "dimension": "justice"
+        }
+      ]
+    },
+    {
+      "id": "t22",
+      "type": "single_choice",
+      "prompt": "Looking back at your life so far, you feel:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Grateful to the teachers and traditions that shaped me.",
+          "value": 1,
+          "dimension": "hierophant"
+        },
+        {
+          "id": "b",
+          "label": "Ready to take stock honestly, and to forgive where it is needed.",
+          "value": 1,
+          "dimension": "judgment"
+        },
+        {
+          "id": "c",
+          "label": "Fairly balanced, with no big extremes either way.",
+          "value": 1,
+          "dimension": "temperance"
+        },
+        {
+          "id": "d",
+          "label": "That I have closed several chapters, and I am better for it.",
+          "value": 1,
+          "dimension": "death"
+        }
+      ]
+    }
+  ]
+}

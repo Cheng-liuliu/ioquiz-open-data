@@ -1,0 +1,276 @@
+{
+  "slug": "cat-personality-quiz",
+  "title": "Cat Personality Quiz",
+  "description": "This cat personality quiz uses the Feline Five research to show whether your cat is a Worrier, Explorer, Boss, Wild Card or Sweetheart.",
+  "url": "https://ioquiz.com/tests/cat-personality-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 30,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on the Feline Five (Litchfield et al., 2017)",
+    "license": "Items are original ioquiz text",
+    "note": "The five traits follow the published Feline Five model. All items are original, written by ioquiz, and none is copied from the original survey or from another quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does this describe your cat?",
+    "dimensions": [
+      {
+        "id": "neurotic",
+        "label": "Anxious",
+        "lowLabel": "Bold",
+        "highLabel": "Anxious and shy"
+      },
+      {
+        "id": "extra",
+        "label": "Curious and active",
+        "lowLabel": "Laid-back",
+        "highLabel": "Curious and active"
+      },
+      {
+        "id": "dominant",
+        "label": "Dominant",
+        "lowLabel": "Yielding",
+        "highLabel": "Bossy"
+      },
+      {
+        "id": "impulsive",
+        "label": "Impulsive",
+        "lowLabel": "Predictable",
+        "highLabel": "Unpredictable"
+      },
+      {
+        "id": "agree",
+        "label": "Affectionate",
+        "lowLabel": "Aloof",
+        "highLabel": "Friendly and gentle"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "n1",
+      "type": "likert",
+      "prompt": "My cat is easily startled by noises or sudden movement.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "My cat is curious about everything new.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "My cat guards its favorite spots, food or toys.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i1",
+      "type": "likert",
+      "prompt": "My cat has sudden bursts of wild energy with no warning.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "My cat is affectionate with me.",
+      "dimension": "agree",
+      "reverse": false
+    },
+    {
+      "id": "n2",
+      "type": "likert",
+      "prompt": "My cat hides when strangers come to the house.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "My cat loves to explore and investigate.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "My cat chases other cats or animals away.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i2",
+      "type": "likert",
+      "prompt": "My cat does things on a whim, for no clear reason.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "My cat is friendly with visitors.",
+      "dimension": "agree",
+      "reverse": false
+    },
+    {
+      "id": "n3",
+      "type": "likert",
+      "prompt": "My cat is wary of new objects or changes in the home.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "My cat is playful, even as an adult.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "My cat pushes to the front at feeding time.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i3",
+      "type": "likert",
+      "prompt": "My cat can be calm one second and frantic the next.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My cat is gentle when it plays with me.",
+      "dimension": "agree",
+      "reverse": false
+    },
+    {
+      "id": "n4",
+      "type": "likert",
+      "prompt": "My cat gets stressed when its routine changes.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "My cat is active and always on the move.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "My cat stares down other pets.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i4",
+      "type": "likert",
+      "prompt": "My cat is hard to predict from one minute to the next.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "My cat is relaxed about being picked up or stroked.",
+      "dimension": "agree",
+      "reverse": false
+    },
+    {
+      "id": "n5",
+      "type": "likert",
+      "prompt": "My cat is shy with people it does not know.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "My cat watches everything that is going on.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "My cat insists on getting its own way.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i5",
+      "type": "likert",
+      "prompt": "My cat leaps first and thinks later.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My cat gets along with other pets in the home.",
+      "dimension": "agree",
+      "reverse": false
+    },
+    {
+      "id": "n6",
+      "type": "likert",
+      "prompt": "My cat takes a long time to settle after something scary.",
+      "dimension": "neurotic",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "My cat finds creative ways to get what it wants.",
+      "dimension": "extra",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "My cat claims the best seat in the house.",
+      "dimension": "dominant",
+      "reverse": false
+    },
+    {
+      "id": "i6",
+      "type": "likert",
+      "prompt": "My cat attacks my feet or hands for fun, without warning.",
+      "dimension": "impulsive",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "My cat enjoys sitting on a lap.",
+      "dimension": "agree",
+      "reverse": false
+    }
+  ]
+}

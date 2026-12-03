@@ -1,0 +1,289 @@
+{
+  "slug": "born-to-lead-or-follow",
+  "title": "Leader or Follower Quiz",
+  "description": "This leader or follower quiz shows whether you tend to name the problem, make the call or carry it out when a group has to act.",
+  "url": "https://ioquiz.com/tests/born-to-lead-or-follow",
+  "category": "Career & Work",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original leadership-preference statements",
+    "url": "https://en.wikipedia.org/wiki/Followership",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All thirty-six statements are original to ioquiz and describe ordinary team situations. No items from a published leadership or followership inventory are reproduced."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Follows",
+    "highLabel": "Leads",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "type": "likert",
+      "prompt": "I am usually the person who names the problem in a group.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l2",
+      "type": "likert",
+      "prompt": "I would rather make a call than wait for consensus.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l3",
+      "type": "likert",
+      "prompt": "People come to me when a decision needs to be made.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l4",
+      "type": "likert",
+      "prompt": "I am comfortable being the one who is accountable.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l5",
+      "type": "likert",
+      "prompt": "I speak first when a room is stuck.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l6",
+      "type": "likert",
+      "prompt": "I would take a bigger role even if it meant more exposure.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l7",
+      "type": "likert",
+      "prompt": "I notice when a group has no direction and step in.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l8",
+      "type": "likert",
+      "prompt": "I can run a meeting without needing a formal title.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l9",
+      "type": "likert",
+      "prompt": "I am willing to be unpopular for a decision I think is right.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l10",
+      "type": "likert",
+      "prompt": "I would rather build the thing than advise someone else on it.",
+      "dimension": "lead_pref",
+      "reverse": false
+    },
+    {
+      "id": "l11",
+      "type": "likert",
+      "prompt": "I do my best work when someone else sets the direction.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l12",
+      "type": "likert",
+      "prompt": "I avoid being the person others rely on.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l13",
+      "type": "likert",
+      "prompt": "I would rather improve an existing plan than propose a new one.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l14",
+      "type": "likert",
+      "prompt": "Being in charge makes me uncomfortable.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l15",
+      "type": "likert",
+      "prompt": "I wait for a clearer mandate before acting.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l16",
+      "type": "likert",
+      "prompt": "I prefer a well-defined task to an open-ended one.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l17",
+      "type": "likert",
+      "prompt": "I let someone else take the credit if it keeps the peace.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l18",
+      "type": "likert",
+      "prompt": "I find it easier to follow a good leader than to be one.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l19",
+      "type": "likert",
+      "prompt": "I do not volunteer for leadership roles.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "l20",
+      "type": "likert",
+      "prompt": "I would rather be a trusted deputy than the person in front.",
+      "dimension": "lead_pref",
+      "reverse": true
+    },
+    {
+      "id": "lf21",
+      "type": "likert",
+      "prompt": "I take responsibility before anyone assigns it to me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf22",
+      "type": "likert",
+      "prompt": "I wait to be asked before I take charge.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf23",
+      "type": "likert",
+      "prompt": "When a plan is failing I say so in the room.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf24",
+      "type": "likert",
+      "prompt": "I would rather have clear instructions than an open brief.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf25",
+      "type": "likert",
+      "prompt": "I am comfortable being the person who decides.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf26",
+      "type": "likert",
+      "prompt": "Being responsible for other people's work makes me uneasy.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf27",
+      "type": "likert",
+      "prompt": "I would rather run the project than advise on it.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf28",
+      "type": "likert",
+      "prompt": "I stay quiet when a decision could be unpopular.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf29",
+      "type": "likert",
+      "prompt": "I set the agenda when nobody else does.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf30",
+      "type": "likert",
+      "prompt": "I prefer to support someone else's plan than to set one.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf31",
+      "type": "likert",
+      "prompt": "I make decisions with incomplete information rather than wait.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf32",
+      "type": "likert",
+      "prompt": "I let someone else speak first in an uncertain meeting.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf33",
+      "type": "likert",
+      "prompt": "I would take a role with visible accountability over a quiet one.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf34",
+      "type": "likert",
+      "prompt": "I would turn down a promotion that meant managing people.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "lf35",
+      "type": "likert",
+      "prompt": "People ask me to settle disagreements.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "lf36",
+      "type": "likert",
+      "prompt": "I find it easier to improve a system than to lead it.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

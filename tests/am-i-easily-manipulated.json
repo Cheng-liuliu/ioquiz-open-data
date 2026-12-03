@@ -1,0 +1,794 @@
+{
+  "slug": "am-i-easily-manipulated",
+  "title": "Am I Easily Manipulated?",
+  "description": "This am I easily manipulated quiz finds which of six pressure points moves you most, from flattery and deadlines to favors and silent treatment.",
+  "url": "https://ioquiz.com/tests/am-i-easily-manipulated",
+  "category": "Personality",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original pressure-point situations",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All twenty-four situations are original to ioquiz. They are informed by published writing on influence but do not reproduce any scale."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "charm",
+        "label": "Charm"
+      },
+      {
+        "id": "rush",
+        "label": "Urgency"
+      },
+      {
+        "id": "rank",
+        "label": "Authority"
+      },
+      {
+        "id": "crowd",
+        "label": "The Crowd"
+      },
+      {
+        "id": "owe",
+        "label": "Favors and guilt"
+      },
+      {
+        "id": "warmth",
+        "label": "Hot and cold"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "em1",
+      "type": "single_choice",
+      "prompt": "A salesperson wants you to upgrade to a pricier phone plan. What is most likely to get you to say yes?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say the offer ends today",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "b",
+          "label": "They say they are certified and have done this for twenty years",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "c",
+          "label": "They have spent half an hour helping me and leaving now would feel rude",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "d",
+          "label": "They joke with me, then go quiet when I hesitate, and I want the mood back",
+          "value": 1,
+          "dimension": "warmth"
+        }
+      ]
+    },
+    {
+      "id": "em2",
+      "type": "single_choice",
+      "prompt": "Your manager asks you to give up your weekend for a deadline. What is most likely to get you to agree?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They point out that the director asked for this personally",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "b",
+          "label": "They say the rest of the team has already said yes",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "c",
+          "label": "They are warm all week, then cold and short with me when I hesitate",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "d",
+          "label": "They say nobody else could do it as well as I can",
+          "value": 1,
+          "dimension": "charm"
+        }
+      ]
+    },
+    {
+      "id": "em3",
+      "type": "single_choice",
+      "prompt": "A friend asks to borrow a few hundred dollars again. What is most likely to get you to lend it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say all their other friends have already helped",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "b",
+          "label": "They remind me of the time they drove me to the airport at 5 a.m.",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "c",
+          "label": "They tell me I am the most generous person they know",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "d",
+          "label": "They say they need it by tonight",
+          "value": 1,
+          "dimension": "rush"
+        }
+      ]
+    },
+    {
+      "id": "em4",
+      "type": "single_choice",
+      "prompt": "Your partner wants you to cancel plans with your friends. What is most likely to get you to give in?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are loving, then cold, and I would do anything to get the warmth back",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "b",
+          "label": "They say it has to be tonight or the whole thing is ruined",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "c",
+          "label": "They say their therapist thinks my friends are a bad influence",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "d",
+          "label": "They say after everything they have done for me, I should do this one thing",
+          "value": 1,
+          "dimension": "owe"
+        }
+      ]
+    },
+    {
+      "id": "em5",
+      "type": "single_choice",
+      "prompt": "A text says it is your bank and your account is locked. What is most likely to get you to click the link?",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is addressed to me by name and sounds friendly and personal",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "b",
+          "label": "It has an official logo and a case number",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "c",
+          "label": "It says thousands of customers were affected this week",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "d",
+          "label": "It says to act quickly or I might lose everything I worked for",
+          "value": 1,
+          "dimension": "warmth"
+        }
+      ]
+    },
+    {
+      "id": "em6",
+      "type": "single_choice",
+      "prompt": "A neighbor asks you to sign a petition you do not know much about. What is most likely to get you to sign?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say it closes in an hour",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "b",
+          "label": "They say everyone else on the street has signed",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "c",
+          "label": "They say they watched my house while I was away, so it is the least I could do",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "d",
+          "label": "They are charming and tell me I have always been a good neighbor",
+          "value": 1,
+          "dimension": "charm"
+        }
+      ]
+    },
+    {
+      "id": "em7",
+      "type": "single_choice",
+      "prompt": "A relative asks you to co-sign a loan. What is most likely to get you to sign?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say they raised me and sacrificed a lot, so I owe them this",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "b",
+          "label": "They are affectionate now, and I remember the silence last time I refused",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "c",
+          "label": "They say the offer ends on Friday",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "d",
+          "label": "They say the loan officer says it is a formality",
+          "value": 1,
+          "dimension": "rank"
+        }
+      ]
+    },
+    {
+      "id": "em8",
+      "type": "single_choice",
+      "prompt": "A coworker asks you to cover their shift again. What is most likely to get you to say yes?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are lovely to me today, and last time I said no they ignored me for a week",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "b",
+          "label": "They say I am the only one they would trust with it",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "c",
+          "label": "They say the supervisor already approved it",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "d",
+          "label": "They say everyone else on the team has done it for someone",
+          "value": 1,
+          "dimension": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "em9",
+      "type": "single_choice",
+      "prompt": "An ad for a supplement says it changes your life. What is most likely to get you to buy it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The person in the ad speaks to me like a friend who understands me",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "b",
+          "label": "Only three left in stock, and the price goes up tomorrow",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "c",
+          "label": "Thousands of five-star reviews",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "d",
+          "label": "A free sample arrived first, so I feel I should give it a try",
+          "value": 1,
+          "dimension": "owe"
+        }
+      ]
+    },
+    {
+      "id": "em10",
+      "type": "single_choice",
+      "prompt": "A fundraiser stops you on the street. What is most likely to get you to give?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They wear an official badge and quote impressive figures",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "b",
+          "label": "They hand me a small gift before they ask",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "c",
+          "label": "They are warm, then visibly disappointed when I hesitate",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "d",
+          "label": "They say today is the last day of the campaign",
+          "value": 1,
+          "dimension": "rush"
+        }
+      ]
+    },
+    {
+      "id": "em11",
+      "type": "single_choice",
+      "prompt": "A gym tries to lock you into a two-year membership. What is most likely to get you to sign?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say this is the most popular plan",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "b",
+          "label": "They are cheerful until I mention thinking about it, and then it turns cool",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "c",
+          "label": "The trainer is friendly and says I have real potential",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "d",
+          "label": "They show me the qualifications of their coaches",
+          "value": 1,
+          "dimension": "rank"
+        }
+      ]
+    },
+    {
+      "id": "em12",
+      "type": "single_choice",
+      "prompt": "Your group chat is planning an expensive trip you are unsure about. What is most likely to get you to say yes?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Someone paid my share last time and I feel I should repay it",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "b",
+          "label": "Someone says it would not be the same without me",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "c",
+          "label": "Someone says bookings close tonight",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "d",
+          "label": "Everyone else has already put in a deposit",
+          "value": 1,
+          "dimension": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "em13",
+      "type": "single_choice",
+      "prompt": "A recruiter wants an answer on a job offer today. What is most likely to get you to accept?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say the offer is only open until end of day",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "b",
+          "label": "They say the hiring director has personally approved it",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "c",
+          "label": "They say they went out of their way to push this through for me",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "d",
+          "label": "They have been very warm all week and I do not want to lose that",
+          "value": 1,
+          "dimension": "warmth"
+        }
+      ]
+    },
+    {
+      "id": "em14",
+      "type": "single_choice",
+      "prompt": "A friend pushes you to put money into something risky. What is most likely to get you to go ahead?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say a well-known expert backs it",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "b",
+          "label": "They say everyone in the group is already in",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "c",
+          "label": "They are close and fun when I agree, and cold when I raise doubts",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "d",
+          "label": "They say I am smart enough to see what others miss",
+          "value": 1,
+          "dimension": "charm"
+        }
+      ]
+    },
+    {
+      "id": "em15",
+      "type": "single_choice",
+      "prompt": "A stranger online asks for a small favor and gets friendly fast. What is most likely to get you to help?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say many others have already helped them",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "b",
+          "label": "They did something small for me first, so I want to return it",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "c",
+          "label": "They compliment me and say I seem like a lovely person",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "d",
+          "label": "They say they need it today or it will be too late",
+          "value": 1,
+          "dimension": "rush"
+        }
+      ]
+    },
+    {
+      "id": "em16",
+      "type": "single_choice",
+      "prompt": "A contractor asks for a large deposit up front. What is most likely to get you to pay?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are friendly until I ask for time, and then they are short with me",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "b",
+          "label": "They say prices go up next week",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "c",
+          "label": "They show me certificates and a license number",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "d",
+          "label": "They did a free quote and a lot of explaining, so I feel I should hire them",
+          "value": 1,
+          "dimension": "owe"
+        }
+      ]
+    },
+    {
+      "id": "em17",
+      "type": "single_choice",
+      "prompt": "After an argument, someone you love wants you to apologize even though you are not sure you were wrong. What is most likely to get you to do it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They tell me I am the kind of person who is big enough to apologize",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "b",
+          "label": "They say everyone they know agrees that I am being unreasonable",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "c",
+          "label": "They say a counselor would say that I am being difficult",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "d",
+          "label": "They go cold and withdraw until I do, and I cannot stand the silence",
+          "value": 1,
+          "dimension": "warmth"
+        }
+      ]
+    },
+    {
+      "id": "em18",
+      "type": "single_choice",
+      "prompt": "Someone asks for a code or a password to verify something. What is most likely to get you to give it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say the account will be shut in minutes",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "b",
+          "label": "They say everyone else has completed this step already",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "c",
+          "label": "They say they just helped me fix a problem, so this is the last step",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "d",
+          "label": "They are very polite and thank me for being so helpful",
+          "value": 1,
+          "dimension": "charm"
+        }
+      ]
+    },
+    {
+      "id": "em19",
+      "type": "single_choice",
+      "prompt": "In a meeting, the team is about to agree to a plan you think is flawed. What is most likely to get you to go along?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The leader backed my proposal last quarter and I feel I should return the favor",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "b",
+          "label": "The room is warm when I agree, and I can feel it turn cooler when I do not",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "c",
+          "label": "We have to decide before the end of the meeting",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "d",
+          "label": "The most senior person in the room is for it",
+          "value": 1,
+          "dimension": "rank"
+        }
+      ]
+    },
+    {
+      "id": "em20",
+      "type": "single_choice",
+      "prompt": "A parent asks you to change your plans for the weekend. What is most likely to get you to give in?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are warm until I say no, then silent for days",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "b",
+          "label": "They tell me I am the best child and the only one they can count on",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "c",
+          "label": "They say the doctor said it would be good for them",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "d",
+          "label": "They say the rest of the family has already agreed",
+          "value": 1,
+          "dimension": "crowd"
+        }
+      ]
+    },
+    {
+      "id": "em21",
+      "type": "single_choice",
+      "prompt": "An influencer sells a course that promises to change your life. What is most likely to get you to buy it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They talk to me as though they know me and believe in me",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "b",
+          "label": "Doors close at midnight",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "c",
+          "label": "Thousands of people have joined and posted their wins",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "d",
+          "label": "I have watched their free content for a year and feel I should support them",
+          "value": 1,
+          "dimension": "owe"
+        }
+      ]
+    },
+    {
+      "id": "em22",
+      "type": "single_choice",
+      "prompt": "A new friend wants to share secrets and move fast. What is most likely to get you to open up?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are older and more experienced and they seem to know about life",
+          "value": 1,
+          "dimension": "rank"
+        },
+        {
+          "id": "b",
+          "label": "They told me a deep secret first, so I feel I should share one back",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "c",
+          "label": "They are intense and loving, then distant, and I want the closeness back",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "d",
+          "label": "They say it is now or we will lose this connection",
+          "value": 1,
+          "dimension": "rush"
+        }
+      ]
+    },
+    {
+      "id": "em23",
+      "type": "single_choice",
+      "prompt": "Your manager gives you more responsibility without more pay. What is most likely to get you to accept?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say everyone at my level takes on extra work",
+          "value": 1,
+          "dimension": "crowd"
+        },
+        {
+          "id": "b",
+          "label": "They are warm when I agree, and distant when I raise money",
+          "value": 1,
+          "dimension": "warmth"
+        },
+        {
+          "id": "c",
+          "label": "They say they see great potential in me",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "d",
+          "label": "They say the executive team has chosen me",
+          "value": 1,
+          "dimension": "rank"
+        }
+      ]
+    },
+    {
+      "id": "em24",
+      "type": "single_choice",
+      "prompt": "Someone asks you to keep a secret or tell a small lie for them. What is most likely to get you to do it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They say they did something for me once and this is how I pay it back",
+          "value": 1,
+          "dimension": "owe"
+        },
+        {
+          "id": "b",
+          "label": "They tell me I am the only one they trust",
+          "value": 1,
+          "dimension": "charm"
+        },
+        {
+          "id": "c",
+          "label": "They say they need an answer right now",
+          "value": 1,
+          "dimension": "rush"
+        },
+        {
+          "id": "d",
+          "label": "They say everyone else does it",
+          "value": 1,
+          "dimension": "crowd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "slug": "how-rich-could-you-become",
+  "title": "How Rich Will I Be?",
+  "description": "This how rich will I be quiz turns your everyday money decisions into an estimated net worth by age 65.",
+  "url": "https://ioquiz.com/tests/how-rich-could-you-become",
+  "category": "Money",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original everyday money scenarios",
+    "url": "https://www.federalreserve.gov/econres/scfindex.htm",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All thirty-six scenarios and their options are original to ioquiz. They describe common money decisions and are not reproduced from any published financial questionnaire."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "USD"
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "type": "single_choice",
+      "prompt": "A $3,000 tax refund lands in your account. What happens next?",
+      "topic": "Windfall",
+      "options": [
+        {
+          "id": "a",
+          "label": "It pays down the highest-interest debt first",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Most of it goes into savings",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "I buy something I have wanted for a while",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It goes on a trip or a few good nights out",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "type": "single_choice",
+      "prompt": "You get a raise. Six months later, what has changed?",
+      "topic": "Raise",
+      "options": [
+        {
+          "id": "a",
+          "label": "My lifestyle absorbed most of it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "I saved about half and spent the rest",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Most of it goes into a retirement account",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "I used it to pay for a course or certification",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "type": "single_choice",
+      "prompt": "A friend says they have an investment that cannot lose. You:",
+      "topic": "Investment offer",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay out of it completely",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Ask for the documents and read them first",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Put in what I can and hope for the best",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Put in a small amount I can afford to lose",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "type": "single_choice",
+      "prompt": "You have a skill people already ask you for free. What do you do with it?",
+      "topic": "Side skill",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep helping friends when they ask",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Take paid work when it comes to me",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Set a price and take regular clients",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Turn it into a product or bring in help",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "type": "single_choice",
+      "prompt": "How do you know what you spent last month?",
+      "topic": "Monthly spending",
+      "options": [
+        {
+          "id": "a",
+          "label": "I have a rough sense, nothing written down",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "I honestly do not know",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "I track it in an app or spreadsheet",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I budget ahead and automate the transfers",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "type": "single_choice",
+      "prompt": "An opportunity takes three years to pay back. You:",
+      "topic": "Long payback",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start small and test whether the premise holds",
+          "value": 2
+        },
+        {
+          "id": "b",
+          "label": "Run the numbers properly, then commit",
+          "value": 3
+        },
+        {
+          "id": "c",
+          "label": "Think about it for a long time and do nothing",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Skip it; three years is too long",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "type": "single_choice",
+      "prompt": "A free evening appears in your week. It usually goes to:",
+      "topic": "Time allocation",
+      "options": [
+        {
+          "id": "a",
+          "label": "Scrolling or television",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Rest, which I probably needed",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A second job or paid freelance work",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Building something that could earn later",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r8",
+      "type": "single_choice",
+      "prompt": "Your credit card statement arrives. You:",
+      "topic": "Credit card",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pay the minimum and keep the rest",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Pay more than the minimum but not all of it",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Pay the full balance",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "I do not carry a credit card",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "r9",
+      "type": "single_choice",
+      "prompt": "A colleague gets promoted ahead of you. Your first move is:",
+      "topic": "Comparison",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask them what they did differently",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Start looking at other jobs",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Wait for the next round",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Decide the process was rigged",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "type": "single_choice",
+      "prompt": "You inherit a sum you did not expect. The first thing you do is:",
+      "topic": "Inheritance",
+      "options": [
+        {
+          "id": "a",
+          "label": "Put it in a low-cost index fund",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Move it to a savings account for now",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Renovate or upgrade something at home",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Replace the car or book a big trip",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "type": "single_choice",
+      "prompt": "How do you usually learn about money?",
+      "topic": "Learning",
+      "options": [
+        {
+          "id": "a",
+          "label": "Short videos and whatever the algorithm shows me",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "I do not really seek it out",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Books or a structured course, then practice",
+          "value": 3
+        },
+        {
+          "id": "d",
+          "label": "I read articles when a specific question comes up",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "type": "single_choice",
+      "prompt": "Which best describes your income right now?",
+      "topic": "Income lines",
+      "options": [
+        {
+          "id": "a",
+          "label": "One salary, and that is the whole picture",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A salary plus occasional freelance work",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A salary plus a steady side income",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Several income lines, none of them fragile alone",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "type": "single_choice",
+      "prompt": "A sale ends tonight. You:",
+      "topic": "Sales",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only buy what was already on my list",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Compare prices first, then decide",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Buy extra because it will not be this cheap again",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Buy something I did not need because of the discount",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "type": "single_choice",
+      "prompt": "What happens to subscriptions you stop using?",
+      "topic": "Subscriptions",
+      "options": [
+        {
+          "id": "a",
+          "label": "They keep renewing; I forget about them",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "I notice eventually and cancel some",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "I review them every few months",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I audit them once a year and cancel deliberately",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "type": "single_choice",
+      "prompt": "What does your five-year financial goal look like?",
+      "topic": "Goals",
+      "options": [
+        {
+          "id": "a",
+          "label": "A number, plus a monthly action attached to it",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "A number I check occasionally",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "A vague sense of being better off",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "I have not set one",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "type": "single_choice",
+      "prompt": "An investment falls 20%. You:",
+      "topic": "Loss",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep contributing on the same schedule",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Check why it fell before changing anything",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Stop adding money for now",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Sell everything to stop the bleeding",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "type": "single_choice",
+      "prompt": "Which sentence is closest to your week?",
+      "topic": "Assets",
+      "options": [
+        {
+          "id": "a",
+          "label": "Work, rest, repeat",
+          "value": 1
+        },
+        {
+          "id": "b",
+          "label": "Most free time goes to entertainment",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Work plus deliberate learning",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Work, learning, and something I own that earns",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "type": "single_choice",
+      "prompt": "An ad promises a method that will make you rich in 90 days. You:",
+      "topic": "Hype",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check who is behind it and what the evidence is",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Ignore it and move on",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "Save it to look at later",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "Sign up before the price goes up",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "type": "single_choice",
+      "prompt": "How often do you look at your net worth?",
+      "topic": "Net worth",
+      "options": [
+        {
+          "id": "a",
+          "label": "Monthly, with the same simple calculation",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Once every few years",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A few times a year",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Never; I would rather not know",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "type": "single_choice",
+      "prompt": "If you lost your job tomorrow, what would you have?",
+      "topic": "Job loss",
+      "options": [
+        {
+          "id": "a",
+          "label": "An emergency fund and a skill I could sell quickly",
+          "value": 3
+        },
+        {
+          "id": "b",
+          "label": "Six to twelve months of expenses saved",
+          "value": 2
+        },
+        {
+          "id": "c",
+          "label": "A few months of expenses saved",
+          "value": 1
+        },
+        {
+          "id": "d",
+          "label": "No real buffer",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "r21",
+      "type": "single_choice",
+      "prompt": "A small inheritance lands in your account.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Book the trip I have been putting off",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Clear a credit card",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Save half and spend half",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Invest it and forget it",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r22",
+      "type": "single_choice",
+      "prompt": "Your salary rises by five percent.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Adjust my spending up",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Spend a little more",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Keep the budget and save the difference",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Raise my automatic contribution",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r23",
+      "type": "single_choice",
+      "prompt": "A colleague starts a small business on the side.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not interested",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Think about it sometimes",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask what it cost to start",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Start something small myself",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r24",
+      "type": "single_choice",
+      "prompt": "You need a new laptop.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buy the best one available",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Buy mid-range",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Compare specs and price",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Buy refurbished and invest the rest",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r25",
+      "type": "single_choice",
+      "prompt": "You inherit a car you do not need.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep it for weekends",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Sell it and spend the cash",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Sell it and save the money",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Sell it and invest the money",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r26",
+      "type": "single_choice",
+      "prompt": "A friend asks to borrow a meaningful amount.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give what I can",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lend it and hope",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Lend only what I could lose",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Offer help that is not cash",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r27",
+      "type": "single_choice",
+      "prompt": "You have an hour free every evening.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Scroll",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watch something",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Read about my field",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Work on something that compounds",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r28",
+      "type": "single_choice",
+      "prompt": "Your rent goes up by ten percent.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Absorb it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Cut a subscription",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Renegotiate or move",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Raise my income to cover it",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r29",
+      "type": "single_choice",
+      "prompt": "A job offer comes with a 20% raise and less security.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay where I am",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ask for more details",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Negotiate a cash buffer",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take it and keep my costs flat",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r30",
+      "type": "single_choice",
+      "prompt": "A subscription you forgot about renews.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ignore it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Cancel it eventually",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Cancel it now",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Review every subscription and set reminders",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r31",
+      "type": "single_choice",
+      "prompt": "You get a bonus at work.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spend it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Spend half",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Save most of it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Pay debt and invest the rest",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r32",
+      "type": "single_choice",
+      "prompt": "The car needs repairs costing a month of savings.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Put it on a card",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Pay it and rebuild slowly",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Pay it from a buffer",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Pay it from an emergency fund built for this",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r33",
+      "type": "single_choice",
+      "prompt": "You are 30 and have no retirement account.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not something I think about",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Think about it sometimes",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Open one and contribute",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Automate a percentage of income",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r34",
+      "type": "single_choice",
+      "prompt": "A course costs two weeks of savings.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Skip it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Think about it",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Take it if it leads to a raise",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take it and plan the return",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r35",
+      "type": "single_choice",
+      "prompt": "You compare yourself to friends who earn more.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Feel behind",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ignore it",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask what they do differently",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Track my own numbers instead",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "r36",
+      "type": "single_choice",
+      "prompt": "Your monthly budget, honestly:",
+      "options": [
+        {
+          "id": "a",
+          "label": "I do not have one",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "I have a rough idea",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "I track my spending",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I set targets and review them",
+          "value": 3
+        }
+      ]
+    }
+  ]
+}

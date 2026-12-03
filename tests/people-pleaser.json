@@ -1,0 +1,314 @@
+{
+  "slug": "people-pleaser",
+  "title": "People Pleaser Test",
+  "description": "This people pleaser test measures three habits, agreeing, avoiding conflict and over-giving, and shows which one drives you most.",
+  "url": "https://ioquiz.com/tests/people-pleaser",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; a few are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "compliance",
+        "label": "Automatic agreement",
+        "lowLabel": "Holds ground",
+        "highLabel": "Agrees fast"
+      },
+      {
+        "id": "conflict_avoidance",
+        "label": "Conflict avoidance",
+        "lowLabel": "Raises it",
+        "highLabel": "Smooths over"
+      },
+      {
+        "id": "self_sacrifice",
+        "label": "Self-sacrifice",
+        "lowLabel": "Asks",
+        "highLabel": "Gives first"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "likert",
+      "prompt": "I say yes before I have decided whether I actually want to.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "p2",
+      "type": "likert",
+      "prompt": "I soften or change my opinion when someone pushes back.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "p3",
+      "type": "likert",
+      "prompt": "I can hold my position while someone disagrees with me.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "p4",
+      "type": "likert",
+      "prompt": "I turn down requests I do not want without much guilt.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "k1",
+      "type": "likert",
+      "prompt": "I would rather absorb a problem than raise it.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "k2",
+      "type": "likert",
+      "prompt": "I would rather smooth something over than have the difficult conversation.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "k3",
+      "type": "likert",
+      "prompt": "I bring things up even when I know it will be uncomfortable.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "k4",
+      "type": "likert",
+      "prompt": "I can tolerate someone being upset with me for a while.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "I put other people's needs ahead of my own without being asked.",
+      "dimension": "self_sacrifice",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "I feel responsible for how the people around me are feeling.",
+      "dimension": "self_sacrifice",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I ask for what I need even when it inconveniences someone.",
+      "dimension": "self_sacrifice",
+      "reverse": true
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I can let someone else handle their own problem.",
+      "dimension": "self_sacrifice",
+      "reverse": true
+    },
+    {
+      "id": "p5",
+      "type": "likert",
+      "prompt": "I agree in the moment and then work out how I actually feel about it.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "p6",
+      "type": "likert",
+      "prompt": "I can say 'let me think about it' instead of answering immediately.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "k5",
+      "type": "likert",
+      "prompt": "I let a comment go by rather than ask what was meant by it.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "k6",
+      "type": "likert",
+      "prompt": "I would rather have the argument than leave something unresolved.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "I notice what everyone else needs before I notice what I need.",
+      "dimension": "self_sacrifice",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "I can let someone be uncomfortable without stepping in to fix it.",
+      "dimension": "self_sacrifice",
+      "reverse": true
+    },
+    {
+      "id": "ipip_people-pleaser_1",
+      "type": "likert",
+      "prompt": "I go along with plans I dislike so nobody is disappointed.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "ipip_people-pleaser_2",
+      "type": "likert",
+      "prompt": "I say so when I disagree with the group.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "ipip_people-pleaser_3",
+      "type": "likert",
+      "prompt": "I put off a conversation when I expect it to be awkward.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "ipip_people-pleaser_4",
+      "type": "likert",
+      "prompt": "I speak up as soon as something bothers me.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "ipip_people-pleaser_5",
+      "type": "likert",
+      "prompt": "I love to help others.",
+      "dimension": "self_sacrifice",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:2"
+      }
+    },
+    {
+      "id": "ipip_people-pleaser_6",
+      "type": "likert",
+      "prompt": "I take no time for others.",
+      "dimension": "self_sacrifice",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A3:m2"
+      }
+    },
+    {
+      "id": "pp25",
+      "type": "likert",
+      "prompt": "I change my answer when someone sounds certain.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "pp26",
+      "type": "likert",
+      "prompt": "I keep my view even when the room disagrees.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "pp27",
+      "type": "likert",
+      "prompt": "I agree to plans I am not sure about.",
+      "dimension": "compliance",
+      "reverse": false
+    },
+    {
+      "id": "pp28",
+      "type": "likert",
+      "prompt": "I say no without offering an explanation.",
+      "dimension": "compliance",
+      "reverse": true
+    },
+    {
+      "id": "pp29",
+      "type": "likert",
+      "prompt": "I let a pointed comment pass rather than ask about it.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "pp30",
+      "type": "likert",
+      "prompt": "I would rather clear the air than let it sit.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "pp31",
+      "type": "likert",
+      "prompt": "I apologize even when I am not sure I did anything.",
+      "dimension": "conflict_avoidance",
+      "reverse": false
+    },
+    {
+      "id": "pp32",
+      "type": "likert",
+      "prompt": "I can let someone be unhappy with me.",
+      "dimension": "conflict_avoidance",
+      "reverse": true
+    },
+    {
+      "id": "pp33",
+      "type": "likert",
+      "prompt": "I take the inconvenient option so someone else does not have to.",
+      "dimension": "self_sacrifice",
+      "reverse": false
+    },
+    {
+      "id": "pp34",
+      "type": "likert",
+      "prompt": "I let other people solve their own problems.",
+      "dimension": "self_sacrifice",
+      "reverse": true
+    },
+    {
+      "id": "pp35",
+      "type": "likert",
+      "prompt": "I put aside what I was doing the moment someone looks like they need a hand.",
+      "dimension": "self_sacrifice",
+      "reverse": false
+    },
+    {
+      "id": "pp36",
+      "type": "likert",
+      "prompt": "I put my own needs first without feeling guilty.",
+      "dimension": "self_sacrifice",
+      "reverse": true
+    }
+  ]
+}

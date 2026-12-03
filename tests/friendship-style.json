@@ -1,0 +1,305 @@
+{
+  "slug": "friendship-style",
+  "title": "What Kind of Friend Are You?",
+  "description": "This what kind of friend are you quiz measures how reliable, open and energetic you are as a friend, and which one is your weak spot.",
+  "url": "https://ioquiz.com/tests/friendship-style",
+  "category": "Love & Relationships",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original friendship items",
+    "license": "Site original content",
+    "note": "All thirty-six statements are original to this site."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "reliability",
+        "label": "Reliability",
+        "lowLabel": "Unpredictable",
+        "highLabel": "Count on it"
+      },
+      {
+        "id": "openness",
+        "label": "Openness",
+        "lowLabel": "Compartmentalized",
+        "highLabel": "Lets you in"
+      },
+      {
+        "id": "energy",
+        "label": "Energy",
+        "lowLabel": "Waits to be asked",
+        "highLabel": "Starts things"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "If I say I will be somewhere, I am there.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "I remember the things my friends have told me matter to them.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "I cancel plans more often than I intend to.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I go quiet for months and reappear without explaining.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "o1",
+      "type": "likert",
+      "prompt": "I tell my close friends things I have not told most people.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "o2",
+      "type": "likert",
+      "prompt": "I let people see me when I am not doing well.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "o3",
+      "type": "likert",
+      "prompt": "I keep my real problems to myself.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "o4",
+      "type": "likert",
+      "prompt": "There is a version of me that even close friends do not see.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "n1",
+      "type": "likert",
+      "prompt": "I am usually the one suggesting something to do.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "n2",
+      "type": "likert",
+      "prompt": "I bring the mood up when a group goes flat.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "n3",
+      "type": "likert",
+      "prompt": "I wait for other people to organize things.",
+      "dimension": "energy",
+      "reverse": true
+    },
+    {
+      "id": "n4",
+      "type": "likert",
+      "prompt": "I rarely make contact with friends first.",
+      "dimension": "energy",
+      "reverse": true
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "I tell people when I cannot do something rather than going quiet.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "I forget to reply for days at a time.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "o5",
+      "type": "likert",
+      "prompt": "I say when something a friend did bothered me.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "o6",
+      "type": "likert",
+      "prompt": "I would rather keep a friendship smooth than raise a problem.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "n5",
+      "type": "likert",
+      "prompt": "I check in on friends without needing a reason to.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "n6",
+      "type": "likert",
+      "prompt": "I wait to be invited rather than inviting people myself.",
+      "dimension": "energy",
+      "reverse": true
+    },
+    {
+      "id": "ipip_friendship-style_1",
+      "type": "likert",
+      "prompt": "I pay friends back without being reminded.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "ipip_friendship-style_2",
+      "type": "likert",
+      "prompt": "I make promises to friends that I do not keep.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "ipip_friendship-style_3",
+      "type": "likert",
+      "prompt": "I tell friends how I feel without being asked.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "ipip_friendship-style_4",
+      "type": "likert",
+      "prompt": "I change the subject when a friend asks how I really am.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "ipip_friendship-style_5",
+      "type": "likert",
+      "prompt": "I keep a plan going until it is in the calendar.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "ipip_friendship-style_6",
+      "type": "likert",
+      "prompt": "I leave it to my friends to keep the group in touch.",
+      "dimension": "energy",
+      "reverse": true
+    },
+    {
+      "id": "fr25",
+      "type": "likert",
+      "prompt": "I do what I said I would do even when no one checks.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "fr26",
+      "type": "likert",
+      "prompt": "I let messages sit until replying feels awkward.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "fr27",
+      "type": "likert",
+      "prompt": "I tell a friend early when I cannot make it.",
+      "dimension": "reliability",
+      "reverse": false
+    },
+    {
+      "id": "fr28",
+      "type": "likert",
+      "prompt": "I disappear for a while and hope no one minds.",
+      "dimension": "reliability",
+      "reverse": true
+    },
+    {
+      "id": "fr29",
+      "type": "likert",
+      "prompt": "I can tell a friend that I am struggling.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "fr30",
+      "type": "likert",
+      "prompt": "I present the version of me that is doing fine.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "fr31",
+      "type": "likert",
+      "prompt": "I ask for help before I am desperate.",
+      "dimension": "openness",
+      "reverse": false
+    },
+    {
+      "id": "fr32",
+      "type": "likert",
+      "prompt": "I would rather handle something alone than ask.",
+      "dimension": "openness",
+      "reverse": true
+    },
+    {
+      "id": "fr33",
+      "type": "likert",
+      "prompt": "I am the friend who makes the plan actually happen.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "fr34",
+      "type": "likert",
+      "prompt": "I wait for someone else to suggest something.",
+      "dimension": "energy",
+      "reverse": true
+    },
+    {
+      "id": "fr35",
+      "type": "likert",
+      "prompt": "I start conversations with friends for no reason.",
+      "dimension": "energy",
+      "reverse": false
+    },
+    {
+      "id": "fr36",
+      "type": "likert",
+      "prompt": "I only reply when someone contacts me first.",
+      "dimension": "energy",
+      "reverse": true
+    }
+  ]
+}

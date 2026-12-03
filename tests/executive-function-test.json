@@ -1,0 +1,324 @@
+{
+  "slug": "executive-function-test",
+  "title": "Executive Function Test",
+  "description": "This executive function test rates how well you plan, start, remember, adapt and stay steady, and shows which skill is weakest.",
+  "url": "https://ioquiz.com/tests/executive-function-test",
+  "category": "Mental Health",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on the BRIEF-A, EFI and BDEFS domains",
+    "license": "Items are original ioquiz text",
+    "note": "The six domains follow published executive function rating scales. All items are original, written by ioquiz, and none is copied from the BRIEF-A, EFI, ADEXI or other published instruments."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Always"
+    ],
+    "scaleHint": "How often has this been true for you in the past month?",
+    "dimensions": [
+      {
+        "id": "planning",
+        "label": "Planning and organization",
+        "lowLabel": "Well organized",
+        "highLabel": "Often disorganized"
+      },
+      {
+        "id": "initiation",
+        "label": "Starting tasks",
+        "lowLabel": "Gets going easily",
+        "highLabel": "Hard to start"
+      },
+      {
+        "id": "impulse",
+        "label": "Impulse control",
+        "lowLabel": "Pauses first",
+        "highLabel": "Acts first"
+      },
+      {
+        "id": "memory",
+        "label": "Working memory",
+        "lowLabel": "Holds it in mind",
+        "highLabel": "Loses the thread"
+      },
+      {
+        "id": "flexibility",
+        "label": "Flexibility",
+        "lowLabel": "Adapts easily",
+        "highLabel": "Gets stuck"
+      },
+      {
+        "id": "emotion",
+        "label": "Emotional control",
+        "lowLabel": "Steady",
+        "highLabel": "Easily overwhelmed"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "pl1",
+      "type": "likert",
+      "prompt": "I underestimate how long a task will take and run out of time.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in1",
+      "type": "likert",
+      "prompt": "I put off starting tasks I know I need to do.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im1",
+      "type": "likert",
+      "prompt": "I say or do things without thinking and regret them afterwards.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm1",
+      "type": "likert",
+      "prompt": "I forget what I was about to say or do in the middle of a task.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl1",
+      "type": "likert",
+      "prompt": "I get stuck on one way of doing things even when it is not working.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em1",
+      "type": "likert",
+      "prompt": "Small setbacks upset me out of proportion.",
+      "dimension": "emotion",
+      "reverse": false
+    },
+    {
+      "id": "pl2",
+      "type": "likert",
+      "prompt": "I struggle to break a big project into clear steps.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in2",
+      "type": "likert",
+      "prompt": "I need a deadline or pressure before I can get going.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im2",
+      "type": "likert",
+      "prompt": "I interrupt people in conversation before they have finished.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm2",
+      "type": "likert",
+      "prompt": "I lose track of instructions when someone gives me several at once.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl2",
+      "type": "likert",
+      "prompt": "A sudden change of plan throws me off for a long time.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em2",
+      "type": "likert",
+      "prompt": "I snap at people when I am stressed or frustrated.",
+      "dimension": "emotion",
+      "reverse": false
+    },
+    {
+      "id": "pl3",
+      "type": "likert",
+      "prompt": "My desk, bag or home gets so messy that I cannot find things.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in3",
+      "type": "likert",
+      "prompt": "I sit down to work and end up doing something else instead.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im3",
+      "type": "likert",
+      "prompt": "I make impulse purchases I did not plan.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm3",
+      "type": "likert",
+      "prompt": "I walk into a room and forget why I went there.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl3",
+      "type": "likert",
+      "prompt": "I have trouble switching from one task to another.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em3",
+      "type": "likert",
+      "prompt": "My mood takes a long time to settle after something goes wrong.",
+      "dimension": "emotion",
+      "reverse": false
+    },
+    {
+      "id": "pl4",
+      "type": "likert",
+      "prompt": "I miss deadlines even when I knew about them far ahead.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in4",
+      "type": "likert",
+      "prompt": "I find it hard to begin tasks that do not interest me.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im4",
+      "type": "likert",
+      "prompt": "I give in to distractions, like my phone, when I am trying to focus.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm4",
+      "type": "likert",
+      "prompt": "I forget appointments or promises unless I write them down.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl4",
+      "type": "likert",
+      "prompt": "I find it hard to see a problem from a different angle.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em4",
+      "type": "likert",
+      "prompt": "I get overwhelmed and shut down when a task becomes frustrating.",
+      "dimension": "emotion",
+      "reverse": false
+    },
+    {
+      "id": "pl5",
+      "type": "likert",
+      "prompt": "I do not know what to do first when I have several tasks.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in5",
+      "type": "likert",
+      "prompt": "I wait for a push from someone else before I begin things.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im5",
+      "type": "likert",
+      "prompt": "I find it hard to wait my turn or wait for results.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm5",
+      "type": "likert",
+      "prompt": "I lose my place when I am doing a task with many steps.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl5",
+      "type": "likert",
+      "prompt": "I keep repeating an approach after it has failed.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em5",
+      "type": "likert",
+      "prompt": "I cannot calm myself down quickly when I am upset.",
+      "dimension": "emotion",
+      "reverse": false
+    },
+    {
+      "id": "pl6",
+      "type": "likert",
+      "prompt": "My plans fall apart because I did not think through the details.",
+      "dimension": "planning",
+      "reverse": false
+    },
+    {
+      "id": "in6",
+      "type": "likert",
+      "prompt": "I stare at a task for a long time before I take the first step.",
+      "dimension": "initiation",
+      "reverse": false
+    },
+    {
+      "id": "im6",
+      "type": "likert",
+      "prompt": "I jump into a task before I have read the instructions.",
+      "dimension": "impulse",
+      "reverse": false
+    },
+    {
+      "id": "wm6",
+      "type": "likert",
+      "prompt": "I cannot hold a phone number or a short list in mind long enough to use it.",
+      "dimension": "memory",
+      "reverse": false
+    },
+    {
+      "id": "fl6",
+      "type": "likert",
+      "prompt": "I get flustered when the rules or routine change without warning.",
+      "dimension": "flexibility",
+      "reverse": false
+    },
+    {
+      "id": "em6",
+      "type": "likert",
+      "prompt": "My emotions get in the way of finishing what I started.",
+      "dimension": "emotion",
+      "reverse": false
+    }
+  ]
+}

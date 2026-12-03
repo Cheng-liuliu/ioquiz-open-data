@@ -1,0 +1,1105 @@
+{
+  "slug": "financial-literacy-quiz",
+  "title": "Financial Literacy Quiz",
+  "description": "This financial literacy quiz tests what you know about interest, inflation, credit, taxes and investing, with every answer explained.",
+  "url": "https://ioquiz.com/tests/financial-literacy-quiz",
+  "category": "Money",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule plus the most likely wrong turn. No questions are reproduced from published surveys."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "Your job offer says $50,000 a year. What is your take-home pay usually called?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gross pay",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Net pay",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Base rate",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Adjusted income",
+          "value": 0
+        }
+      ],
+      "explanation": "Net pay is what lands in your account after federal and state income tax, Social Security, Medicare and deductions such as health insurance or 401(k) contributions. The $50,000 figure is gross pay, which is the most common mix-up when people budget from an offer letter."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "When you buy a share of a company's stock, what do you get?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "A loan you made to the company",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A guaranteed yearly payment",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Insurance against the company failing",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A small piece of ownership in the company",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "A share of stock is a unit of ownership. If the company grows, the share can rise in value, and if it fails, the share can become worthless. A loan to a company with scheduled interest is a bond, which is the usual confusion."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "You deposit $1,000 at 5% interest per year, compounded once a year, and leave it alone. How much is there after 2 years?",
+      "topic": "Interest and inflation",
+      "options": [
+        {
+          "id": "a",
+          "label": "$1,102.50",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "$1,100.00",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "$1,050.00",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "$1,105.00",
+          "value": 0
+        }
+      ],
+      "explanation": "Year one earns $50, giving $1,050. Year two earns 5% of $1,050, which is $52.50, giving $1,102.50. Answering $1,100 means treating it as simple interest and forgetting that the second year earns interest on the first year's interest."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Your savings account pays 1% a year while prices rise 3% a year. After one year, your money buys…",
+      "topic": "Interest and inflation",
+      "options": [
+        {
+          "id": "a",
+          "label": "more than it does today",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "exactly the same as today",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "less than it does today",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "more, as long as you add to it",
+          "value": 0
+        }
+      ],
+      "explanation": "The balance grows 1% but prices grow 3%, so the real value of the money falls by roughly 2%. This is why a savings account that pays less than inflation loses purchasing power even though the number on the statement goes up."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Which is generally less risky over time?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Shares of one well-known company",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Shares of the company you work for",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A broad index fund holding hundreds of companies",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Two or three stocks from the same industry",
+          "value": 0
+        }
+      ],
+      "explanation": "Spreading money across many companies means one bad result has a small effect on the whole. A single company, even a famous one, can fall sharply or fail. Owning your employer's stock doubles the risk, because your job and your savings depend on the same company."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "If you pay only the minimum on a credit card balance each month, what usually happens?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "It takes years to pay off and costs much more in interest",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The interest rate is frozen until you pay it off",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The balance is cleared within twelve months",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The card issuer waives interest after six months",
+          "value": 0
+        }
+      ],
+      "explanation": "Minimum payments are set low, so most of each payment goes to interest and the balance shrinks slowly. Credit card statements are required to show how long paying only the minimum would take and how much it would cost in total, which is often far more than the original purchase."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Which factor carries the most weight in a FICO credit score?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "How much money you earn",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "How many bank accounts you have",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Your age and where you live",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Paying your bills on time",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Payment history is the largest component of a FICO score, followed by the amounts you owe relative to your credit limits. FICO states that its scores do not consider your salary, your age or where you live, so earning more does not raise your score by itself."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Up to how much does FDIC insurance protect a depositor at an insured bank, per ownership category?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "$100,000",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "$250,000",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "$500,000",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Unlimited, for any amount",
+          "value": 0
+        }
+      ],
+      "explanation": "The standard FDIC insurance amount is $250,000 per depositor, per insured bank, for each account ownership category. The limit was $100,000 until 2008, which is why that older figure still circulates."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "When interest rates rise, what typically happens to the price of existing bonds?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Their prices rise",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Their prices stay exactly the same",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "They are automatically repaid early",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Their prices fall",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Older bonds pay the lower rate they were issued at. When new bonds offer more, nobody pays full price for the old ones, so their market prices drop. This inverse relationship catches people out because bonds are often thought of as completely safe."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "Using the rule of 72, roughly how long does money take to double at 6% a year?",
+      "topic": "Interest and inflation",
+      "options": [
+        {
+          "id": "a",
+          "label": "About 12 years",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "About 6 years",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "About 18 years",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "About 72 months",
+          "value": 0
+        }
+      ],
+      "explanation": "The rule of 72 divides 72 by the annual rate: 72 divided by 6 is 12 years. It is an approximation that works well for ordinary rates. Answering 6 years confuses the rate with the time, a common slip when doing it in your head."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "Compared with a 30-year mortgage for the same amount and rate, a 15-year mortgage usually has…",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "lower monthly payments and less total interest",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "higher monthly payments but much less total interest",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "the same total interest, paid faster",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "lower monthly payments but more total interest",
+          "value": 0
+        }
+      ],
+      "explanation": "Squeezing the same loan into half the time raises each payment, but you borrow the money for far fewer years, so total interest drops substantially. In practice 15-year loans also tend to carry slightly lower rates, which widens the gap further."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "Your employer matches 401(k) contributions up to 4% of your pay, and you contribute 2%. What are you doing?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Getting the full match, since any amount qualifies",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Avoiding taxes on the other 2%",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Leaving part of the match, which is extra pay, unclaimed",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Losing nothing, since matches are taxed away",
+          "value": 0
+        }
+      ],
+      "explanation": "A match only applies to what you put in, up to the stated limit. Contributing 2% when the match goes to 4% leaves the other 2% of matching money on the table, which is effectively a pay cut you chose. Vesting rules may apply, but the unclaimed match is never paid."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "What is the main tax difference of a Roth IRA compared with a traditional IRA?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "You pay tax now, and qualified withdrawals later are tax-free",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "You never pay any tax on the money at all",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Contributions are deductible, and withdrawals are taxed",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "It has no rules about when you can withdraw",
+          "value": 0
+        }
+      ],
+      "explanation": "Roth contributions are made with money that has already been taxed, and qualified withdrawals in retirement, including the growth, are tax-free. A traditional IRA is the reverse: contributions may be deductible now, and withdrawals are taxed later. Both have withdrawal rules."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "Two funds hold identical investments. One charges 1% a year in fees and the other 0.1%. Over 30 years, what is most likely?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "They end with about the same amount",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The higher-fee fund ends with more",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Fees only matter for very large accounts",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The low-fee fund ends with noticeably more money",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Fees come out every year whether returns are good or bad, and the money lost to fees also stops compounding. Over decades a difference of less than one percentage point can add up to a large share of the final balance, regardless of account size."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "When you buy a bond, what are you doing?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buying ownership in the issuer",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Lending money to the issuer in exchange for interest",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Opening an insured savings account",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Paying a fee to guarantee a loan",
+          "value": 0
+        }
+      ],
+      "explanation": "A bond is a loan: you give the government or company money, and it promises to pay interest and return the principal on a set date. Bonds are not FDIC insured, and unlike stocks they do not make you an owner of the issuer."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Where can you get free credit reports from Equifax, Experian and TransUnion?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only by paying each bureau directly",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "From the IRS once a year",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "AnnualCreditReport.com",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Only through your bank's mobile app",
+          "value": 0
+        }
+      ],
+      "explanation": "AnnualCreditReport.com is the site authorized by federal law for free reports from the three nationwide credit bureaus, and the bureaus now let you check each report weekly for free. Look-alike sites that ask for a card number are not the official source."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "A two-week payday loan charges $15 for every $100 borrowed. Roughly what annual percentage rate is that?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "15%",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "About 30%",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "About 100%",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Almost 400%",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Fifteen dollars per hundred for two weeks repeats about 26 times a year, which works out to an APR of almost 400%. Answering 15% treats a two-week fee as a yearly rate, which is exactly the confusion that makes these loans look cheaper than they are."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "A raise pushes part of your income into a higher federal tax bracket. What happens?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only the income above the threshold is taxed at the higher rate",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "All of your income is taxed at the higher rate",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Your take-home pay will go down",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "You stop paying tax at the lower rates",
+          "value": 0
+        }
+      ],
+      "explanation": "US federal income tax brackets are marginal: each rate applies only to the slice of income inside that bracket. A raise that crosses a threshold is taxed at the higher rate only on the part above it, so a raise in regular pay does not reduce your take-home pay through brackets."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Historically, over long periods in the US, which of these has delivered the highest average returns?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Savings accounts",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Short-term government bills",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Stocks",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Cash kept at home",
+          "value": 0
+        }
+      ],
+      "explanation": "Over long periods US stocks have averaged higher returns than bonds, cash or savings accounts, which is the reward for taking on their much larger ups and downs. Higher average returns do not mean every year is positive, which is why time horizon matters."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "You have $2,000 in savings earning 4% and a $2,000 credit card balance at 22% APR. Financially, what is usually best?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the savings, since it is earning interest",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Pay down the card, keeping a small emergency cushion",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Make only minimum payments to protect savings",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Move the savings into a higher-risk investment",
+          "value": 0
+        }
+      ],
+      "explanation": "Every dollar that pays down a 22% balance saves 22% a year, far more than the 4% the savings earn. Keeping some cash for emergencies still matters, so that a surprise bill does not go straight back on the card at the same high rate."
+    },
+    {
+      "id": "f21",
+      "type": "single_choice",
+      "prompt": "What does diversification mean?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Putting all your money in one strong company",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Keeping all your savings in cash",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Moving money between banks",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Spreading money across different investments",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Diversification spreads exposure across assets so that one company's failure does not decide the outcome. Putting everything into one strong company is concentration, the exact opposite; keeping it all in cash avoids market swings but leaves you exposed to inflation."
+    },
+    {
+      "id": "f22",
+      "type": "single_choice",
+      "prompt": "What is an emergency fund for?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saving for a vacation",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Covering unexpected costs without borrowing",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Maximizing investment returns",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Paying regular bills",
+          "value": 0
+        }
+      ],
+      "explanation": "An emergency fund covers unexpected costs such as a repair or a medical bill without forcing you onto high-interest credit. A vacation is a planned goal, chasing maximum returns is an investment objective, and regular bills belong in the monthly budget instead."
+    },
+    {
+      "id": "f23",
+      "type": "single_choice",
+      "prompt": "What does inflation measure?",
+      "topic": "Interest and inflation",
+      "options": [
+        {
+          "id": "a",
+          "label": "The value of the stock market",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The rate of unemployment",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The general rise in prices over time",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The interest rate on savings",
+          "value": 0
+        }
+      ],
+      "explanation": "Inflation measures the general rise in prices over time, which is the same as a fall in what money can buy. Share prices, unemployment and savings rates are separate indicators, and any of them can move in a different direction from prices."
+    },
+    {
+      "id": "f24",
+      "type": "single_choice",
+      "prompt": "Besides the interest rate, what does APR include?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only the lender's profit",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Income tax",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The effect of compounding",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Certain fees, such as origination fees",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "APR adds certain fees, such as origination or closing fees, to the interest rate and spreads them over a year, so two loans can be compared on one number. It does not include compounding; that is what APY shows. Income tax is not part of it, and a lender's profit is not a separate APR component."
+    },
+    {
+      "id": "f25",
+      "type": "single_choice",
+      "prompt": "What is a deductible on an insurance policy?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "A monthly fee for the policy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The maximum the insurer will pay",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A discount for paying yearly",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The amount you pay before insurance covers the rest",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "A deductible is what you pay out of pocket on a claim before the insurer covers the rest. The monthly fee is the premium, the most the insurer will pay is the policy limit, and a yearly-payment discount is a separate pricing detail."
+    },
+    {
+      "id": "f26",
+      "type": "single_choice",
+      "prompt": "What is a stock index?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "A measure of the value of a group of stocks",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "A single company's share price",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A type of government bond",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A bank account with a fixed rate",
+          "value": 0
+        }
+      ],
+      "explanation": "A stock index tracks the combined value of a defined basket of shares, such as the S&P 500, so you can judge a whole market at once. One company's share price is a single stock, while a bond and a fixed-rate account are different instruments."
+    },
+    {
+      "id": "f27",
+      "type": "single_choice",
+      "prompt": "What does liquidity mean?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "How quickly an asset can be sold at a fair price",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "How much interest an asset pays",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "How risky an asset is",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "How long you must hold an asset",
+          "value": 0
+        }
+      ],
+      "explanation": "Liquidity is how quickly an asset can be turned into cash at a fair price; cash is highly liquid and property is not. The interest an asset pays, its risk, and any minimum holding period are separate properties that are often mistaken for liquidity."
+    },
+    {
+      "id": "f28",
+      "type": "single_choice",
+      "prompt": "What is compound interest?",
+      "topic": "Interest and inflation",
+      "options": [
+        {
+          "id": "a",
+          "label": "A fixed fee on a loan",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Interest that never changes",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Interest earned on interest already earned",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Interest charged only once",
+          "value": 0
+        }
+      ],
+      "explanation": "Compound interest pays interest on interest already credited, so the balance grows faster the longer it runs. A fixed loan fee, interest that never changes and a one-off charge all describe flat or simple costs, none of which build on themselves."
+    },
+    {
+      "id": "f29",
+      "type": "single_choice",
+      "prompt": "What is a budget for?",
+      "topic": "Everyday money",
+      "options": [
+        {
+          "id": "a",
+          "label": "Avoiding all spending",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Planning income and spending before the month starts",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Tracking your credit score",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Choosing investments",
+          "value": 0
+        }
+      ],
+      "explanation": "A budget assigns expected income to expected spending before the month begins, so trade-offs are visible in advance. It is not a ban on spending, tracking a credit score is monitoring rather than planning, and picking investments is a separate decision."
+    },
+    {
+      "id": "f30",
+      "type": "single_choice",
+      "prompt": "Which of these does a credit score NOT directly measure?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "How much credit you use",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The length of your credit history",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Your income",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Your payment history",
+          "value": 0
+        }
+      ],
+      "explanation": "Credit scoring models use payment history, credit utilization and length of history; income is not part of the calculation. Lenders do check income separately when they assess affordability, which is why it feels as though the score should contain it."
+    },
+    {
+      "id": "f31",
+      "type": "single_choice",
+      "prompt": "What is an ETF?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "A tax-free account",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A loan backed by shares",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A fund that trades on an exchange like a stock",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "A type of savings bond",
+          "value": 0
+        }
+      ],
+      "explanation": "An ETF is a fund holding a basket of assets that trades on an exchange during the day at a changing price, much like a share. It is neither a tax-free wrapper nor a loan backed by shares, and a savings bond is a debt instrument."
+    },
+    {
+      "id": "f32",
+      "type": "single_choice",
+      "prompt": "What mainly separates saving from investing?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saving protects money; investing accepts risk for growth",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Saving is for banks; investing is for shares only",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Investing always beats saving",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Saving earns more over decades",
+          "value": 0
+        }
+      ],
+      "explanation": "Saving keeps money stable and accessible; investing accepts the possibility of loss in exchange for long-term growth. Investing does not always beat saving over short periods, and the claim that saving earns more across decades reverses the usual pattern."
+    },
+    {
+      "id": "f33",
+      "type": "single_choice",
+      "prompt": "What is a 401(k)?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "A credit card rewards program",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "An employer-sponsored retirement account",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "A government benefit",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "A type of mortgage",
+          "value": 0
+        }
+      ],
+      "explanation": "A 401(k) is a US employer-sponsored retirement account with tax advantages, often paired with an employer match. It has nothing to do with card rewards or mortgages, and it is funded by your own contributions rather than being a government benefit."
+    },
+    {
+      "id": "f34",
+      "type": "single_choice",
+      "prompt": "On a loan, what is the principal?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "The lender's fee",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The amount borrowed before interest",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The total interest paid",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The monthly payment",
+          "value": 0
+        }
+      ],
+      "explanation": "The principal is the original sum borrowed, before any interest is added. The lender's fee is a separate charge, total interest is the cost of borrowing over time, and the monthly payment mixes principal and interest together."
+    },
+    {
+      "id": "f35",
+      "type": "single_choice",
+      "prompt": "What happens when you carry a credit card balance?",
+      "topic": "Credit and borrowing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Interest accrues until you pay it off",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The balance is frozen",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The card is canceled",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Nothing until the year ends",
+          "value": 0
+        }
+      ],
+      "explanation": "Carrying a balance means interest accrues on the unpaid amount until it is cleared, usually from the statement date. The balance is not frozen, the card is not canceled automatically, and interest begins long before the year ends."
+    },
+    {
+      "id": "f36",
+      "type": "single_choice",
+      "prompt": "What is a mutual fund?",
+      "topic": "Investing and retirement",
+      "options": [
+        {
+          "id": "a",
+          "label": "A single share of a company",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A government savings program",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "A type of insurance",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Money from many investors pooled and managed together",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "A mutual fund pools money from many investors into one professionally managed portfolio, so each holder owns a slice of the whole. A single company share is one security, while a government savings program and an insurance policy are different products."
+    }
+  ]
+}

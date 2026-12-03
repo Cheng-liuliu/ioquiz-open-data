@@ -1,0 +1,415 @@
+{
+  "slug": "love-language",
+  "title": "Love Language Test",
+  "description": "This love language quiz ranks the five ways you feel cared for: words, quality time, gifts, acts of service and touch.",
+  "url": "https://ioquiz.com/tests/love-language",
+  "category": "Love & Relationships",
+  "itemCount": 50,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Five-love-languages construct (Chapman)",
+    "license": "Original items only; no licensed scale items",
+    "note": "All items are original behavioral statements written for this site. This is not the validated or licensed 5 Love Languages instrument and contains none of its items; the construct is used only as a loose organizing frame."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "words",
+        "label": "Words of affirmation",
+        "lowLabel": "Actions over words",
+        "highLabel": "Says it out loud"
+      },
+      {
+        "id": "time",
+        "label": "Quality time",
+        "lowLabel": "Parallel is fine",
+        "highLabel": "Undivided"
+      },
+      {
+        "id": "gifts",
+        "label": "Gifts",
+        "lowLabel": "Doesn't register",
+        "highLabel": "Notices everything"
+      },
+      {
+        "id": "service",
+        "label": "Acts of service",
+        "lowLabel": "Prefers words",
+        "highLabel": "Show me"
+      },
+      {
+        "id": "touch",
+        "label": "Physical touch",
+        "lowLabel": "Keeps distance",
+        "highLabel": "Needs contact"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "w1",
+      "type": "likert",
+      "prompt": "A specific, sincere compliment stays with me for days.",
+      "dimension": "words",
+      "reverse": false
+    },
+    {
+      "id": "w2",
+      "type": "likert",
+      "prompt": "Hearing that I did well matters more to me than a reward for it.",
+      "dimension": "words",
+      "reverse": false
+    },
+    {
+      "id": "w3",
+      "type": "likert",
+      "prompt": "Compliments do not really land with me.",
+      "dimension": "words",
+      "reverse": true
+    },
+    {
+      "id": "w4",
+      "type": "likert",
+      "prompt": "I would rather be shown appreciation than told.",
+      "dimension": "words",
+      "reverse": true
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "Undivided attention is the clearest sign that someone cares.",
+      "dimension": "time",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "I would rather have an hour of real conversation than a gift.",
+      "dimension": "time",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I am fine with someone being on their phone while we talk.",
+      "dimension": "time",
+      "reverse": true
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I do not mind going weeks without a proper conversation.",
+      "dimension": "time",
+      "reverse": true
+    },
+    {
+      "id": "g1",
+      "type": "likert",
+      "prompt": "A small, well-chosen object means a lot to me.",
+      "dimension": "gifts",
+      "reverse": false
+    },
+    {
+      "id": "g2",
+      "type": "likert",
+      "prompt": "I remember what people gave me, and when.",
+      "dimension": "gifts",
+      "reverse": false
+    },
+    {
+      "id": "g3",
+      "type": "likert",
+      "prompt": "I genuinely do not care about receiving things.",
+      "dimension": "gifts",
+      "reverse": true
+    },
+    {
+      "id": "g4",
+      "type": "likert",
+      "prompt": "Receiving a gift usually feels like an obligation.",
+      "dimension": "gifts",
+      "reverse": true
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "Someone doing a task I was dreading is the best kind of care.",
+      "dimension": "service",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I remember the practical things people do for me.",
+      "dimension": "service",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "Actions do not mean much to me unless they come with words.",
+      "dimension": "service",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I do not really register when someone helps me out.",
+      "dimension": "service",
+      "reverse": true
+    },
+    {
+      "id": "h1",
+      "type": "likert",
+      "prompt": "Physical closeness settles me faster than conversation does.",
+      "dimension": "touch",
+      "reverse": false
+    },
+    {
+      "id": "h2",
+      "type": "likert",
+      "prompt": "A hand on the shoulder lands as reassurance.",
+      "dimension": "touch",
+      "reverse": false
+    },
+    {
+      "id": "h3",
+      "type": "likert",
+      "prompt": "I keep a lot of physical distance, even with people I am close to.",
+      "dimension": "touch",
+      "reverse": true
+    },
+    {
+      "id": "h4",
+      "type": "likert",
+      "prompt": "Physical affection is not something I miss when it is absent.",
+      "dimension": "touch",
+      "reverse": true
+    },
+    {
+      "id": "w5",
+      "type": "likert",
+      "prompt": "A message that names something specific I did well means more than a general compliment.",
+      "dimension": "words",
+      "reverse": false
+    },
+    {
+      "id": "w6",
+      "type": "likert",
+      "prompt": "Praise from someone close to me does not change how I feel about the day.",
+      "dimension": "words",
+      "reverse": true
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "I would rather have someone's full attention for twenty minutes than their company all evening.",
+      "dimension": "time",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "I do not need someone to put their phone away to feel that they are with me.",
+      "dimension": "time",
+      "reverse": true
+    },
+    {
+      "id": "g5",
+      "type": "likert",
+      "prompt": "Something small that shows someone was paying attention beats something expensive.",
+      "dimension": "gifts",
+      "reverse": false
+    },
+    {
+      "id": "g6",
+      "type": "likert",
+      "prompt": "I would rather someone saved the money and skipped the present.",
+      "dimension": "gifts",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I notice when someone quietly takes something off my list.",
+      "dimension": "service",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "Practical help from other people mostly feels like interference.",
+      "dimension": "service",
+      "reverse": true
+    },
+    {
+      "id": "h5",
+      "type": "likert",
+      "prompt": "An arm around me does more than a sentence would.",
+      "dimension": "touch",
+      "reverse": false
+    },
+    {
+      "id": "h6",
+      "type": "likert",
+      "prompt": "I would rather talk than be held when I am upset.",
+      "dimension": "touch",
+      "reverse": true
+    },
+    {
+      "id": "w7",
+      "type": "likert",
+      "prompt": "I say my appreciation out loud instead of assuming the other person knows.",
+      "dimension": "words",
+      "reverse": false
+    },
+    {
+      "id": "w8",
+      "type": "likert",
+      "prompt": "I change the subject when someone praises me in front of other people.",
+      "dimension": "words",
+      "reverse": true
+    },
+    {
+      "id": "t7",
+      "type": "likert",
+      "prompt": "I clear a whole afternoon for someone and keep the rest of it free.",
+      "dimension": "time",
+      "reverse": false
+    },
+    {
+      "id": "t8",
+      "type": "likert",
+      "prompt": "I would rather someone got on with their own thing beside me than cleared time to talk.",
+      "dimension": "time",
+      "reverse": true
+    },
+    {
+      "id": "g7",
+      "type": "likert",
+      "prompt": "I bring back a small thing from a trip because it made me think of someone.",
+      "dimension": "gifts",
+      "reverse": false
+    },
+    {
+      "id": "g8",
+      "type": "likert",
+      "prompt": "I tend to pass along things I am given instead of holding on to them.",
+      "dimension": "gifts",
+      "reverse": true
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I trust someone more after they quietly handle a practical thing for me.",
+      "dimension": "service",
+      "reverse": false
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I rarely think to do a practical favor when I want to show someone I care.",
+      "dimension": "service",
+      "reverse": true
+    },
+    {
+      "id": "h7",
+      "type": "likert",
+      "prompt": "I greet people I know with a hug rather than a wave.",
+      "dimension": "touch",
+      "reverse": false
+    },
+    {
+      "id": "h8",
+      "type": "likert",
+      "prompt": "I leave a clear gap between us when someone leans in to tell me something.",
+      "dimension": "touch",
+      "reverse": true
+    },
+    {
+      "id": "w9",
+      "type": "likert",
+      "prompt": "A short note left for me to find can make my whole day.",
+      "dimension": "words",
+      "reverse": false
+    },
+    {
+      "id": "t9",
+      "type": "likert",
+      "prompt": "A walk together with no phones means more to me than a night out with a group.",
+      "dimension": "time",
+      "reverse": false
+    },
+    {
+      "id": "g9",
+      "type": "likert",
+      "prompt": "I keep cards and small presents from people long after the occasion.",
+      "dimension": "gifts",
+      "reverse": false
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "When I am overwhelmed, someone taking a chore off my hands helps more than advice.",
+      "dimension": "service",
+      "reverse": false
+    },
+    {
+      "id": "h9",
+      "type": "likert",
+      "prompt": "Sitting close to someone I trust helps me relax after a long day.",
+      "dimension": "touch",
+      "reverse": false
+    },
+    {
+      "id": "w10",
+      "type": "likert",
+      "prompt": "Kind words from people close to me are pleasant, but they rarely stay with me.",
+      "dimension": "words",
+      "reverse": true
+    },
+    {
+      "id": "t10",
+      "type": "likert",
+      "prompt": "I can feel close to someone without much one-on-one time together.",
+      "dimension": "time",
+      "reverse": true
+    },
+    {
+      "id": "g10",
+      "type": "likert",
+      "prompt": "My birthday would feel the same to me without any presents.",
+      "dimension": "gifts",
+      "reverse": true
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "I would rather do things myself than have someone step in to help.",
+      "dimension": "service",
+      "reverse": true
+    },
+    {
+      "id": "h10",
+      "type": "likert",
+      "prompt": "Hugs from friends feel more like a formality than comfort to me.",
+      "dimension": "touch",
+      "reverse": true
+    }
+  ]
+}

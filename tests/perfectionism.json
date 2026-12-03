@@ -1,0 +1,318 @@
+{
+  "slug": "perfectionism",
+  "title": "Perfectionism Test",
+  "description": "This perfectionism test separates high standards from harsh self-criticism, because the two need very different fixes.",
+  "url": "https://ioquiz.com/tests/perfectionism",
+  "category": "Personality",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; the added statements are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source. Original items were not replaced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "standards",
+        "label": "Personal standards",
+        "lowLabel": "Pragmatic",
+        "highLabel": "Exacting"
+      },
+      {
+        "id": "self_criticism",
+        "label": "Self-criticism",
+        "lowLabel": "Fair",
+        "highLabel": "Harsh"
+      },
+      {
+        "id": "order",
+        "label": "Need for order",
+        "lowLabel": "Loose",
+        "highLabel": "Rigid"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I hold myself to a standard most people would call excessive.",
+      "dimension": "standards",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "Anything less than my best effort feels like a failure.",
+      "dimension": "standards",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "Good enough is a genuinely acceptable outcome for me.",
+      "dimension": "standards",
+      "reverse": true
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I can hand in work I am not fully proud of when the deadline requires it.",
+      "dimension": "standards",
+      "reverse": true
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I replay mistakes long after everyone else has forgotten them.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I am much harder on myself than I am on anyone else.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I can make a mistake and let it go the same day.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I talk to myself the way I would talk to a friend.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "o1",
+      "type": "likert",
+      "prompt": "I need things arranged a certain way before I can think clearly.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "o2",
+      "type": "likert",
+      "prompt": "I notice immediately when something is out of place.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "o3",
+      "type": "likert",
+      "prompt": "I can work in a messy space without it bothering me.",
+      "dimension": "order",
+      "reverse": true
+    },
+    {
+      "id": "o4",
+      "type": "likert",
+      "prompt": "I do not mind when a plan changes at the last minute.",
+      "dimension": "order",
+      "reverse": true
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I would rather not do something at all than do it to an average standard.",
+      "dimension": "standards",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I can stop working on something once it is good enough.",
+      "dimension": "standards",
+      "reverse": true
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I remember the one thing I got wrong in a week of things I got right.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I can accept a compliment about my work without listing what is wrong with it.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "o5",
+      "type": "likert",
+      "prompt": "I feel unsettled until things are back in their place.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "o6",
+      "type": "likert",
+      "prompt": "I can start something before the plan is fully worked out.",
+      "dimension": "order",
+      "reverse": true
+    },
+    {
+      "id": "ipip_perfectionism_1",
+      "type": "likert",
+      "prompt": "I do more than what's expected of me.",
+      "dimension": "standards",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C4:1"
+      }
+    },
+    {
+      "id": "ipip_perfectionism_2",
+      "type": "likert",
+      "prompt": "I put little time and effort into my work.",
+      "dimension": "standards",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C4:m1"
+      }
+    },
+    {
+      "id": "ipip_perfectionism_3",
+      "type": "likert",
+      "prompt": "A small mistake tells me something about my ability.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "ipip_perfectionism_4",
+      "type": "likert",
+      "prompt": "I let a mistake go once it is over.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "ipip_perfectionism_5",
+      "type": "likert",
+      "prompt": "I straighten a room before I can settle into it.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "ipip_perfectionism_6",
+      "type": "likert",
+      "prompt": "I often forget to put things back in their proper place.",
+      "dimension": "order",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "C2:m1"
+      }
+    },
+    {
+      "id": "pf25",
+      "type": "likert",
+      "prompt": "I rewrite things that are already fine.",
+      "dimension": "standards",
+      "reverse": false
+    },
+    {
+      "id": "pf26",
+      "type": "likert",
+      "prompt": "I can send something with a small flaw in it.",
+      "dimension": "standards",
+      "reverse": true
+    },
+    {
+      "id": "pf27",
+      "type": "likert",
+      "prompt": "I compare my work to the best version I can imagine.",
+      "dimension": "standards",
+      "reverse": false
+    },
+    {
+      "id": "pf28",
+      "type": "likert",
+      "prompt": "I accept my first good attempt as finished.",
+      "dimension": "standards",
+      "reverse": true
+    },
+    {
+      "id": "pf29",
+      "type": "likert",
+      "prompt": "I hear my own criticism in someone else's neutral comment.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "pf30",
+      "type": "likert",
+      "prompt": "I can take feedback without turning it into a verdict on me.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "pf31",
+      "type": "likert",
+      "prompt": "I remember the mistake longer than the success.",
+      "dimension": "self_criticism",
+      "reverse": false
+    },
+    {
+      "id": "pf32",
+      "type": "likert",
+      "prompt": "I let myself off the hook when I have done my best.",
+      "dimension": "self_criticism",
+      "reverse": true
+    },
+    {
+      "id": "pf33",
+      "type": "likert",
+      "prompt": "I cannot start work until the space is set up properly.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "pf34",
+      "type": "likert",
+      "prompt": "I can work in the middle of someone else's mess.",
+      "dimension": "order",
+      "reverse": true
+    },
+    {
+      "id": "pf35",
+      "type": "likert",
+      "prompt": "I keep lists so nothing slips.",
+      "dimension": "order",
+      "reverse": false
+    },
+    {
+      "id": "pf36",
+      "type": "likert",
+      "prompt": "I keep track of things without writing them down.",
+      "dimension": "order",
+      "reverse": true
+    }
+  ]
+}

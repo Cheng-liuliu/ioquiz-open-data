@@ -1,0 +1,228 @@
+{
+  "slug": "does-my-boss-like-me-quiz",
+  "title": "Does My Boss Like Me Quiz",
+  "description": "This does my boss like me quiz looks at trust, credit, access and support to show how your boss really sees you.",
+  "url": "https://ioquiz.com/tests/does-my-boss-like-me-quiz",
+  "category": "Career & Work",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on leader-member exchange themes",
+    "license": "Items are original ioquiz text",
+    "note": "The four areas follow research on manager and employee relationships. All items are original, written by ioquiz, and none is copied from another test."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe your boss?",
+    "dimensions": [
+      {
+        "id": "trust",
+        "label": "Trust and autonomy",
+        "lowLabel": "Watched closely",
+        "highLabel": "Trusted to run"
+      },
+      {
+        "id": "recog",
+        "label": "Recognition",
+        "lowLabel": "Overlooked",
+        "highLabel": "Credited"
+      },
+      {
+        "id": "access",
+        "label": "Time and access",
+        "lowLabel": "Kept at arm's length",
+        "highLabel": "In the loop"
+      },
+      {
+        "id": "growth",
+        "label": "Growth and backing",
+        "lowLabel": "Left to stall",
+        "highLabel": "Backed by them"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "My boss trusts me to make decisions without checking every step.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "My boss gives me credit for my work in front of others.",
+      "dimension": "recog",
+      "reverse": false
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "My boss makes time for me when I ask.",
+      "dimension": "access",
+      "reverse": false
+    },
+    {
+      "id": "g1",
+      "type": "likert",
+      "prompt": "My boss talks with me about where I could go next.",
+      "dimension": "growth",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "My boss checks my work much more closely than other people's.",
+      "dimension": "trust",
+      "reverse": true
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "My contributions go unmentioned, or someone else gets the credit.",
+      "dimension": "recog",
+      "reverse": true
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "I am left out of meetings or emails I should be on.",
+      "dimension": "access",
+      "reverse": true
+    },
+    {
+      "id": "g2",
+      "type": "likert",
+      "prompt": "My boss has not helped me move forward, and I do not think they will.",
+      "dimension": "growth",
+      "reverse": true
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I am given work that matters and room to do it my way.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "My boss tells me when I have done something well.",
+      "dimension": "recog",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My boss asks for my opinion before decisions are made.",
+      "dimension": "access",
+      "reverse": false
+    },
+    {
+      "id": "g3",
+      "type": "likert",
+      "prompt": "My boss has recommended me for opportunities.",
+      "dimension": "growth",
+      "reverse": false
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I get the tasks that nobody else wants.",
+      "dimension": "trust",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I mostly hear from my boss when something has gone wrong.",
+      "dimension": "recog",
+      "reverse": true
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "My boss is often too busy to meet with me and lets it slide.",
+      "dimension": "access",
+      "reverse": true
+    },
+    {
+      "id": "g4",
+      "type": "likert",
+      "prompt": "Stretch projects and promotions seem to go to other people.",
+      "dimension": "growth",
+      "reverse": true
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "My boss lets me handle things without hovering.",
+      "dimension": "trust",
+      "reverse": false
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "My boss mentions my work to people above us.",
+      "dimension": "recog",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My boss keeps me in the loop on what is going on.",
+      "dimension": "access",
+      "reverse": false
+    },
+    {
+      "id": "g5",
+      "type": "likert",
+      "prompt": "My boss gives me honest feedback that helps me improve.",
+      "dimension": "growth",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "My boss rewrites or redoes my work without telling me why.",
+      "dimension": "trust",
+      "reverse": true
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "My boss seems to forget what I have done by review time.",
+      "dimension": "recog",
+      "reverse": true
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "I find out about changes after everyone else.",
+      "dimension": "access",
+      "reverse": true
+    },
+    {
+      "id": "g6",
+      "type": "likert",
+      "prompt": "When I ask for feedback I get vague answers.",
+      "dimension": "growth",
+      "reverse": true
+    }
+  ]
+}

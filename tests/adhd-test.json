@@ -1,0 +1,301 @@
+{
+  "slug": "adhd-test",
+  "title": "ADHD Test",
+  "description": "This ADHD test for adults rates attention, restlessness and impulsivity to show how likely ADHD is and which group of traits stands out.",
+  "url": "https://ioquiz.com/tests/adhd-test",
+  "category": "Mental Health",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz statements modeled on the DSM-5 ADHD symptoms and the ASRS v1.1",
+    "url": "https://www.hcp.med.harvard.edu/ncs/asrs.php",
+    "license": "Site original content",
+    "note": "Statements written by ioquiz, two per DSM-5 symptom in the ASRS frequency format; no ASRS item wording is reproduced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Very often"
+    ],
+    "scaleHint": "How often has this happened over the past 6 months?",
+    "dimensions": [
+      {
+        "id": "inattention",
+        "label": "Inattention",
+        "lowLabel": "Focused",
+        "highLabel": "Easily distracted"
+      },
+      {
+        "id": "hyperactivity",
+        "label": "Hyperactivity-impulsivity",
+        "lowLabel": "Calm",
+        "highLabel": "Restless"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "I make careless mistakes when a task is boring or detailed.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h1",
+      "type": "likert",
+      "prompt": "I fidget, tap my feet or play with things when I have to sit still.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "I miss small details in emails, forms or instructions.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h2",
+      "type": "likert",
+      "prompt": "My hands or legs are restless when I am waiting.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "My attention drifts during long meetings, lectures or reading.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h3",
+      "type": "likert",
+      "prompt": "I get up during meetings, meals or movies when I am expected to stay seated.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "I have trouble staying with a task until it is finished.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h4",
+      "type": "likert",
+      "prompt": "Sitting through a long event is hard for me.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "My mind wanders when people are talking to me directly.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h5",
+      "type": "likert",
+      "prompt": "I feel restless inside, as if I need to be doing something.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "I realize I have not heard what someone just said.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h6",
+      "type": "likert",
+      "prompt": "I find it hard to wind down at the end of the day.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a7",
+      "type": "likert",
+      "prompt": "I start tasks and leave them unfinished when something else comes up.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h7",
+      "type": "likert",
+      "prompt": "I find it hard to do quiet hobbies calmly.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a8",
+      "type": "likert",
+      "prompt": "I lose track of what I was supposed to be doing partway through.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h8",
+      "type": "likert",
+      "prompt": "I get bored quickly when things are slow or quiet.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a9",
+      "type": "likert",
+      "prompt": "I have trouble getting things in order when a task needs organization.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h9",
+      "type": "likert",
+      "prompt": "I feel driven, as if I am run by a motor.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a10",
+      "type": "likert",
+      "prompt": "My time slips away and I end up late or rushing.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h10",
+      "type": "likert",
+      "prompt": "People tell me I am always on the go.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a11",
+      "type": "likert",
+      "prompt": "I put off tasks that need a lot of thinking for as long as I can.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h11",
+      "type": "likert",
+      "prompt": "I talk more than other people in conversations.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a12",
+      "type": "likert",
+      "prompt": "I avoid paperwork, taxes or long reports until the last minute.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h12",
+      "type": "likert",
+      "prompt": "People say I talk too much or too fast.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a13",
+      "type": "likert",
+      "prompt": "I misplace keys, my phone, my wallet or important papers.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h13",
+      "type": "likert",
+      "prompt": "I finish other people's sentences for them.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a14",
+      "type": "likert",
+      "prompt": "I spend time looking for things I just had.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h14",
+      "type": "likert",
+      "prompt": "I blurt out answers before the question is finished.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a15",
+      "type": "likert",
+      "prompt": "I get sidetracked by noises, notifications or my own thoughts.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h15",
+      "type": "likert",
+      "prompt": "I find it hard to wait my turn in lines or conversations.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a16",
+      "type": "likert",
+      "prompt": "Unrelated thoughts pull me away from what I am doing.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h16",
+      "type": "likert",
+      "prompt": "I get impatient when things move slowly.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a17",
+      "type": "likert",
+      "prompt": "I forget appointments, bills or things I promised to do.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h17",
+      "type": "likert",
+      "prompt": "I interrupt people when they are busy or talking.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    },
+    {
+      "id": "a18",
+      "type": "likert",
+      "prompt": "I need reminders for things other people seem to remember easily.",
+      "dimension": "inattention",
+      "reverse": false
+    },
+    {
+      "id": "h18",
+      "type": "likert",
+      "prompt": "I jump into other people's activities or decisions without being asked.",
+      "dimension": "hyperactivity",
+      "reverse": false
+    }
+  ]
+}

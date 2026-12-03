@@ -1,0 +1,1105 @@
+{
+  "slug": "mental-math",
+  "title": "Mental Math Test",
+  "description": "This mental math test checks how well you do arithmetic in your head, including the order-of-operations questions most people miss.",
+  "url": "https://ioquiz.com/tests/mental-math",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "17 × 6",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "b",
+          "label": "102",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "92",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "108",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "112",
+          "value": 0
+        }
+      ],
+      "explanation": "17 × 6 = (10 × 6) + (7 × 6) = 60 + 42 = 102. The nearest distractor, 108, is 18 × 6, which is one of the most common slips in this kind of item."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "144 ÷ 12",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "b",
+          "label": "12",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "11",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "14",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "16",
+          "value": 0
+        }
+      ],
+      "explanation": "144 ÷ 12 = 12, because 12 × 12 = 144. 14 is the usual error, produced by rounding 144 down to 140 and then estimating."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "25% of 84",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "18",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "24",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "21",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "26",
+          "value": 0
+        }
+      ],
+      "explanation": "25 per cent is a quarter, and a quarter of 84 is 21. The distractor 24 comes from taking a quarter of 96, which is what happens when the number is misread under time pressure."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "9² − 16",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "b",
+          "label": "65",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "71",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "81",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "55",
+          "value": 0
+        }
+      ],
+      "explanation": "9² = 81, and 81 − 16 = 65. Answering 55 usually means subtracting from 71, which is 9² − 10, so the slip is in the subtraction rather than the square."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "7 + 8 × 3",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "c",
+          "label": "38",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "24",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "31",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "45",
+          "value": 0
+        }
+      ],
+      "explanation": "Multiplication before addition: 8 × 3 = 24, then 7 + 24 = 31. The answer 45 comes from working left to right, (7 + 8) × 3, and it is the most common wrong answer in the whole quiz."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "0.5 × 48",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "b",
+          "label": "24",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "12",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "26",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "96",
+          "value": 0
+        }
+      ],
+      "explanation": "0.5 × 48 is the same as half of 48, which is 24. The distractor 96 doubles instead of halving, a slip that happens when the decimal is read as a whole number."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "Three quarters of 60",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "40",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "48",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "45",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "50",
+          "value": 0
+        }
+      ],
+      "explanation": "Three quarters of 60 is 60 ÷ 4 × 3 = 45. The distractor 40 is two thirds of 60, which is the error produced by reading 'three quarters' as 'about two thirds'."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "128 ÷ 8",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "12",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "16",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "18",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "14",
+          "value": 0
+        }
+      ],
+      "explanation": "128 ÷ 8 = 16, because 8 × 16 = 128. The distractor 12 is 96 ÷ 8, so it catches anyone who rounds 128 down to a familiar multiple."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "15% of 200",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "15",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "30",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "35",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "40",
+          "value": 0
+        }
+      ],
+      "explanation": "15 per cent of 200 is 15 × 2 = 30. The distractor 15 is the percentage itself, which is the classic error when the base is 100 times the percentage and the decimal point gets lost."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "13 × 13",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "156",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "196",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "179",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "169",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "13 × 13 = 169. The distractor 156 is 12 × 13, one multiple short, and 196 is 14², so both are one step away in the times table."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "16 × 25",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "320",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "360",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "410",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "400",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "16 × 25 = 16 × 100 ÷ 4 = 1600 ÷ 4 = 400. Equivalently, split 16 as 4 × 4 and use 4 × 25 = 100, giving 4 × 100 = 400. The distractor 320 is 16 × 20, produced by dropping the extra 5; 360 and 410 are nearby round numbers with no clean route from the question."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "225 ÷ 15",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "b",
+          "label": "15",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "25",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "17",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "13",
+          "value": 0
+        }
+      ],
+      "explanation": "225 ÷ 15 = 15, because 15 × 15 = 225. Splitting the divisor confirms it: 225 ÷ 3 = 75, then 75 ÷ 5 = 15. The distractor 25 is 225 ÷ 9, produced by reaching for a different factor of 225, while 13 and 17 are simply the odd numbers either side of the correct result."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "20% of 45",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "4.5",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "12",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "20",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "9",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "20 per cent is one fifth, so 20% of 45 = 45 ÷ 5 = 9. A second route: 10% of 45 is 4.5, and doubling it gives 9. The distractor 4.5 is the 10% value left undoubled, and 20 simply repeats the percentage figure as though the base were 100 rather than 45."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "15² − 14²",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "1",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "31",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "27",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "29",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "15² − 14² = 225 − 196 = 29. The fast route is the difference of squares: (15 − 14)(15 + 14) = 1 × 29 = 29. The distractor 1 comes from subtracting the bases and forgetting the second factor; 27 and 31 are one step either side of the answer, from slips in the subtraction."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "20 − 3 × 4",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "68",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "8",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "2",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "17",
+          "value": 0
+        }
+      ],
+      "explanation": "Multiplication comes before subtraction: 3 × 4 = 12, then 20 − 12 = 8. The answer 68 comes from working strictly left to right, (20 − 3) × 4 = 17 × 4 = 68, which is the single most common error on this kind of item. 17 is the intermediate value from that wrong first step."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Two fifths of 45",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "d",
+          "label": "27",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "9",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "18",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "22.5",
+          "value": 0
+        }
+      ],
+      "explanation": "Two fifths of 45 is 45 ÷ 5 × 2 = 9 × 2 = 18. The distractor 9 is one fifth of 45, obtained by stopping after the division; 22.5 is half of 45 and 27 is three fifths, both produced by misreading which fraction was asked for rather than by a wrong calculation."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "1/2 + 1/4",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "2/6",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "3/4",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1/6",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "2/4",
+          "value": 0
+        }
+      ],
+      "explanation": "Use a common denominator of 4: 1/2 = 2/4, so 2/4 + 1/4 = 3/4. The distractor 2/6 comes from wrongly adding numerators and denominators separately, and 1/6 is the same error applied to the denominators alone. 2/4 is just the first fraction rewritten, stopping before the addition is done."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "What is 20 as a percentage of 50?",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "20%",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "50%",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "40%",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "25%",
+          "value": 0
+        }
+      ],
+      "explanation": "Divide the part by the whole and multiply by 100: 20 ÷ 50 = 0.4, and 0.4 × 100 = 40%. Equivalently, scale the base of 50 up to 100 by doubling, so 20 becomes 40. The distractor 20% simply repeats the number 20 as though it were already a percentage of the given base."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "384 ÷ 8",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "42",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "44",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "46",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "48",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "384 ÷ 8 = 48, because 8 × 48 = 384. Split the dividend: 320 ÷ 8 = 40 and 64 ÷ 8 = 8, giving 40 + 8 = 48. The nearby options 42, 44 and 46 are all even, but multiplying them by 8 gives 336, 352 and 368, so none of them fits."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "11 × 12",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "d",
+          "label": "144",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "132",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "120",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "121",
+          "value": 0
+        }
+      ],
+      "explanation": "11 × 12 = 132. A quick route is 11 × 11 = 121 plus one more 11 = 132, or 10 × 12 + 12 = 120 + 12 = 132. The distractors are the neighboring squares and products: 121 is 11², 144 is 12², and 120 is 10 × 12, all one step away from the right answer."
+    },
+    {
+      "id": "mm21",
+      "type": "single_choice",
+      "prompt": "24 × 5",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "120",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "110",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "125",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "130",
+          "value": 0
+        }
+      ],
+      "explanation": "24 times 5 is half of 24 times 10, so 240 divided by 2 gives 120. The option 125 is 25 times 5, produced by rounding 24 up before multiplying, and 110 is 22 times 5, a slip of two in the tens digit."
+    },
+    {
+      "id": "mm22",
+      "type": "single_choice",
+      "prompt": "96 ÷ 4",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "32",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "24",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "26",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "22",
+          "value": 0
+        }
+      ],
+      "explanation": "Dividing by four is the same as halving twice: 96 becomes 48, then 24. Check by multiplying 24 by 4. The option 32 is 96 divided by 3, and 26 and 22 are near guesses that no multiplication by 4 returns to 96."
+    },
+    {
+      "id": "mm23",
+      "type": "single_choice",
+      "prompt": "35% of 80",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "32",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "35",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "28",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "24",
+          "value": 0
+        }
+      ],
+      "explanation": "Ten per cent of 80 is 8, so 30 per cent is 24 and the remaining 5 per cent is 4, giving 28. The option 24 stops after the 30 per cent chunk, 32 is 40 per cent, and 35 simply repeats the percentage instead of applying it."
+    },
+    {
+      "id": "mm24",
+      "type": "single_choice",
+      "prompt": "12² + 9",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "151",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "162",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "153",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "144",
+          "value": 0
+        }
+      ],
+      "explanation": "12 squared is 144, and adding 9 gives 153. The option 144 stops one step early and forgets the addition, while 162 is 144 plus 18, as if the 9 had been doubled. Square first, then add."
+    },
+    {
+      "id": "mm25",
+      "type": "single_choice",
+      "prompt": "8 × 7 − 6",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "56",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "46",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "62",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "50",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Multiplication comes first: 8 times 7 is 56, and 56 minus 6 is 50. The option 62 adds the 6 instead of subtracting it, 56 forgets the subtraction altogether, and 46 comes from subtracting 10 rather than 6."
+    },
+    {
+      "id": "mm26",
+      "type": "single_choice",
+      "prompt": "0.25 × 96",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "28",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "48",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "24",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "19",
+          "value": 0
+        }
+      ],
+      "explanation": "0.25 is one quarter, so the question asks for a quarter of 96: 96 divided by 4 is 24. The option 48 is a half of 96, the error you get by reading 0.25 as 0.5, while 28 and 19 are near guesses with no clean division behind them."
+    },
+    {
+      "id": "mm27",
+      "type": "single_choice",
+      "prompt": "5/8 of 64",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "48",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "40",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "32",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "45",
+          "value": 0
+        }
+      ],
+      "explanation": "One eighth of 64 is 8, so five eighths is 5 times 8, which is 40. The option 32 is four eighths, or one half, and 48 is six eighths; both come from using the wrong numerator after dividing correctly."
+    },
+    {
+      "id": "mm28",
+      "type": "single_choice",
+      "prompt": "169 ÷ 13",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "11",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "13",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "12",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "14",
+          "value": 0
+        }
+      ],
+      "explanation": "13 times 13 is 169, so dividing 169 by 13 returns 13. The options 12 and 14 sit one multiple away: 13 times 12 is 156 and 13 times 14 is 182, which is why they feel plausible if you estimate rather than multiply."
+    },
+    {
+      "id": "mm29",
+      "type": "single_choice",
+      "prompt": "45% of 60",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "33",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "27",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "24",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "30",
+          "value": 0
+        }
+      ],
+      "explanation": "Ten per cent of 60 is 6, so 40 per cent is 24 and 5 per cent is 3, adding to 27. The option 24 stops at 40 per cent, 30 is exactly half of 60 rather than 45 per cent, and 33 comes from adding the 5 per cent twice."
+    },
+    {
+      "id": "mm30",
+      "type": "single_choice",
+      "prompt": "14 × 14",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "206",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "194",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "196",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "186",
+          "value": 0
+        }
+      ],
+      "explanation": "14 times 14 is 14 times 10 plus 14 times 4, or 140 plus 56, which is 196. The option 194 is 200 minus 6 and 186 is 196 minus 10; both are the kind of near miss you get from rounding rather than expanding."
+    },
+    {
+      "id": "mm31",
+      "type": "single_choice",
+      "prompt": "18 × 15",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "260",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "280",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "240",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "270",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "18 times 15 splits into 18 times 10, which is 180, and 18 times 5, which is 90, giving 270. The option 240 is 16 times 15, and 280 overshoots by ten; checking the units digit, 8 times 5 ends in zero, rules out several near guesses at once."
+    },
+    {
+      "id": "mm32",
+      "type": "single_choice",
+      "prompt": "196 ÷ 14",
+      "topic": "Multiplication and division",
+      "options": [
+        {
+          "id": "a",
+          "label": "16",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "13",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "14",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "12",
+          "value": 0
+        }
+      ],
+      "explanation": "14 times 14 is 196, so dividing by 14 gives 14. The option 13 gives 182 when multiplied back and 16 gives 224, so both fail the check. 13 is the tempting one because it is only one multiple short."
+    },
+    {
+      "id": "mm33",
+      "type": "single_choice",
+      "prompt": "30% of 90",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "33",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "27",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "24",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "30",
+          "value": 0
+        }
+      ],
+      "explanation": "Ten per cent of 90 is 9, and 30 per cent is three times that, giving 27. The option 30 repeats the percentage instead of computing it, and 24 is 30 per cent of 80, the same calculation applied to the wrong base."
+    },
+    {
+      "id": "mm34",
+      "type": "single_choice",
+      "prompt": "17² − 16²",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "33",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "1",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "31",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "35",
+          "value": 0
+        }
+      ],
+      "explanation": "The difference of squares is 17 minus 16 times 17 plus 16, which is 1 times 33, giving 33. The option 1 comes from subtracting the bases and forgetting the sum, while 31 and 35 are neighboring odd numbers from a slightly wrong addend."
+    },
+    {
+      "id": "mm35",
+      "type": "single_choice",
+      "prompt": "50 − 6 × 7",
+      "topic": "Squares and order of operations",
+      "options": [
+        {
+          "id": "a",
+          "label": "8",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "-8",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "44",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "38",
+          "value": 0
+        }
+      ],
+      "explanation": "Multiplication comes before subtraction: 6 times 7 is 42, and 50 minus 42 is 8. The option minus 8 reverses the subtraction, 44 is 50 minus 6, and 38 is 50 minus 12, as if 6 and 7 had been added instead of multiplied."
+    },
+    {
+      "id": "mm36",
+      "type": "single_choice",
+      "prompt": "3/4 + 1/8",
+      "topic": "Percentages and fractions",
+      "options": [
+        {
+          "id": "a",
+          "label": "1/2",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "5/8",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "7/8",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "4/12",
+          "value": 0
+        }
+      ],
+      "explanation": "Three quarters is six eighths, and six eighths plus one eighth is seven eighths. The option 4/12 comes from wrongly adding numerators and denominators separately, and 5/8 is the result of subtracting the eighth instead of adding it."
+    }
+  ]
+}

@@ -1,0 +1,1105 @@
+{
+  "slug": "history-quiz",
+  "title": "History Quiz",
+  "description": "This history quiz tests what you know about the dates, events and decisions that shaped the modern world.",
+  "url": "https://ioquiz.com/tests/history-quiz",
+  "category": "IQ & Knowledge",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original fact-checked items",
+    "license": "Site original content",
+    "note": "Items are original. Every factual claim is checkable against the public references listed in methodology.references, and each explanation states the underlying rule or fact plus the most likely wrong turn."
+  },
+  "howToScore": "One option per question is correct (correct: true). The score is the number answered correctly.",
+  "scoring": {
+    "kind": "correct_answers",
+    "unit": "correct"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "prompt": "In which year did the First World War end?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "d",
+          "label": "1920",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "1917",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1919",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1918",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The armistice took effect on 11 November 1918. 1919 is the Treaty of Versailles, which formally ended the war seven months later, so both years are defensible-sounding for different reasons."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buzz Aldrin",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Michael Collins",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Yuri Gagarin",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Neil Armstrong",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Neil Armstrong stepped onto the surface on 20 July 1969. Buzz Aldrin followed nineteen minutes later, which makes him the strongest distractor because he was on the same mission."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "prompt": "In which year was the Magna Carta sealed?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "b",
+          "label": "1215",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1314",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "1066",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1415",
+          "value": 0
+        }
+      ],
+      "explanation": "The Magna Carta was sealed at Runnymede in 1215 under pressure from rebel barons. 1066 is the Norman Conquest, a date people know well and therefore reach for when unsure."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "prompt": "Which civilization built the Colosseum?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "b",
+          "label": "Ancient Rome",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Ancient Egypt",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Byzantine Empire",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Ancient Greece",
+          "value": 0
+        }
+      ],
+      "explanation": "The Colosseum was built under the Flavian emperors and opened in 80 AD. Greece is the distractor for anyone reasoning from the classical style rather than the engineering."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "prompt": "Who was the first President of the United States?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "c",
+          "label": "George Washington",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "Thomas Jefferson",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "John Adams",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Benjamin Franklin",
+          "value": 0
+        }
+      ],
+      "explanation": "George Washington took office in 1789. John Adams was the second president and Jefferson the third, so the distractors are the men immediately after him rather than unrelated names."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "prompt": "In which year did the French Revolution begin?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "b",
+          "label": "1789",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "1776",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1799",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1815",
+          "value": 0
+        }
+      ],
+      "explanation": "The French Revolution began with the Estates-General and the storming of the Bastille in 1789. 1776 is the American Declaration, and 1799 is when Napoleon took power, so all three dates are real turning points."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "prompt": "What was the capital of the Byzantine Empire?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "Athens",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Rome",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Constantinople",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Alexandria",
+          "value": 0
+        }
+      ],
+      "explanation": "Constantinople, modern Istanbul, was the Byzantine capital from 330 until 1453. Rome was the earlier capital of the empire it split from, which is why it reads as correct until you notice the word Byzantine."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "prompt": "Who co-wrote The Communist Manifesto with Friedrich Engels?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "b",
+          "label": "Vladimir Lenin",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Karl Marx",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Mikhail Bakunin",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Leon Trotsky",
+          "value": 0
+        }
+      ],
+      "explanation": "Karl Marx and Friedrich Engels published the Manifesto in 1848. Lenin and Trotsky were Russian revolutionaries two generations later, which is the association most people make first."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "prompt": "Which country was the first to grant women the right to vote in national elections?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "The United States",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "New Zealand",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "The United Kingdom",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Finland",
+          "value": 0
+        }
+      ],
+      "explanation": "New Zealand granted women the vote in 1893. The United States followed in 1920 and the United Kingdom in 1918 for women over thirty, so both are later than they feel."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "prompt": "In which country did the Industrial Revolution begin?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "France",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Britain",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Germany",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The United States",
+          "value": 0
+        }
+      ],
+      "explanation": "The Industrial Revolution began in Britain in the second half of the eighteenth century, driven by coal, steam and cotton. France and Germany industrialized later and faster, which makes them feel like plausible origins."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "prompt": "In which year was the United States Declaration of Independence adopted?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "c",
+          "label": "1787",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1783",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1789",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "1776",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Second Continental Congress adopted the Declaration of Independence on 4 July 1776. 1783 is the Treaty of Paris that formally ended the Revolutionary War and 1787 is the Constitutional Convention, so both are real dates from the same founding story and sound defensible when the exact year slips."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "prompt": "Who led the first European voyage to reach India by sailing around Africa?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "Christopher Columbus",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Vasco da Gama",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Bartolomeu Dias",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ferdinand Magellan",
+          "value": 0
+        }
+      ],
+      "explanation": "Vasco da Gama rounded the Cape of Good Hope and reached Calicut on the Indian coast in 1498, opening a sea route from Europe to Asia. Bartolomeu Dias is the strongest distractor because he did round the Cape in 1488, but his crew forced him to turn back before ever reaching India."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "prompt": "In which year did the RMS Titanic sink?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "b",
+          "label": "1912",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "a",
+          "label": "1905",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1914",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1918",
+          "value": 0
+        }
+      ],
+      "explanation": "RMS Titanic struck an iceberg and sank on 15 April 1912 during her maiden voyage. 1914 is the common wrong answer because the ship belongs to the confident pre-war era people mentally file under that year, yet the First World War began more than two years after the disaster."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "prompt": "For which pharaoh was the Great Pyramid of Giza built?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ramesses II",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Tutankhamun",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Khufu",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Cleopatra VII",
+          "value": 0
+        }
+      ],
+      "explanation": "The Great Pyramid was raised as the tomb of Khufu, also known by the Greek name Cheops, around the twenty-sixth century BC. Tutankhamun is the tempting answer because he is the best-known pharaoh, but he lived over a thousand years later and was buried in a rock-cut tomb in the Valley of the Kings."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "prompt": "Who was the first emperor of Rome?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "c",
+          "label": "Nero",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Julius Caesar",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Tiberius",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Augustus",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Augustus, formerly Octavian, became the first Roman emperor in 27 BC after the Republic's civil wars. Julius Caesar is the most common wrong answer because his name is by far the most famous, but he held the office of dictator and was never emperor; Tiberius, his successor, was the second."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "prompt": "Which ancient civilization produced the Code of Hammurabi?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ancient Egypt",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ancient Greece",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Babylonia",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Assyria",
+          "value": 0
+        }
+      ],
+      "explanation": "The Code of Hammurabi was issued by Hammurabi, king of Babylon, in the eighteenth century BC, and is one of the earliest surviving written legal codes. Assyria is the trap because it was the other great Mesopotamian power with its own law collections, yet this stele is specifically Babylonian."
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "prompt": "In which year did the attack on Pearl Harbor take place?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1939",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1941",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1943",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1945",
+          "value": 0
+        }
+      ],
+      "explanation": "Japanese forces attacked the US naval base at Pearl Harbor on 7 December 1941, bringing the United States into the Second World War. 1939 is the usual wrong answer because that is when the war began in Europe, two years before the attack; 1945 is when the conflict ended."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "prompt": "Who was the first woman to win a Nobel Prize?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rosalind Franklin",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Florence Nightingale",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Jane Addams",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Marie Curie",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Marie Curie shared the 1903 Nobel Prize in Physics with Pierre Curie and Henri Becquerel, becoming the first female laureate, and won the Chemistry Prize alone in 1911. Rosalind Franklin is the common wrong pick because her DNA work is so often discussed in connection with a Nobel she did not live to receive."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "prompt": "Which ancient city was buried by the eruption of Mount Vesuvius in 79 AD?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "c",
+          "label": "Troy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Carthage",
+          "value": 0
+        },
+        {
+          "id": "a",
+          "label": "Pompeii",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "Athens",
+          "value": 0
+        }
+      ],
+      "explanation": "Vesuvius buried Pompeii, along with nearby Herculaneum, under ash and pumice in 79 AD; the eruption is documented in two letters by Pliny the Younger. Troy is the tempting answer because it is the other famously destroyed city of the ancient world, but its fall was a legendary siege, not a volcanic event."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "prompt": "In which year was the Eiffel Tower completed?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1851",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1876",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1889",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1900",
+          "value": 0
+        }
+      ],
+      "explanation": "The Eiffel Tower was finished in March 1889 as the entrance arch for that year's Exposition Universelle in Paris, held to mark the centenary of the French Revolution. 1900 is the most common wrong answer because Paris hosted another large international exposition that year, which people merge with the tower's debut."
+    },
+    {
+      "id": "h21",
+      "type": "single_choice",
+      "prompt": "In which year did the Western Roman Empire fall?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "527 AD",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1453 AD",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "476 AD",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "410 AD",
+          "value": 0
+        }
+      ],
+      "explanation": "The conventional date is 476 AD, when Odoacer deposed Romulus Augustulus in the west. The year 1453 marks the fall of Constantinople in the east, and 410 is the Visigoth sack of Rome, a blow but not the end of the western empire."
+    },
+    {
+      "id": "h22",
+      "type": "single_choice",
+      "prompt": "Who was British Prime Minister for most of the Second World War?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "a",
+          "label": "Anthony Eden",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Winston Churchill",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Neville Chamberlain",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Clement Attlee",
+          "value": 0
+        }
+      ],
+      "explanation": "Winston Churchill was Prime Minister from May 1940 to July 1945, covering almost all of the war. Neville Chamberlain held the office when war was declared, Clement Attlee took over just before Japan's surrender, and Anthony Eden was his foreign secretary."
+    },
+    {
+      "id": "h23",
+      "type": "single_choice",
+      "prompt": "In which year did the Soviet Union dissolve?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1993",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1991",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "1989",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1990",
+          "value": 0
+        }
+      ],
+      "explanation": "The Soviet Union formally dissolved in December 1991. The year 1989 is the fall of the Berlin Wall, 1990 is German reunification, and 1993 belongs to the post-Soviet Russian constitutional crisis; each is a neighboring milestone rather than the dissolution itself."
+    },
+    {
+      "id": "h24",
+      "type": "single_choice",
+      "prompt": "Who was the first emperor of a unified China?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wu Zetian",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Qin Shi Huang",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Kublai Khan",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Sun Yat-sen",
+          "value": 0
+        }
+      ],
+      "explanation": "Qin Shi Huang unified the warring states in 221 BC and became the first emperor. Wu Zetian was a Tang ruler more than eight centuries later, Kublai Khan founded the Yuan dynasty, and Sun Yat-sen belongs to the twentieth century."
+    },
+    {
+      "id": "h25",
+      "type": "single_choice",
+      "prompt": "Which 1066 battle led to Norman rule in England?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bannockburn",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Hastings",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Stamford Bridge",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Agincourt",
+          "value": 0
+        }
+      ],
+      "explanation": "The Battle of Hastings in October 1066 gave William the Conqueror the English crown. Stamford Bridge was fought weeks earlier against a Viking army, Agincourt was a Hundred Years' War battle in 1415, and Bannockburn concerns Scotland in 1314."
+    },
+    {
+      "id": "h26",
+      "type": "single_choice",
+      "prompt": "In which country did the Renaissance begin?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "France",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Germany",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Netherlands",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Italy",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Renaissance began in fourteenth-century Italy, above all in Florence, before spreading north. France, Germany and the Netherlands each developed distinctive Renaissance traditions later, which makes them plausible but chronologically second."
+    },
+    {
+      "id": "h27",
+      "type": "single_choice",
+      "prompt": "Which 1917 uprising forced Tsar Nicholas II of Russia to give up the throne?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "The October Revolution",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Revolution of 1905",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The February Revolution",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "The Decembrist Revolt",
+          "value": 0
+        }
+      ],
+      "explanation": "Tsar Nicholas II abdicated in March 1917 after the February Revolution (it was still February in Russia's old calendar). The October Revolution came later that year and brought the Bolsheviks to power. The 1905 revolution forced reforms but left him on the throne, and the Decembrist Revolt failed in 1825."
+    },
+    {
+      "id": "h28",
+      "type": "single_choice",
+      "prompt": "In which year did India gain independence?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1947",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "1945",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1950",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1962",
+          "value": 0
+        }
+      ],
+      "explanation": "India became independent on 15 August 1947. The year 1950 is when it adopted its constitution and became a republic, 1945 is the end of the Second World War, and 1962 is the border war with China; all are dates in the same story."
+    },
+    {
+      "id": "h29",
+      "type": "single_choice",
+      "prompt": "Which empire ruled from Constantinople after 1453?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Byzantine Empire",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The Persian Empire",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Holy Roman Empire",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Ottoman Empire",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Ottoman Empire captured Constantinople in 1453 and ruled from it for nearly five centuries. The Byzantine Empire is the state that fell that year, so it is the most tempting wrong answer; the Persian and Holy Roman empires ruled from elsewhere entirely."
+    },
+    {
+      "id": "h30",
+      "type": "single_choice",
+      "prompt": "Who led the Cuban Revolution that took power in 1959?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fidel Castro",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Che Guevara",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Fulgencio Batista",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Salvador Allende",
+          "value": 0
+        }
+      ],
+      "explanation": "Fidel Castro led the movement that took Havana in January 1959. Che Guevara was one of his commanders, Fulgencio Batista was the dictator they overthrew, and Salvador Allende was a Chilean president; all three names belong to Latin American politics of the era."
+    },
+    {
+      "id": "h31",
+      "type": "single_choice",
+      "prompt": "The Silk Road connected China mainly with which region?",
+      "topic": "Firsts, exploration and trade",
+      "options": [
+        {
+          "id": "a",
+          "label": "West Asia and Europe",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "Sub-Saharan Africa",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Australia",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "South America",
+          "value": 0
+        }
+      ],
+      "explanation": "The Silk Road carried goods between China and West Asia, and onward to Mediterranean Europe. It did not reach sub-Saharan Africa, Australia or South America in any organized form; those options are geographic non-starters dressed as trade routes."
+    },
+    {
+      "id": "h32",
+      "type": "single_choice",
+      "prompt": "In which year did the Second World War end in Europe?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1944",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1946",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1945",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "d",
+          "label": "1943",
+          "value": 0
+        }
+      ],
+      "explanation": "Germany surrendered in May 1945, celebrated as VE Day on 8 May. The year 1944 is D-Day and the Allied breakout, while fighting in the Pacific continued until August 1945, which is why some people misremember the war as ending in 1946."
+    },
+    {
+      "id": "h33",
+      "type": "single_choice",
+      "prompt": "Which document begins with the words We the People?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "The US Constitution",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "b",
+          "label": "The Bill of Rights",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "The Declaration of Independence",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "The Federalist Papers",
+          "value": 0
+        }
+      ],
+      "explanation": "'We the People' opens the preamble to the United States Constitution of 1787. The Declaration of Independence begins with 'When in the Course of human Events', the Bill of Rights is the first ten amendments, and the Federalist Papers are essays defending ratification."
+    },
+    {
+      "id": "h34",
+      "type": "single_choice",
+      "prompt": "Which Greek city-state was famous for military training?",
+      "topic": "Empires, states and documents",
+      "options": [
+        {
+          "id": "a",
+          "label": "Athens",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Corinth",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "Thebes",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Sparta",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "Sparta organized its citizens around the agoge, a state system of military training. Athens, its great rival, is remembered for democracy, philosophy and a navy; Corinth was a commercial power and Thebes had its own brief period of dominance."
+    },
+    {
+      "id": "h35",
+      "type": "single_choice",
+      "prompt": "Who led the nonviolent independence movement in India?",
+      "topic": "People",
+      "options": [
+        {
+          "id": "a",
+          "label": "Subhas Chandra Bose",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Mahatma Gandhi",
+          "value": 1,
+          "correct": true
+        },
+        {
+          "id": "c",
+          "label": "Jawaharlal Nehru",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "Muhammad Ali Jinnah",
+          "value": 0
+        }
+      ],
+      "explanation": "Mahatma Gandhi led the nonviolent satyagraha campaigns against British rule. Jawaharlal Nehru became the first prime minister, Muhammad Ali Jinnah led the demand for Pakistan, and Subhas Chandra Bose argued for armed struggle instead of nonviolence."
+    },
+    {
+      "id": "h36",
+      "type": "single_choice",
+      "prompt": "In which year did the Chernobyl disaster happen?",
+      "topic": "Dates and events",
+      "options": [
+        {
+          "id": "a",
+          "label": "1979",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "1991",
+          "value": 0
+        },
+        {
+          "id": "c",
+          "label": "1999",
+          "value": 0
+        },
+        {
+          "id": "d",
+          "label": "1986",
+          "value": 1,
+          "correct": true
+        }
+      ],
+      "explanation": "The Chernobyl reactor exploded on 26 April 1986. The year 1979 is the Three Mile Island accident in the United States, 1991 is the dissolution of the Soviet Union, and 1999 is unrelated to either event; the dates cluster because they share a nuclear theme."
+    }
+  ]
+}

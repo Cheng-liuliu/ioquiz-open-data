@@ -1,0 +1,316 @@
+{
+  "slug": "depression-test",
+  "title": "Depression Test (PHQ-9)",
+  "description": "The PHQ-9 is the nine-question depression questionnaire doctors use. Answer it privately and get your score out of 27 with what it means.",
+  "url": "https://ioquiz.com/tests/depression-test",
+  "category": "Mental Health",
+  "itemCount": 9,
+  "license": {
+    "id": "Pfizer-free-use",
+    "name": "Copyright Pfizer Inc.; no permission required to reproduce, translate, display or distribute",
+    "note": "Not covered by this repository's CC BY license. Cite the original authors."
+  },
+  "itemSource": {
+    "kind": "public_domain",
+    "name": "PHQ-9 (Kroenke, Spitzer & Williams, 2001), Pfizer Inc.",
+    "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x",
+    "license": "No permission required to reproduce, translate, display or distribute (Pfizer Inc.)",
+    "itemRange": "PHQ-9 items 1–9 (the unscored difficulty question is omitted)",
+    "note": "All nine items are reproduced word for word from the PHQ-9 form, with the standard response options and 0 to 3 scoring. Nothing was rewritten. Copyright Pfizer Inc.; free use without permission per Pfizer."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "out of 27"
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "single_choice",
+      "prompt": "Little interest or pleasure in doing things",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p1-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p1-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p1-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p1-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:1"
+      }
+    },
+    {
+      "id": "p2",
+      "type": "single_choice",
+      "prompt": "Feeling down, depressed, or hopeless",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p2-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p2-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p2-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p2-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:2"
+      }
+    },
+    {
+      "id": "p3",
+      "type": "single_choice",
+      "prompt": "Trouble falling or staying asleep, or sleeping too much",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p3-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p3-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p3-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p3-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:3"
+      }
+    },
+    {
+      "id": "p4",
+      "type": "single_choice",
+      "prompt": "Feeling tired or having little energy",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p4-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p4-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p4-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p4-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:4"
+      }
+    },
+    {
+      "id": "p5",
+      "type": "single_choice",
+      "prompt": "Poor appetite or overeating",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p5-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p5-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p5-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p5-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:5"
+      }
+    },
+    {
+      "id": "p6",
+      "type": "single_choice",
+      "prompt": "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p6-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p6-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p6-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p6-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:6"
+      }
+    },
+    {
+      "id": "p7",
+      "type": "single_choice",
+      "prompt": "Trouble concentrating on things, such as reading the newspaper or watching television",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p7-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p7-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p7-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p7-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:7"
+      }
+    },
+    {
+      "id": "p8",
+      "type": "single_choice",
+      "prompt": "Moving or speaking so slowly that other people could have noticed? Or the opposite — being so fidgety or restless that you have been moving around a lot more than usual",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p8-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p8-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p8-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p8-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:8"
+      }
+    },
+    {
+      "id": "p9",
+      "type": "single_choice",
+      "prompt": "Thoughts that you would be better off dead or of hurting yourself in some way",
+      "hint": "Over the last 2 weeks, how often have you been bothered by this?",
+      "options": [
+        {
+          "id": "p9-0",
+          "label": "Not at all",
+          "value": 0
+        },
+        {
+          "id": "p9-1",
+          "label": "Several days",
+          "value": 1
+        },
+        {
+          "id": "p9-2",
+          "label": "More than half the days",
+          "value": 2
+        },
+        {
+          "id": "p9-3",
+          "label": "Nearly every day",
+          "value": 3
+        }
+      ],
+      "source": {
+        "scale": "PHQ-9 (Kroenke, Spitzer & Williams, 2001)",
+        "itemId": "PHQ-9:9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "slug": "could-you-be-a-ceo",
+  "title": "Could You Be a CEO?",
+  "description": "This CEO quiz scores you on four things chief executives do: run the operation, set direction, hold people together and carry the risk.",
+  "url": "https://ioquiz.com/tests/could-you-be-a-ceo",
+  "category": "Career & Work",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original executive-behavior statements",
+    "url": "https://www.apa.org/topics/leadership",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All statements are original to ioquiz and describe observable executive behavior. No items from a published leadership inventory are reproduced, and no validated selection instrument is claimed."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "operator",
+        "label": "Execution",
+        "lowLabel": "Starts things",
+        "highLabel": "Finishes things"
+      },
+      {
+        "id": "visionary",
+        "label": "Direction",
+        "lowLabel": "Reacts",
+        "highLabel": "Sets the view"
+      },
+      {
+        "id": "diplomat",
+        "label": "Influence",
+        "lowLabel": "Avoids friction",
+        "highLabel": "Holds the room"
+      },
+      {
+        "id": "builder",
+        "label": "Ownership",
+        "lowLabel": "Protects position",
+        "highLabel": "Carries the risk"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I break a vague goal into steps other people can follow.",
+      "dimension": "operator",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I would rather ship something imperfect than delay it for polish.",
+      "dimension": "operator",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I notice when a process, rather than a person, is the reason work is slow.",
+      "dimension": "operator",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I keep a record of decisions so the same argument does not return.",
+      "dimension": "operator",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I often lose track of who is doing what on a shared project.",
+      "dimension": "operator",
+      "reverse": true
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I wait for someone else to set the agenda in a meeting.",
+      "dimension": "operator",
+      "reverse": true
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I start new initiatives before finishing the last one.",
+      "dimension": "operator",
+      "reverse": true
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I avoid writing things down because it feels like bureaucracy.",
+      "dimension": "operator",
+      "reverse": true
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "I can explain where a market is going in a way other people find useful.",
+      "dimension": "visionary",
+      "reverse": false
+    },
+    {
+      "id": "c10",
+      "type": "likert",
+      "prompt": "I notice a pattern before it becomes obvious to everyone else.",
+      "dimension": "visionary",
+      "reverse": false
+    },
+    {
+      "id": "c11",
+      "type": "likert",
+      "prompt": "I am willing to change direction when the evidence changes.",
+      "dimension": "visionary",
+      "reverse": false
+    },
+    {
+      "id": "c12",
+      "type": "likert",
+      "prompt": "I spend time deciding what the business should stop doing.",
+      "dimension": "visionary",
+      "reverse": false
+    },
+    {
+      "id": "c13",
+      "type": "likert",
+      "prompt": "I focus on this quarter and rarely think a year ahead.",
+      "dimension": "visionary",
+      "reverse": true
+    },
+    {
+      "id": "c14",
+      "type": "likert",
+      "prompt": "I copy what competitors do rather than form my own view.",
+      "dimension": "visionary",
+      "reverse": true
+    },
+    {
+      "id": "c15",
+      "type": "likert",
+      "prompt": "I confuse a new idea with a strategy.",
+      "dimension": "visionary",
+      "reverse": true
+    },
+    {
+      "id": "c16",
+      "type": "likert",
+      "prompt": "I avoid making a call until every piece of information is in.",
+      "dimension": "visionary",
+      "reverse": true
+    },
+    {
+      "id": "c17",
+      "type": "likert",
+      "prompt": "I can disagree with someone and keep the relationship intact.",
+      "dimension": "diplomat",
+      "reverse": false
+    },
+    {
+      "id": "c18",
+      "type": "likert",
+      "prompt": "I notice who has not spoken in a meeting.",
+      "dimension": "diplomat",
+      "reverse": false
+    },
+    {
+      "id": "c19",
+      "type": "likert",
+      "prompt": "I explain a decision in terms of what matters to the other person.",
+      "dimension": "diplomat",
+      "reverse": false
+    },
+    {
+      "id": "c20",
+      "type": "likert",
+      "prompt": "I can give hard feedback without making it personal.",
+      "dimension": "diplomat",
+      "reverse": false
+    },
+    {
+      "id": "c21",
+      "type": "likert",
+      "prompt": "I avoid conflict by agreeing in the room and complaining later.",
+      "dimension": "diplomat",
+      "reverse": true
+    },
+    {
+      "id": "c22",
+      "type": "likert",
+      "prompt": "I assume people who disagree with me are being difficult.",
+      "dimension": "diplomat",
+      "reverse": true
+    },
+    {
+      "id": "c23",
+      "type": "likert",
+      "prompt": "I need everyone to like me before I can lead them.",
+      "dimension": "diplomat",
+      "reverse": true
+    },
+    {
+      "id": "c24",
+      "type": "likert",
+      "prompt": "I let a strong personality set the direction without testing it.",
+      "dimension": "diplomat",
+      "reverse": true
+    },
+    {
+      "id": "c25",
+      "type": "likert",
+      "prompt": "I would put my own money behind a decision I believe in.",
+      "dimension": "builder",
+      "reverse": false
+    },
+    {
+      "id": "c26",
+      "type": "likert",
+      "prompt": "I look for resources I do not yet control.",
+      "dimension": "builder",
+      "reverse": false
+    },
+    {
+      "id": "c27",
+      "type": "likert",
+      "prompt": "I take responsibility when a project fails, even when the failure is shared.",
+      "dimension": "builder",
+      "reverse": false
+    },
+    {
+      "id": "c28",
+      "type": "likert",
+      "prompt": "I start small and expand once something works.",
+      "dimension": "builder",
+      "reverse": false
+    },
+    {
+      "id": "c29",
+      "type": "likert",
+      "prompt": "I wait for permission before acting on an obvious problem.",
+      "dimension": "builder",
+      "reverse": true
+    },
+    {
+      "id": "c30",
+      "type": "likert",
+      "prompt": "I avoid owning a decision in case it goes wrong.",
+      "dimension": "builder",
+      "reverse": true
+    },
+    {
+      "id": "c31",
+      "type": "likert",
+      "prompt": "I spend more time defending my budget than explaining the return.",
+      "dimension": "builder",
+      "reverse": true
+    },
+    {
+      "id": "c32",
+      "type": "likert",
+      "prompt": "I would rather inherit a working system than build one.",
+      "dimension": "builder",
+      "reverse": true
+    },
+    {
+      "id": "ceo33",
+      "type": "likert",
+      "prompt": "I can turn a vague plan into a sequence of steps people can follow.",
+      "dimension": "operator",
+      "reverse": false
+    },
+    {
+      "id": "ceo34",
+      "type": "likert",
+      "prompt": "I lose track of the details once a project gets big.",
+      "dimension": "operator",
+      "reverse": true
+    },
+    {
+      "id": "ceo35",
+      "type": "likert",
+      "prompt": "I can describe where a business should be in five years.",
+      "dimension": "visionary",
+      "reverse": false
+    },
+    {
+      "id": "ceo36",
+      "type": "likert",
+      "prompt": "I focus on this quarter and let the long term look after itself.",
+      "dimension": "visionary",
+      "reverse": true
+    },
+    {
+      "id": "ceo37",
+      "type": "likert",
+      "prompt": "I can get two people who dislike each other to work on the same thing.",
+      "dimension": "diplomat",
+      "reverse": false
+    },
+    {
+      "id": "ceo38",
+      "type": "likert",
+      "prompt": "I let conflicts between colleagues sort themselves out.",
+      "dimension": "diplomat",
+      "reverse": true
+    },
+    {
+      "id": "ceo39",
+      "type": "likert",
+      "prompt": "I would rather build something that outlasts my involvement.",
+      "dimension": "builder",
+      "reverse": false
+    },
+    {
+      "id": "ceo40",
+      "type": "likert",
+      "prompt": "I would rather join something already built than start one.",
+      "dimension": "builder",
+      "reverse": true
+    }
+  ]
+}

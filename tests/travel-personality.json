@@ -1,0 +1,1037 @@
+{
+  "slug": "travel-personality",
+  "title": "Travel Personality Quiz",
+  "description": "This travel personality quiz turns your trip decisions into an adventure level and one of four traveler types.",
+  "url": "https://ioquiz.com/tests/travel-personality",
+  "category": "Fun Quizzes",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original everyday travel scenarios",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All questions, options and copy are original to this site; no published scale items are reproduced and no validated instrument is claimed."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "points"
+  },
+  "questions": [
+    {
+      "id": "t1",
+      "type": "single_choice",
+      "prompt": "The flight is booked. What goes into your calendar first?",
+      "topic": "Arrival planning",
+      "options": [
+        {
+          "id": "a",
+          "label": "A list of reliable restaurants near the hotel",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Two or three places I want to see",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A walking route through a neighborhood I do not know",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Nothing. I will find out when I get there",
+          "value": 3
+        }
+      ],
+      "explanation": "This item looks at how much structure you want before a trip has even started."
+    },
+    {
+      "id": "t2",
+      "type": "single_choice",
+      "prompt": "You have one free afternoon in a city you have never visited.",
+      "topic": "Free time",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay near the hotel and keep it easy",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Visit one well-known sight, then head back",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Take local transit somewhere without a fixed stop",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Follow the first interesting street and see where it goes",
+          "value": 3
+        }
+      ],
+      "explanation": "An unclaimed afternoon shows whether you reach for a plan or for the street."
+    },
+    {
+      "id": "t3",
+      "type": "single_choice",
+      "prompt": "A local invites you to a family dinner. Your reaction?",
+      "topic": "Local invitations",
+      "options": [
+        {
+          "id": "a",
+          "label": "Politely find a reason to decline",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Go, but keep the evening short",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Go and bring something from my own kitchen",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Go, stay late, and help clear up",
+          "value": 3
+        }
+      ],
+      "explanation": "An invitation into someone's home is the clearest test of how far you will step in."
+    },
+    {
+      "id": "t4",
+      "type": "single_choice",
+      "prompt": "Your luggage is half full the night before you leave.",
+      "topic": "Packing",
+      "options": [
+        {
+          "id": "a",
+          "label": "Repack until every item has a planned use",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Add the just-in-case things I always rely on",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Leave room for whatever I find along the way",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Cut it down further and sort out the rest there",
+          "value": 3
+        }
+      ],
+      "explanation": "Packing reveals how much uncertainty you are willing to carry into a trip."
+    },
+    {
+      "id": "t5",
+      "type": "single_choice",
+      "prompt": "The place you booked turns out to be nothing like the photos.",
+      "topic": "When plans change",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask to move somewhere predictable",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Stay, but keep my expectations low",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask the owner what the neighborhood is really like",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Treat it as part of the story and settle in",
+          "value": 3
+        }
+      ],
+      "explanation": "A broken expectation shows whether you repair the plan or abandon it."
+    },
+    {
+      "id": "t6",
+      "type": "single_choice",
+      "prompt": "A suggested itinerary has every hour filled. How does that land?",
+      "topic": "Itineraries",
+      "options": [
+        {
+          "id": "a",
+          "label": "Perfect. I would rather know what is coming",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Useful, as long as one afternoon stays free",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Too tight. I want room to follow a recommendation",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I would throw it out and start from scratch",
+          "value": 3
+        }
+      ],
+      "explanation": "A fully booked day separates people who want certainty from people who want gaps."
+    },
+    {
+      "id": "t7",
+      "type": "single_choice",
+      "prompt": "A small restaurant has no menu in a language you can read.",
+      "topic": "Food and language",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for somewhere with a familiar menu",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Order the dish I can recognize from a photo",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Point at what the next table is having",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Ask the cook to choose and see what arrives",
+          "value": 3
+        }
+      ],
+      "explanation": "An unreadable menu is a small, everyday version of an unfamiliar situation."
+    },
+    {
+      "id": "t8",
+      "type": "single_choice",
+      "prompt": "A rainstorm cancels the one thing you came to see.",
+      "topic": "Bad weather",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fall back on the indoor plan I made earlier",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Go to a museum I had on a shortlist",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask someone nearby what they do on a wet day",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take it as a sign to wander somewhere else entirely",
+          "value": 3
+        }
+      ],
+      "explanation": "Weather is the classic unplannable event, and the fallback says a lot."
+    },
+    {
+      "id": "t9",
+      "type": "single_choice",
+      "prompt": "Someone suggests a six-hour detour to a town you have never heard of.",
+      "topic": "Detours",
+      "options": [
+        {
+          "id": "a",
+          "label": "No. It would unsettle the rest of the trip",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Only if we can confirm the return transport",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Probably, if there is time to spare",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Yes, and I would want to stay the night",
+          "value": 3
+        }
+      ],
+      "explanation": "The cost of a detour is time, and this item asks what you will trade for novelty."
+    },
+    {
+      "id": "t10",
+      "type": "single_choice",
+      "prompt": "The group wants to split up for the day.",
+      "topic": "Traveling with others",
+      "options": [
+        {
+          "id": "a",
+          "label": "I would rather keep the group together",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "I split off, but with a fixed meeting time",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "I take the part of town nobody else chose",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I go alone with no plan and no meeting time",
+          "value": 3
+        }
+      ],
+      "explanation": "Going off alone changes how much of a place you have to negotiate with other people."
+    },
+    {
+      "id": "t11",
+      "type": "single_choice",
+      "prompt": "You are choosing where to stay for a four-night trip.",
+      "topic": "Where to stay",
+      "options": [
+        {
+          "id": "a",
+          "label": "A chain hotel I know I can rely on",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A well-reviewed place near the main sights",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A small guesthouse in a residential area",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Whatever the person I met on the way recommends",
+          "value": 3
+        }
+      ],
+      "explanation": "Accommodation sets the boundary between the familiar and the local for a whole trip."
+    },
+    {
+      "id": "t12",
+      "type": "single_choice",
+      "prompt": "A street performance starts a crowd near your table.",
+      "topic": "Unexpected events",
+      "options": [
+        {
+          "id": "a",
+          "label": "Move somewhere quieter",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watch for a few minutes and then carry on",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Stay until it finishes and talk to someone about it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Join in if they invite the crowd to",
+          "value": 3
+        }
+      ],
+      "explanation": "An interruption you did not ask for is a small test of how you handle surprise."
+    },
+    {
+      "id": "t13",
+      "type": "single_choice",
+      "prompt": "Your phone dies halfway through a day out.",
+      "topic": "Getting around",
+      "options": [
+        {
+          "id": "a",
+          "label": "Head back to the hotel to recharge and reset",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Follow the paper map I brought with me",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask for directions and keep going",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take whichever turn looks interesting",
+          "value": 3
+        }
+      ],
+      "explanation": "Losing navigation removes a plan without asking, and leaves you with the place itself."
+    },
+    {
+      "id": "t14",
+      "type": "single_choice",
+      "prompt": "You have a free morning and no plans at all.",
+      "topic": "Unstructured time",
+      "options": [
+        {
+          "id": "a",
+          "label": "Book something reliable so the morning is not wasted",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Return to the place I liked yesterday",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Walk to a different neighborhood for breakfast",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Leave the door and decide at the corner",
+          "value": 3
+        }
+      ],
+      "explanation": "Empty time is where a preference for structure becomes most visible."
+    },
+    {
+      "id": "t15",
+      "type": "single_choice",
+      "prompt": "A shop sells something you cannot identify and cannot easily take home.",
+      "topic": "Souvenirs",
+      "options": [
+        {
+          "id": "a",
+          "label": "I do not buy things I cannot account for",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Take a photo and look it up later",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask what it is for and probably buy it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Buy it and work out its use on the trip",
+          "value": 3
+        }
+      ],
+      "explanation": "Buying an object with no known use is a small bet on a story instead of a plan."
+    },
+    {
+      "id": "t16",
+      "type": "single_choice",
+      "prompt": "The return flight is a week away and everything is going well.",
+      "topic": "Changing plans",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the schedule I set at the start",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Make one small change and keep the rest",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Move a couple of days to somewhere new",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Consider staying longer and changing the flight",
+          "value": 3
+        }
+      ],
+      "explanation": "A working plan is harder to change than a broken one, which is what this asks about."
+    },
+    {
+      "id": "t17",
+      "type": "single_choice",
+      "prompt": "A stranger asks where you are from and offers a recommendation.",
+      "topic": "Local advice",
+      "options": [
+        {
+          "id": "a",
+          "label": "Thank them and stay with my own plan",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Note it down in case it fits later",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Go, but check the route first",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Go there that afternoon",
+          "value": 3
+        }
+      ],
+      "explanation": "Unsolicited local advice only matters if you are willing to act on it quickly."
+    },
+    {
+      "id": "t18",
+      "type": "single_choice",
+      "prompt": "You are packing for a trip with no fixed return date.",
+      "topic": "Open-ended trips",
+      "options": [
+        {
+          "id": "a",
+          "label": "That sounds stressful. I would set a date first",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Set a rough date and a loose budget",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Plan the first week only",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take a bag and sort the rest out as I go",
+          "value": 3
+        }
+      ],
+      "explanation": "An open-ended trip removes the outer structure most people use to plan everything else."
+    },
+    {
+      "id": "t19",
+      "type": "single_choice",
+      "prompt": "The group cannot agree on dinner. What do you do?",
+      "topic": "Group decisions",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pick the place with the fewest complaints",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Suggest the restaurant we already walked past",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Offer to find a place the locals seem to use",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Set off alone and eat wherever I end up",
+          "value": 3
+        }
+      ],
+      "explanation": "A small shared decision shows whether you optimize for agreement or for the place."
+    },
+    {
+      "id": "t20",
+      "type": "single_choice",
+      "prompt": "You get home. What do you keep from the trip?",
+      "topic": "After the trip",
+      "options": [
+        {
+          "id": "a",
+          "label": "The photos, sorted, and the receipts filed",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "One or two objects on a shelf",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A notebook of places and conversations",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "A few new contacts and no fixed plan to return",
+          "value": 3
+        }
+      ],
+      "explanation": "What you bring back says something about whether a trip is a record or an opening."
+    },
+    {
+      "id": "t21",
+      "type": "single_choice",
+      "prompt": "You have a long layover.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find the lounge",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Walk the terminal",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Leave the airport if there is time",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Ask locally where to eat",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t22",
+      "type": "single_choice",
+      "prompt": "You arrive in a city with no plan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Book something on the spot",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Walk the main street",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ask the hotel what they would do",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Follow a local's recommendation",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t23",
+      "type": "single_choice",
+      "prompt": "A famous local dish looks strange to you.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Skip it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Try a bite of someone else's",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Order it",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Order it and ask how it is made",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t24",
+      "type": "single_choice",
+      "prompt": "Your flight is canceled.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Call the airline and wait for the next one",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Look for a hotel nearby",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Rebook and explore the city",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Take a train somewhere else instead",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t25",
+      "type": "single_choice",
+      "prompt": "A friend wants a resort; you want a city.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Take the resort",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Take the resort, with one day in the city",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Split the trip evenly",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Talk them into the city",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t26",
+      "type": "single_choice",
+      "prompt": "Packing for a week:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Packed two days early, from a list",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Pack the night before",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Pack light and buy what I need",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "One bag, no plan",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t27",
+      "type": "single_choice",
+      "prompt": "Someone you met yesterday invites you to stay two extra days.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say no; my plans are set",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Think about it and check my booking",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Say yes and change the booking",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Say yes and cancel the rest of the trip",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t28",
+      "type": "single_choice",
+      "prompt": "It is your last day and there is time for one thing.",
+      "options": [
+        {
+          "id": "a",
+          "label": "The museum everyone recommends",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Both, quickly",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "The local market",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Neither, something not in the guidebook",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t29",
+      "type": "single_choice",
+      "prompt": "You get lost on the way somewhere.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Open maps",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ask someone",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Keep walking",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Follow the noise",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t30",
+      "type": "single_choice",
+      "prompt": "A five-hour bus ride.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sleep",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watch the road",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Talk to the person next to me",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Get off at an unplanned stop",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t31",
+      "type": "single_choice",
+      "prompt": "Travel insurance, honestly:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Always",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Usually",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Sometimes",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Rarely",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t32",
+      "type": "single_choice",
+      "prompt": "The best part of a trip is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Coming home",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The first meal",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A day with no plan",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Something going wrong and being fixed",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t33",
+      "type": "single_choice",
+      "prompt": "A famous viewpoint has a long line.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Get in line",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Come back later",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Find another view",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Ask where locals go instead",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t34",
+      "type": "single_choice",
+      "prompt": "You have a day train pass and no plan.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay in and rest",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Ride along and stay near the station",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Pick a town on the map",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Get off wherever looks good",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t35",
+      "type": "single_choice",
+      "prompt": "Street food:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Avoid it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Try one thing",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Eat where the line is",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Eat everything",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "t36",
+      "type": "single_choice",
+      "prompt": "On the way home, you feel:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Relieved",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Tired",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Ready to plan the next one",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Wish I had stayed longer",
+          "value": 3
+        }
+      ]
+    }
+  ]
+}

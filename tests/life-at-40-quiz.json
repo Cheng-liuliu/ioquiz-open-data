@@ -1,0 +1,340 @@
+{
+  "slug": "life-at-40-quiz",
+  "title": "What Will Your Life Look Like at 40?",
+  "description": "This just-for-fun quiz turns your choices into a picture of what your life could look like at 40, from home to work to friends.",
+  "url": "https://ioquiz.com/tests/life-at-40-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original entertainment statements written for ioquiz",
+    "license": "Site original content",
+    "note": "All forty statements and four portraits were written for this site. Sources under Methodology are cited for the general idea that people picture lives in story-like shapes, not as validation for this quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How accurate is this description of you lately?",
+    "dimensions": [
+      {
+        "id": "steady",
+        "label": "The Steady Base",
+        "lowLabel": "Flexible",
+        "highLabel": "Settled rhythm"
+      },
+      {
+        "id": "chaptered",
+        "label": "The Late Bloomer",
+        "lowLabel": "One long line",
+        "highLabel": "New chapters"
+      },
+      {
+        "id": "table",
+        "label": "The Full House",
+        "lowLabel": "Small circle",
+        "highLabel": "People at the center"
+      },
+      {
+        "id": "openroad",
+        "label": "The Open Road",
+        "lowLabel": "Commitments first",
+        "highLabel": "Room to move"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "f1",
+      "type": "likert",
+      "prompt": "A predictable week sounds comfortable rather than dull.",
+      "dimension": "steady",
+      "reverse": false
+    },
+    {
+      "id": "f2",
+      "type": "likert",
+      "prompt": "I like having a place I come back to.",
+      "dimension": "steady",
+      "reverse": false
+    },
+    {
+      "id": "f3",
+      "type": "likert",
+      "prompt": "A routine I chose is easier than constant deciding.",
+      "dimension": "steady",
+      "reverse": false
+    },
+    {
+      "id": "f4",
+      "type": "likert",
+      "prompt": "I would rather know roughly what next year looks like.",
+      "dimension": "steady",
+      "reverse": false
+    },
+    {
+      "id": "f5",
+      "type": "likert",
+      "prompt": "Small repeated rituals are worth keeping.",
+      "dimension": "steady",
+      "reverse": false
+    },
+    {
+      "id": "f6",
+      "type": "likert",
+      "prompt": "Too much predictability makes me restless.",
+      "dimension": "steady",
+      "reverse": true
+    },
+    {
+      "id": "f7",
+      "type": "likert",
+      "prompt": "I would rather keep my options open than settle a routine.",
+      "dimension": "steady",
+      "reverse": true
+    },
+    {
+      "id": "f8",
+      "type": "likert",
+      "prompt": "A fixed weekly shape feels limiting to me.",
+      "dimension": "steady",
+      "reverse": true
+    },
+    {
+      "id": "f9",
+      "type": "likert",
+      "prompt": "I get bored when things stay the same for a long stretch.",
+      "dimension": "steady",
+      "reverse": true
+    },
+    {
+      "id": "f10",
+      "type": "likert",
+      "prompt": "I prefer to decide each week from scratch.",
+      "dimension": "steady",
+      "reverse": true
+    },
+    {
+      "id": "f11",
+      "type": "likert",
+      "prompt": "I can imagine starting something quite different later on.",
+      "dimension": "chaptered",
+      "reverse": false
+    },
+    {
+      "id": "f12",
+      "type": "likert",
+      "prompt": "Changing direction does not feel like starting over.",
+      "dimension": "chaptered",
+      "reverse": false
+    },
+    {
+      "id": "f13",
+      "type": "likert",
+      "prompt": "I like the idea of distinct chapters rather than one long line.",
+      "dimension": "chaptered",
+      "reverse": false
+    },
+    {
+      "id": "f14",
+      "type": "likert",
+      "prompt": "A new skill taken up years from now sounds appealing.",
+      "dimension": "chaptered",
+      "reverse": false
+    },
+    {
+      "id": "f15",
+      "type": "likert",
+      "prompt": "I am comfortable not knowing what I will be into later.",
+      "dimension": "chaptered",
+      "reverse": false
+    },
+    {
+      "id": "f16",
+      "type": "likert",
+      "prompt": "I would rather follow one path all the way through.",
+      "dimension": "chaptered",
+      "reverse": true
+    },
+    {
+      "id": "f17",
+      "type": "likert",
+      "prompt": "A big change of direction would feel like losing ground.",
+      "dimension": "chaptered",
+      "reverse": true
+    },
+    {
+      "id": "f18",
+      "type": "likert",
+      "prompt": "I prefer to build on what I already know.",
+      "dimension": "chaptered",
+      "reverse": true
+    },
+    {
+      "id": "f19",
+      "type": "likert",
+      "prompt": "Starting again in a new field does not appeal to me.",
+      "dimension": "chaptered",
+      "reverse": true
+    },
+    {
+      "id": "f20",
+      "type": "likert",
+      "prompt": "Continuity matters more to me than reinvention.",
+      "dimension": "chaptered",
+      "reverse": true
+    },
+    {
+      "id": "f21",
+      "type": "likert",
+      "prompt": "A life with regular people around the table appeals to me.",
+      "dimension": "table",
+      "reverse": false
+    },
+    {
+      "id": "f22",
+      "type": "likert",
+      "prompt": "I would plan a week around seeing people I care about.",
+      "dimension": "table",
+      "reverse": false
+    },
+    {
+      "id": "f23",
+      "type": "likert",
+      "prompt": "Shared meals and small traditions matter more than big events.",
+      "dimension": "table",
+      "reverse": false
+    },
+    {
+      "id": "f24",
+      "type": "likert",
+      "prompt": "I like the idea of being nearby for the people close to me.",
+      "dimension": "table",
+      "reverse": false
+    },
+    {
+      "id": "f25",
+      "type": "likert",
+      "prompt": "A full house feels welcoming rather than exhausting.",
+      "dimension": "table",
+      "reverse": false
+    },
+    {
+      "id": "f26",
+      "type": "likert",
+      "prompt": "I would rather keep my time mostly to myself.",
+      "dimension": "table",
+      "reverse": true
+    },
+    {
+      "id": "f27",
+      "type": "likert",
+      "prompt": "Frequent gatherings sound like a lot of energy.",
+      "dimension": "table",
+      "reverse": true
+    },
+    {
+      "id": "f28",
+      "type": "likert",
+      "prompt": "I prefer a very small circle and plenty of space.",
+      "dimension": "table",
+      "reverse": true
+    },
+    {
+      "id": "f29",
+      "type": "likert",
+      "prompt": "Regular shared plans feel like an obligation.",
+      "dimension": "table",
+      "reverse": true
+    },
+    {
+      "id": "f30",
+      "type": "likert",
+      "prompt": "Being nearby for others is not central to how I picture a week.",
+      "dimension": "table",
+      "reverse": true
+    },
+    {
+      "id": "f31",
+      "type": "likert",
+      "prompt": "Keeping room to change my mind matters to me.",
+      "dimension": "openroad",
+      "reverse": false
+    },
+    {
+      "id": "f32",
+      "type": "likert",
+      "prompt": "I would leave a slot open rather than fill the calendar.",
+      "dimension": "openroad",
+      "reverse": false
+    },
+    {
+      "id": "f33",
+      "type": "likert",
+      "prompt": "Few fixed commitments sounds like freedom.",
+      "dimension": "openroad",
+      "reverse": false
+    },
+    {
+      "id": "f34",
+      "type": "likert",
+      "prompt": "I like plans that can be undone without much cost.",
+      "dimension": "openroad",
+      "reverse": false
+    },
+    {
+      "id": "f35",
+      "type": "likert",
+      "prompt": "Being able to pick up and go is worth keeping.",
+      "dimension": "openroad",
+      "reverse": false
+    },
+    {
+      "id": "f36",
+      "type": "likert",
+      "prompt": "I prefer commitments that tie things down clearly.",
+      "dimension": "openroad",
+      "reverse": true
+    },
+    {
+      "id": "f37",
+      "type": "likert",
+      "prompt": "A full calendar feels productive rather than crowded.",
+      "dimension": "openroad",
+      "reverse": true
+    },
+    {
+      "id": "f38",
+      "type": "likert",
+      "prompt": "I would rather have things settled than reversible.",
+      "dimension": "openroad",
+      "reverse": true
+    },
+    {
+      "id": "f39",
+      "type": "likert",
+      "prompt": "Open-ended plans make me uneasy.",
+      "dimension": "openroad",
+      "reverse": true
+    },
+    {
+      "id": "f40",
+      "type": "likert",
+      "prompt": "Long commitments are easier than keeping options open.",
+      "dimension": "openroad",
+      "reverse": true
+    }
+  ]
+}

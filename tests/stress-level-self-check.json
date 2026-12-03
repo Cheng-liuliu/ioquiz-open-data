@@ -1,0 +1,177 @@
+{
+  "slug": "stress-level-self-check",
+  "title": "Stress Level Test",
+  "description": "This stress level test measures how stressed you have felt over the last two weeks and gives you a score and level.",
+  "url": "https://ioquiz.com/tests/stress-level-self-check",
+  "category": "Mental Health",
+  "itemCount": 20,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Original self-reflection items written for ioquiz",
+    "license": "Site original content",
+    "note": "All 20 items are original to ioquiz and are not the validated Perceived Stress Scale. Items were written for this site after reviewing the appraisal-and-stress literature. No published scale items, wording, scoring key or thresholds are reproduced, and the source material is cited as background only. Do not reproduce the Perceived Stress Scale items here."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Very often"
+    ],
+    "scaleHint": "In the last two weeks, how often has this been true?",
+    "lowLabel": "Calm",
+    "highLabel": "Overloaded",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "My to-do list has felt longer than the hours in the day.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I have woken up feeling restored.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "Things have piled up faster than I could deal with them.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "My shoulders or jaw have been tight without my noticing.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "I have had enough time for the things that mattered.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "My head has stayed busy when I tried to rest.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I have felt in charge of how my days went.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "I have been more tired than the amount of sleep would explain.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I have said yes to more than I could fit in.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "I have had evenings that were genuinely my own.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "I have not known what the next week would look like until it arrived.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "My appetite has stayed steady through the last two weeks.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s13",
+      "type": "likert",
+      "prompt": "I have kept up with what other people were waiting on.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s14",
+      "type": "likert",
+      "prompt": "I have answered messages at hours I meant to be off.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s15",
+      "type": "likert",
+      "prompt": "I have been able to change the things that were bothering me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s16",
+      "type": "likert",
+      "prompt": "I have had headaches or an unsettled stomach on busy days.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s17",
+      "type": "likert",
+      "prompt": "I have turned down things that would not have fit.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s18",
+      "type": "likert",
+      "prompt": "I have worked through breaks I meant to take.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "s19",
+      "type": "likert",
+      "prompt": "Small setbacks have stayed in proportion.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "s20",
+      "type": "likert",
+      "prompt": "I have had energy left for things I enjoy.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

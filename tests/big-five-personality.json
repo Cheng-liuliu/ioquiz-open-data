@@ -1,0 +1,618 @@
+{
+  "slug": "big-five-personality",
+  "title": "Big Five Personality Test",
+  "description": "This Big Five personality test scores you on openness, conscientiousness, extraversion, agreeableness and neuroticism, the model research uses most.",
+  "url": "https://ioquiz.com/tests/big-five-personality",
+  "category": "Personality",
+  "itemCount": 50,
+  "license": {
+    "id": "Public-Domain",
+    "name": "Public domain (International Personality Item Pool)",
+    "note": "Cite Goldberg et al. and the IPIP."
+  },
+  "itemSource": {
+    "kind": "public_domain",
+    "name": "IPIP Big-Five Factor Markers (IPIP-50), Goldberg (1992)",
+    "url": "https://ipip.ori.org/newBigFive5broadKey.htm",
+    "license": "Public domain (IPIP; commercial use permitted)",
+    "itemRange": "IPIP-50, items 1–50 (all five domains)",
+    "note": "All 50 items are verbatim public-domain IPIP items with their original keying; the Neuroticism domain uses the Emotional Stability keying reversed, as published. No items were rewritten."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "openness",
+        "label": "Openness to experience",
+        "lowLabel": "Practical",
+        "highLabel": "Curious"
+      },
+      {
+        "id": "conscientiousness",
+        "label": "Conscientiousness",
+        "lowLabel": "Flexible",
+        "highLabel": "Organized"
+      },
+      {
+        "id": "extraversion",
+        "label": "Extraversion",
+        "lowLabel": "Reserved",
+        "highLabel": "Outgoing"
+      },
+      {
+        "id": "agreeableness",
+        "label": "Agreeableness",
+        "lowLabel": "Direct",
+        "highLabel": "Accommodating"
+      },
+      {
+        "id": "neuroticism",
+        "label": "Emotional reactivity",
+        "lowLabel": "Even",
+        "highLabel": "Reactive"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "o1",
+      "type": "likert",
+      "prompt": "I have a rich vocabulary.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:1"
+      }
+    },
+    {
+      "id": "o2",
+      "type": "likert",
+      "prompt": "I have a vivid imagination.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:2"
+      }
+    },
+    {
+      "id": "o3",
+      "type": "likert",
+      "prompt": "I have excellent ideas.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:3"
+      }
+    },
+    {
+      "id": "o4",
+      "type": "likert",
+      "prompt": "I am quick to understand things.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:4"
+      }
+    },
+    {
+      "id": "o5",
+      "type": "likert",
+      "prompt": "I use difficult words.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:5"
+      }
+    },
+    {
+      "id": "o6",
+      "type": "likert",
+      "prompt": "I spend time reflecting on things.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:6"
+      }
+    },
+    {
+      "id": "o7",
+      "type": "likert",
+      "prompt": "I am full of ideas.",
+      "dimension": "openness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:7"
+      }
+    },
+    {
+      "id": "o8",
+      "type": "likert",
+      "prompt": "I have difficulty understanding abstract ideas.",
+      "dimension": "openness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:m1"
+      }
+    },
+    {
+      "id": "o9",
+      "type": "likert",
+      "prompt": "I am not interested in abstract ideas.",
+      "dimension": "openness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:m2"
+      }
+    },
+    {
+      "id": "o10",
+      "type": "likert",
+      "prompt": "I do not have a good imagination.",
+      "dimension": "openness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:openness:m3"
+      }
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I am always prepared.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:1"
+      }
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I pay attention to details.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:2"
+      }
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I get chores done right away.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:3"
+      }
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I like order.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:4"
+      }
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "I follow a schedule.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:5"
+      }
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I am exacting in my work.",
+      "dimension": "conscientiousness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:6"
+      }
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I leave my belongings around.",
+      "dimension": "conscientiousness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:m1"
+      }
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I make a mess of things.",
+      "dimension": "conscientiousness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:m2"
+      }
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "I often forget to put things back in their proper place.",
+      "dimension": "conscientiousness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:m3"
+      }
+    },
+    {
+      "id": "c10",
+      "type": "likert",
+      "prompt": "I shirk my duties.",
+      "dimension": "conscientiousness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:conscientiousness:m4"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "I am the life of the party.",
+      "dimension": "extraversion",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:1"
+      }
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I feel comfortable around people.",
+      "dimension": "extraversion",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:2"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I start conversations.",
+      "dimension": "extraversion",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:3"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "I talk to a lot of different people at parties.",
+      "dimension": "extraversion",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:4"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I don't mind being the center of attention.",
+      "dimension": "extraversion",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:5"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I don't talk a lot.",
+      "dimension": "extraversion",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:m1"
+      }
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I keep in the background.",
+      "dimension": "extraversion",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:m2"
+      }
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "I have little to say.",
+      "dimension": "extraversion",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:m3"
+      }
+    },
+    {
+      "id": "e9",
+      "type": "likert",
+      "prompt": "I don't like to draw attention to myself.",
+      "dimension": "extraversion",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:m4"
+      }
+    },
+    {
+      "id": "e10",
+      "type": "likert",
+      "prompt": "I am quiet around strangers.",
+      "dimension": "extraversion",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:extraversion:m5"
+      }
+    },
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "I am interested in people.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:1"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "I sympathize with others' feelings.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:2"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "I have a soft heart.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:3"
+      }
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "I take time out for others.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:4"
+      }
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "I feel others' emotions.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:5"
+      }
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "I make people feel at ease.",
+      "dimension": "agreeableness",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:6"
+      }
+    },
+    {
+      "id": "a7",
+      "type": "likert",
+      "prompt": "I am not really interested in others.",
+      "dimension": "agreeableness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:m1"
+      }
+    },
+    {
+      "id": "a8",
+      "type": "likert",
+      "prompt": "I insult people.",
+      "dimension": "agreeableness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:m2"
+      }
+    },
+    {
+      "id": "a9",
+      "type": "likert",
+      "prompt": "I am not interested in other people's problems.",
+      "dimension": "agreeableness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:m3"
+      }
+    },
+    {
+      "id": "a10",
+      "type": "likert",
+      "prompt": "I feel little concern for others.",
+      "dimension": "agreeableness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:agreeableness:m4"
+      }
+    },
+    {
+      "id": "n1",
+      "type": "likert",
+      "prompt": "I am relaxed most of the time.",
+      "dimension": "neuroticism",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:1"
+      }
+    },
+    {
+      "id": "n2",
+      "type": "likert",
+      "prompt": "I seldom feel blue.",
+      "dimension": "neuroticism",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:2"
+      }
+    },
+    {
+      "id": "n3",
+      "type": "likert",
+      "prompt": "I get stressed out easily.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m1"
+      }
+    },
+    {
+      "id": "n4",
+      "type": "likert",
+      "prompt": "I worry about things.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m2"
+      }
+    },
+    {
+      "id": "n5",
+      "type": "likert",
+      "prompt": "I am easily disturbed.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m3"
+      }
+    },
+    {
+      "id": "n6",
+      "type": "likert",
+      "prompt": "I get upset easily.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m4"
+      }
+    },
+    {
+      "id": "n7",
+      "type": "likert",
+      "prompt": "I change my mood a lot.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m5"
+      }
+    },
+    {
+      "id": "n8",
+      "type": "likert",
+      "prompt": "I have frequent mood swings.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m6"
+      }
+    },
+    {
+      "id": "n9",
+      "type": "likert",
+      "prompt": "I get irritated easily.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m7"
+      }
+    },
+    {
+      "id": "n10",
+      "type": "likert",
+      "prompt": "I often feel blue.",
+      "dimension": "neuroticism",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-50 (Goldberg, 1992)",
+        "itemId": "IPIP50:emotional_stability:m8"
+      }
+    }
+  ]
+}

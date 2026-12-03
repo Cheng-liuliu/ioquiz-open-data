@@ -1,0 +1,620 @@
+{
+  "slug": "dnd-alignment-test",
+  "title": "DnD Alignment Test",
+  "description": "This DnD alignment test uses everyday dilemmas to place you on the nine-square chart, from Lawful Good to Chaotic Evil.",
+  "url": "https://ioquiz.com/tests/dnd-alignment-test",
+  "category": "Personality",
+  "itemCount": 18,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Nine alignments of the classic alignment grid",
+    "license": "Original items",
+    "note": "The nine alignments come from a long-standing role-playing convention. All scenarios and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "lawful_good",
+        "label": "Lawful Good"
+      },
+      {
+        "id": "neutral_good",
+        "label": "Neutral Good"
+      },
+      {
+        "id": "chaotic_good",
+        "label": "Chaotic Good"
+      },
+      {
+        "id": "lawful_neutral",
+        "label": "Lawful Neutral"
+      },
+      {
+        "id": "true_neutral",
+        "label": "True Neutral"
+      },
+      {
+        "id": "chaotic_neutral",
+        "label": "Chaotic Neutral"
+      },
+      {
+        "id": "lawful_evil",
+        "label": "Lawful Evil"
+      },
+      {
+        "id": "neutral_evil",
+        "label": "Neutral Evil"
+      },
+      {
+        "id": "chaotic_evil",
+        "label": "Chaotic Evil"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single_choice",
+      "prompt": "You find a wallet with $300 and an ID in your office parking lot. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hand it to the front desk and write it in the lost property log. That is the procedure.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "b",
+          "label": "Turn it in through the proper channel, and make sure the owner knows exactly who to thank.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "c",
+          "label": "Pocket the cash, then mail the wallet back so nobody can say I kept it.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "d",
+          "label": "Leave it on a ledge where its owner might find it and get on with my day.",
+          "value": 1,
+          "dimension": "true_neutral"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "type": "single_choice",
+      "prompt": "A coworker suggests an untested method that skips the team's usual process. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Try it. Process is boring, and I want to see what happens.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "b",
+          "label": "Back it. If the old process is slowing people down, it should go.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "c",
+          "label": "Ask for a small, supervised trial, so the team is protected if it fails.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "d",
+          "label": "Stick to the documented process. Changes go through approval.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "type": "single_choice",
+      "prompt": "Your neighbor plays loud music at 1 a.m. for the third time. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check the building rules, then send the landlord a written notice.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "b",
+          "label": "Knock and ask kindly. They probably have no idea how far it carries.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "c",
+          "label": "Put in earplugs. It is not worth the trouble.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "d",
+          "label": "Wait until 6 a.m. and play something louder. Payback is fun.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "type": "single_choice",
+      "prompt": "The waiter undercharges your table by $40 and nobody notices. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say nothing and enjoy the free dinner.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "b",
+          "label": "Point it out right away. It is the honest thing to do.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "c",
+          "label": "Pay what is printed. The restaurant's system is their responsibility.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "d",
+          "label": "Decide on the spot, depending on my mood and how the service was.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "type": "single_choice",
+      "prompt": "Your boss orders you to follow a rule that clearly hurts a customer. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Follow it for now, and file a formal request to get the rule changed.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "b",
+          "label": "Quietly find a way to help the customer inside what I am allowed to do.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "c",
+          "label": "Follow it to the letter and make sure no blame lands on me.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "d",
+          "label": "Ignore the rule and do right by the customer. I will deal with the fallout later.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "type": "single_choice",
+      "prompt": "A stranger on the street asks for money for a bus ticket. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give a few dollars. It costs me little and it helps.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "b",
+          "label": "Give if I have spare change. I do not think about it much either way.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "c",
+          "label": "Hand over whatever is in my pocket, or keep walking, depending on my mood.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "d",
+          "label": "Offer to buy the ticket myself, and ask if they need anything else.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "type": "single_choice",
+      "prompt": "You could easily take credit for a team idea that nobody claimed. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Take it. The idea was just lying there.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "b",
+          "label": "Give the credit out loud to the quiet person who said it, even if the boss is annoyed.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "c",
+          "label": "Claim it through official channels, so it is on record in my favor.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "d",
+          "label": "Share it and name the whole team. Everyone benefits.",
+          "value": 1,
+          "dimension": "neutral_good"
+        }
+      ]
+    },
+    {
+      "id": "a8",
+      "type": "single_choice",
+      "prompt": "A friend invites you to sneak into a closed park to watch the sunrise. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Go, as long as nobody gets hurt, and pick up any litter on the way out.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "b",
+          "label": "Absolutely. Dodging rules is half the fun.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "c",
+          "label": "No. The park is closed, so I will go when it opens.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "d",
+          "label": "No, but I will remember who suggested it, in case it is useful someday.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        }
+      ]
+    },
+    {
+      "id": "a9",
+      "type": "single_choice",
+      "prompt": "Your group project partner has not replied to a single message. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Do my half in an odd way that nobody expects, and see how it lands.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "b",
+          "label": "Let them fail and make sure the teacher knows exactly whose fault it is.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "c",
+          "label": "Do the minimum and put my name first.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "d",
+          "label": "Check in, because something may be going on, and offer to split the work.",
+          "value": 1,
+          "dimension": "neutral_good"
+        }
+      ]
+    },
+    {
+      "id": "a10",
+      "type": "single_choice",
+      "prompt": "You are put in charge of a small team for the first time. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enjoy it: shake things up and watch a few people squirm.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "b",
+          "label": "Set a clear chain of command, with the rewards flowing up to me.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "c",
+          "label": "Set clear rules and make sure every person gets the support they need.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "d",
+          "label": "Throw out the schedule. We will figure it out as we go.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        }
+      ]
+    },
+    {
+      "id": "a11",
+      "type": "single_choice",
+      "prompt": "A friend is spreading a rumor about someone you dislike, and it is probably false. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spread it further. They had it coming.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "b",
+          "label": "Keep it in my back pocket for when it is useful.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "c",
+          "label": "Tell my friend gently that it may not be true, and why it matters.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "d",
+          "label": "Correct it firmly, and tell the person being talked about.",
+          "value": 1,
+          "dimension": "lawful_good"
+        }
+      ]
+    },
+    {
+      "id": "a12",
+      "type": "single_choice",
+      "prompt": "The group chat is split on a plan, and your vote decides it. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stay out of it. I will go along with whatever happens.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "b",
+          "label": "Pick the option nobody expected, just for the chaos.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "c",
+          "label": "Back the underdog option so the quieter people finally get their way.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "d",
+          "label": "Back whatever suits me best and frame it as being for everyone.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "type": "single_choice",
+      "prompt": "You promised to help a friend move, then a better invitation arrives. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Weigh them up. I keep the promise if it still feels worth it.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "b",
+          "label": "A promise is a promise. I am there at nine, on time.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "c",
+          "label": "Help them move, and hope I can catch the end of the other party.",
+          "value": 1,
+          "dimension": "neutral_good"
+        },
+        {
+          "id": "d",
+          "label": "Keep it gladly, and bring snacks for the whole crew.",
+          "value": 1,
+          "dimension": "lawful_good"
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "type": "single_choice",
+      "prompt": "You find a loophole that lets you take a bigger workplace bonus. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Use it within the letter of the rules. If they did not want that, they should write better rules.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "b",
+          "label": "Mention it to a colleague and see what they do.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "c",
+          "label": "Try it just to see whether it works.",
+          "value": 1,
+          "dimension": "chaotic_neutral"
+        },
+        {
+          "id": "d",
+          "label": "Use it hard, and make sure everyone knows how easy it was.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "type": "single_choice",
+      "prompt": "A senior colleague makes a decision you believe is wrong. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Raise it privately and respectfully, with evidence, then follow the decision.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "b",
+          "label": "Let them make the mistake. If it fails, I will be the one who looks good.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        },
+        {
+          "id": "c",
+          "label": "It is their call. I will do my part and stay out of it.",
+          "value": 1,
+          "dimension": "true_neutral"
+        },
+        {
+          "id": "d",
+          "label": "Quietly document it, so I can use it later if I need to.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "type": "single_choice",
+      "prompt": "A rule at your school or workplace seems unfair to one person. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enforce it anyway. Rules apply to everyone, including people I do not like.",
+          "value": 1,
+          "dimension": "lawful_evil"
+        },
+        {
+          "id": "b",
+          "label": "Break it in the most annoying way possible and enjoy the reaction.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "c",
+          "label": "Challenge it openly, even if it gets me in trouble.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "d",
+          "label": "Follow it. If it has to change, it goes through the committee.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        }
+      ]
+    },
+    {
+      "id": "a17",
+      "type": "single_choice",
+      "prompt": "You learn that a powerful company is doing something shady, and you can leak it. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leak it. People deserve to know.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "b",
+          "label": "Report it to the proper regulator and keep it in the right channel.",
+          "value": 1,
+          "dimension": "lawful_neutral"
+        },
+        {
+          "id": "c",
+          "label": "Leak it for the thrill of watching it blow up.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "d",
+          "label": "Sell what I know to the highest bidder.",
+          "value": 1,
+          "dimension": "neutral_evil"
+        }
+      ]
+    },
+    {
+      "id": "a18",
+      "type": "single_choice",
+      "prompt": "You win a surprise $1,000. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give a big chunk to someone who badly needs it, no questions asked.",
+          "value": 1,
+          "dimension": "chaotic_good"
+        },
+        {
+          "id": "b",
+          "label": "Cover my bills, then donate part to a charity I have checked out.",
+          "value": 1,
+          "dimension": "lawful_good"
+        },
+        {
+          "id": "c",
+          "label": "Spend it on something ridiculous that will irritate everyone.",
+          "value": 1,
+          "dimension": "chaotic_evil"
+        },
+        {
+          "id": "d",
+          "label": "Put it in savings. Nothing special.",
+          "value": 1,
+          "dimension": "true_neutral"
+        }
+      ]
+    }
+  ]
+}

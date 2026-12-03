@@ -1,0 +1,313 @@
+{
+  "slug": "burnout-test",
+  "title": "Burnout Test",
+  "description": "This burnout test measures exhaustion, mental distance, focus and emotional control to give you a burnout score and level.",
+  "url": "https://ioquiz.com/tests/burnout-test",
+  "category": "Mental Health",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz statements modeled on the Burnout Assessment Tool and Maslach Burnout Inventory",
+    "url": "https://burnoutassessmenttool.be/en/",
+    "license": "Site original content",
+    "note": "Statements written by ioquiz, covering the four BAT symptom groups in the same frequency format; no item wording is reproduced from the BAT or the MBI."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Always"
+    ],
+    "scaleHint": "How often has this been true for you lately?",
+    "dimensions": [
+      {
+        "id": "exhaustion",
+        "label": "Exhaustion",
+        "lowLabel": "Energized",
+        "highLabel": "Drained"
+      },
+      {
+        "id": "distance",
+        "label": "Mental distance",
+        "lowLabel": "Engaged",
+        "highLabel": "Detached"
+      },
+      {
+        "id": "cognitive",
+        "label": "Focus problems",
+        "lowLabel": "Clear-headed",
+        "highLabel": "Foggy"
+      },
+      {
+        "id": "emotional",
+        "label": "Emotional control",
+        "lowLabel": "Steady",
+        "highLabel": "On edge"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "At the end of a working day I feel completely drained.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d1",
+      "type": "likert",
+      "prompt": "I struggle to find any enthusiasm for my work.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I have trouble staying focused on my work.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m1",
+      "type": "likert",
+      "prompt": "I get irritated at work more easily than I used to.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I wake up already tired at the thought of the day ahead.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d2",
+      "type": "likert",
+      "prompt": "I have become more cynical about whether my work matters.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I forget things at work that I would normally remember.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m2",
+      "type": "likert",
+      "prompt": "Small things at work upset me more than they should.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "Everything I do at work takes a great deal of effort.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d3",
+      "type": "likert",
+      "prompt": "I do the bare minimum to get through the day.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I make mistakes because my mind is elsewhere.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m3",
+      "type": "likert",
+      "prompt": "I snap at people without meaning to.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "After work I have no energy left for anything else.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d4",
+      "type": "likert",
+      "prompt": "I feel indifferent toward the people I work with or for.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I struggle to think clearly when I am working.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m4",
+      "type": "likert",
+      "prompt": "I feel close to tears or close to anger at work for no clear reason.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I feel physically worn out, even after a weekend off.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d5",
+      "type": "likert",
+      "prompt": "I catch myself counting the hours until I can leave.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "Decisions that used to be easy now take me a long time.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m5",
+      "type": "likert",
+      "prompt": "I find it hard to keep my emotions in check at work.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I need much longer than I used to to recover after a busy day.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d6",
+      "type": "likert",
+      "prompt": "I feel a strong urge to get away from my work.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I read the same thing several times before it sinks in.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m6",
+      "type": "likert",
+      "prompt": "I overreact to minor problems at work.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e7",
+      "type": "likert",
+      "prompt": "I feel emotionally used up by my work.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d7",
+      "type": "likert",
+      "prompt": "I care less about doing a good job than I used to.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "I lose track of what I was doing in the middle of a task.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m7",
+      "type": "likert",
+      "prompt": "I feel on edge for much of the working day.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e8",
+      "type": "likert",
+      "prompt": "Even small tasks feel like a lot right now.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d8",
+      "type": "likert",
+      "prompt": "I keep my distance from work conversations I would once have joined.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "Learning something new at work feels harder than it should.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m8",
+      "type": "likert",
+      "prompt": "I worry about work even when I am off.",
+      "dimension": "emotional",
+      "reverse": false
+    },
+    {
+      "id": "e9",
+      "type": "likert",
+      "prompt": "I run out of energy halfway through the day.",
+      "dimension": "exhaustion",
+      "reverse": false
+    },
+    {
+      "id": "d9",
+      "type": "likert",
+      "prompt": "I feel detached, as if I am going through the motions.",
+      "dimension": "distance",
+      "reverse": false
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "I find it hard to plan ahead at work.",
+      "dimension": "cognitive",
+      "reverse": false
+    },
+    {
+      "id": "m9",
+      "type": "likert",
+      "prompt": "My mood at the end of a workday spills over into my evening.",
+      "dimension": "emotional",
+      "reverse": false
+    }
+  ]
+}

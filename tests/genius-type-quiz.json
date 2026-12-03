@@ -1,0 +1,735 @@
+{
+  "slug": "genius-type-quiz",
+  "title": "What Type of Genius Are You?",
+  "description": "This what type of genius are you quiz shows whether your strongest mind is logical, inventive, verbal or spatial.",
+  "url": "https://ioquiz.com/tests/genius-type-quiz",
+  "category": "Career & Work",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original either-or cognitive-style items",
+    "url": "https://en.wikipedia.org/wiki/Spatial_ability",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All thirty-six either-or items are original to ioquiz. No items from a published intelligence or aptitude test are reproduced, and the page does not claim to measure cognitive ability."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "logical",
+        "label": "Logic",
+        "lowLabel": "Intuitive",
+        "highLabel": "Rule-finding"
+      },
+      {
+        "id": "creative",
+        "label": "Invention",
+        "lowLabel": "Refines",
+        "highLabel": "Makes new"
+      },
+      {
+        "id": "verbal",
+        "label": "Language",
+        "lowLabel": "Shows",
+        "highLabel": "Puts into words"
+      },
+      {
+        "id": "spatial",
+        "label": "Space",
+        "lowLabel": "Sequential",
+        "highLabel": "Sees the shape"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "hg1",
+      "type": "single_choice",
+      "prompt": "A project is a mess. Your first instinct is to:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find the rule that is being broken and the exception that matters",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "Imagine a completely different way of doing it",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg2",
+      "type": "single_choice",
+      "prompt": "Which would you rather be praised for?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Coming up with something nobody had tried",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "Thinking it through more clearly than anyone else",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg3",
+      "type": "single_choice",
+      "prompt": "You are learning something new. You start by:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Working out the underlying principle",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "Trying it and seeing what happens",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg4",
+      "type": "single_choice",
+      "prompt": "Two solutions work. You prefer the one that is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "New and a little strange",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "Provable and hard to argue with",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg5",
+      "type": "single_choice",
+      "prompt": "Which do you notice first in an argument?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The logical gap",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "The words that are making it worse",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg6",
+      "type": "single_choice",
+      "prompt": "You have to explain a difficult idea. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find an analogy the other person already understands",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "Break it into premises and conclusions",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg7",
+      "type": "single_choice",
+      "prompt": "A report lands on your desk. You check first whether:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The numbers add up",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "The argument reads clearly",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg8",
+      "type": "single_choice",
+      "prompt": "Which is easier for you to remember?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A sentence someone said",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "A pattern you worked out",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg9",
+      "type": "single_choice",
+      "prompt": "Flat-pack furniture arrives. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Read the instructions in order",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "Look at the shapes and start fitting them",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg10",
+      "type": "single_choice",
+      "prompt": "In a new city, you navigate by:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Remembering the shape of the streets",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Remembering names and the order of turns",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg11",
+      "type": "single_choice",
+      "prompt": "Which sounds more satisfying?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Finding the one faulty part in a system",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "Picturing how a room could be rearranged",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg12",
+      "type": "single_choice",
+      "prompt": "You open a map. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Turn it into a picture in your head",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Read the legend and the scale",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg13",
+      "type": "single_choice",
+      "prompt": "You have a free weekend. You would rather:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Make something that did not exist before",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "Write something people will remember",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg14",
+      "type": "single_choice",
+      "prompt": "An idea arrives. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Write it down before it disappears",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "Start building it immediately",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg15",
+      "type": "single_choice",
+      "prompt": "Which is a better evening?",
+      "options": [
+        {
+          "id": "a",
+          "label": "An open-ended project with no clear end",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "A long conversation with someone interesting",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg16",
+      "type": "single_choice",
+      "prompt": "A friend asks for help. You are better at:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rewriting the thing they are trying to say",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "Suggesting a direction they had not considered",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg17",
+      "type": "single_choice",
+      "prompt": "Which would you rather design?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A new game or a new format",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "A physical space that works well",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg18",
+      "type": "single_choice",
+      "prompt": "What catches your eye in a room?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The one object that is out of proportion",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "The one object that does not belong conceptually",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg19",
+      "type": "single_choice",
+      "prompt": "When you make something, you begin with:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A concept and a rough direction",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "A sketch of the layout",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg20",
+      "type": "single_choice",
+      "prompt": "Which comes more easily?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rotating an object in your mind",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Improvising a new approach on the spot",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg21",
+      "type": "single_choice",
+      "prompt": "You remember a place by:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The street name and what someone told me about it",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "How the space was laid out",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg22",
+      "type": "single_choice",
+      "prompt": "You need to explain a route. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Draw a quick map",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Describe the turns in words",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg23",
+      "type": "single_choice",
+      "prompt": "Which is more likely to stay with you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A sentence someone said",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "The layout of a place you visited once",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg24",
+      "type": "single_choice",
+      "prompt": "You are more impressed by:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A layout that works without explanation",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "A sentence that says exactly the right thing",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg25",
+      "type": "single_choice",
+      "prompt": "A plan has failed twice in the same way. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Trace which assumption was wrong",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "Throw the plan out and start from a blank page",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg26",
+      "type": "single_choice",
+      "prompt": "Which mistake bothers you more?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A definition that does not hold up",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "A phrase everyone repeats without meaning it",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg27",
+      "type": "single_choice",
+      "prompt": "Something is impossible to assemble. You look for:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The step that breaks the sequence",
+          "value": 1,
+          "dimension": "logical"
+        },
+        {
+          "id": "b",
+          "label": "The shape that does not fit",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg28",
+      "type": "single_choice",
+      "prompt": "Which compliment would mean more?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A metaphor nobody has used",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "A sentence with no wasted word",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    },
+    {
+      "id": "hg29",
+      "type": "single_choice",
+      "prompt": "You have one tool and an odd problem. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Use it for something it was not made for",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "Turn it around until it fits the space",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg30",
+      "type": "single_choice",
+      "prompt": "You have to explain a complicated system. You reach for:",
+      "options": [
+        {
+          "id": "a",
+          "label": "A story that explains the whole thing",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "A diagram that explains the whole thing",
+          "value": 1,
+          "dimension": "spatial"
+        }
+      ]
+    },
+    {
+      "id": "hg31",
+      "type": "single_choice",
+      "prompt": "You trust an answer more when:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The argument is convincing",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "The evidence is solid",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg32",
+      "type": "single_choice",
+      "prompt": "A system is too complicated to hold in your head. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "See the whole system at once",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Work through it one part at a time",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg33",
+      "type": "single_choice",
+      "prompt": "A room is not working for the people in it. Your fix:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Redesign the physical space",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Redesign the whole experience",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg34",
+      "type": "single_choice",
+      "prompt": "You are asked to improve a process. Your first move:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Invent a rule nobody asked for",
+          "value": 1,
+          "dimension": "creative"
+        },
+        {
+          "id": "b",
+          "label": "Find where the rule breaks",
+          "value": 1,
+          "dimension": "logical"
+        }
+      ]
+    },
+    {
+      "id": "hg35",
+      "type": "single_choice",
+      "prompt": "Someone has explained an idea badly. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say it in one clear line",
+          "value": 1,
+          "dimension": "verbal"
+        },
+        {
+          "id": "b",
+          "label": "Show it with an example nobody expects",
+          "value": 1,
+          "dimension": "creative"
+        }
+      ]
+    },
+    {
+      "id": "hg36",
+      "type": "single_choice",
+      "prompt": "A friend is lost in an unfamiliar city. You help by:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Picturing the route in your head",
+          "value": 1,
+          "dimension": "spatial"
+        },
+        {
+          "id": "b",
+          "label": "Describing each turn in words",
+          "value": 1,
+          "dimension": "verbal"
+        }
+      ]
+    }
+  ]
+}

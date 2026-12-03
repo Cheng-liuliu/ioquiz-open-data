@@ -1,0 +1,289 @@
+{
+  "slug": "chronotype-test",
+  "title": "Chronotype Test",
+  "description": "This chronotype test places you on the morning to evening axis to show when in the day your energy and focus actually peak.",
+  "url": "https://ioquiz.com/tests/chronotype-test",
+  "category": "Mental Health",
+  "itemCount": 36,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Original items inspired by the morningness–eveningness construct",
+    "url": "https://en.wikipedia.org/wiki/Chronotype",
+    "license": "Original site content; no third-party scale items used",
+    "note": "Inspired by the construct of morningness and eveningness; all statements are original to this site and this is not the validated Morningness-Eveningness Questionnaire or any reduced version of it."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "lowLabel": "Evening preference",
+    "highLabel": "Morning preference",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "I am at my most alert within an hour of waking up.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "On a free day I wake up early without setting an alarm.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I would rather schedule demanding work before noon than after dinner.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "I feel hungry for breakfast soon after getting up.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "An early meeting is easier for me than a late one.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "I start winding down before most people I know.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c7",
+      "type": "likert",
+      "prompt": "If I go to bed late I still wake up at my usual time.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c8",
+      "type": "likert",
+      "prompt": "I would choose a morning flight over an evening one.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c9",
+      "type": "likert",
+      "prompt": "My best ideas tend to arrive in the first part of the day.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c10",
+      "type": "likert",
+      "prompt": "A quiet early morning is the part of the day I protect.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c11",
+      "type": "likert",
+      "prompt": "I do my most focused work after everyone else has gone to bed.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c12",
+      "type": "likert",
+      "prompt": "An alarm set before eight feels unreasonable to me.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c13",
+      "type": "likert",
+      "prompt": "I would happily start my workday in the late afternoon.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c14",
+      "type": "likert",
+      "prompt": "I am more talkative late in the evening than at breakfast.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c15",
+      "type": "likert",
+      "prompt": "Sleeping in on a free day is one of the things I look forward to.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c16",
+      "type": "likert",
+      "prompt": "I keep meaning to go to bed earlier and rarely manage it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c17",
+      "type": "likert",
+      "prompt": "A late-night conversation is when I am most myself.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c18",
+      "type": "likert",
+      "prompt": "I feel slow and foggy for the first hour after getting up.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c19",
+      "type": "likert",
+      "prompt": "I would pick an evening workout over a morning one.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c20",
+      "type": "likert",
+      "prompt": "Given no obligations at all, I would drift toward a later bedtime.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c21",
+      "type": "likert",
+      "prompt": "I do my clearest thinking before the middle of the day.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c22",
+      "type": "likert",
+      "prompt": "The hours after ten at night are when I do my best writing.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c23",
+      "type": "likert",
+      "prompt": "Left to myself, I go to bed at roughly the same early hour each night.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c24",
+      "type": "likert",
+      "prompt": "I hit my stride only once the working day is officially over.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c25",
+      "type": "likert",
+      "prompt": "I would rather have a free morning than a free evening.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c26",
+      "type": "likert",
+      "prompt": "Waking before seven leaves me useless until lunchtime.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c27",
+      "type": "likert",
+      "prompt": "Bright morning light makes me feel awake almost immediately.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c28",
+      "type": "likert",
+      "prompt": "I would rather start a long drive at night than at dawn.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c29",
+      "type": "likert",
+      "prompt": "I schedule difficult conversations for the morning when I can.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c30",
+      "type": "likert",
+      "prompt": "My energy climbs through the evening instead of falling.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c31",
+      "type": "likert",
+      "prompt": "By mid-afternoon I have already done the work that matters most.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c32",
+      "type": "likert",
+      "prompt": "I have tried an early bedtime and could not keep it.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c33",
+      "type": "likert",
+      "prompt": "Weekends keep roughly the same waking time as weekdays for me.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c34",
+      "type": "likert",
+      "prompt": "Breakfast is the meal I am least interested in.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "c35",
+      "type": "likert",
+      "prompt": "I feel a dip in energy in the evening rather than in the afternoon.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "c36",
+      "type": "likert",
+      "prompt": "My best conversations happen after midnight.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "slug": "what-is-my-biggest-weakness",
+  "title": "What Is My Biggest Weakness?",
+  "description": "This biggest weakness quiz shows which of six weak spots you reach for most, from needing approval to keeping your walls up, with one thing to do about it.",
+  "url": "https://ioquiz.com/tests/what-is-my-biggest-weakness",
+  "category": "Personality",
+  "itemCount": 18,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original weak-spot situations",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All eighteen situations are original to ioquiz. They do not reproduce the viral quiz or any published scale."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "need",
+        "label": "Needing approval"
+      },
+      {
+        "id": "peace",
+        "label": "Avoiding conflict"
+      },
+      {
+        "id": "pride",
+        "label": "Pride"
+      },
+      {
+        "id": "loop",
+        "label": "Overthinking"
+      },
+      {
+        "id": "impulse",
+        "label": "Impulsiveness"
+      },
+      {
+        "id": "wall",
+        "label": "Keeping walls up"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bw1",
+      "type": "single_choice",
+      "prompt": "A close friend cancels on you for the third time. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say it is fine, and let it go so nothing gets awkward",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "b",
+          "label": "Cancel on them next time so we are even",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "c",
+          "label": "Send a sharp message right away, while I am angry",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "d",
+          "label": "Quietly stop making plans and stop expecting anything",
+          "value": 1,
+          "dimension": "wall"
+        }
+      ]
+    },
+    {
+      "id": "bw2",
+      "type": "single_choice",
+      "prompt": "Your boss criticizes your work in front of the team. What is your first move?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Explain exactly why they are wrong, and in front of everyone",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "b",
+          "label": "Go over every sentence of the criticism for the rest of the week",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "c",
+          "label": "Note who in the room I can no longer trust",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "d",
+          "label": "Smile and agree with everything, hoping they still like me",
+          "value": 1,
+          "dimension": "need"
+        }
+      ]
+    },
+    {
+      "id": "bw3",
+      "type": "single_choice",
+      "prompt": "You find out you made a mistake that cost a coworker an afternoon. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Think about how it could have been avoided long after they have forgotten it",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "b",
+          "label": "Fix it fast and move on without saying anything",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "c",
+          "label": "Apologize three times and offer to make it up to them",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "d",
+          "label": "Hope they do not mention it and play it down if they do",
+          "value": 1,
+          "dimension": "peace"
+        }
+      ]
+    },
+    {
+      "id": "bw4",
+      "type": "single_choice",
+      "prompt": "A group of friends is deciding where to eat and you have a strong preference. What happens?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I keep my opinion to myself, because it is not worth the discussion",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "b",
+          "label": "I say I do not mind to keep it easy",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "c",
+          "label": "I push for my pick until I win",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "d",
+          "label": "I book somewhere before anyone else has answered",
+          "value": 1,
+          "dimension": "impulse"
+        }
+      ]
+    },
+    {
+      "id": "bw5",
+      "type": "single_choice",
+      "prompt": "A relative makes a comment about your life choices at dinner. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Spend the evening trying to win them back with good behavior",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "b",
+          "label": "Hit back with something just as cutting",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "c",
+          "label": "Chew on it for days, rehearsing what I should have said",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "d",
+          "label": "Make a mental note that this person does not get to know me",
+          "value": 1,
+          "dimension": "wall"
+        }
+      ]
+    },
+    {
+      "id": "bw6",
+      "type": "single_choice",
+      "prompt": "You are offered a chance to do something outside your comfort zone, with no guarantee. What is your reaction?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say yes to avoid disappointing the person offering",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "b",
+          "label": "List every way it could go wrong, then ask for more time",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "c",
+          "label": "Say yes on the spot and think about the details later",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "d",
+          "label": "Ask three people what they would do, and go with the majority",
+          "value": 1,
+          "dimension": "need"
+        }
+      ]
+    },
+    {
+      "id": "bw7",
+      "type": "single_choice",
+      "prompt": "A coworker takes credit for something you did. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell them off in the hallway, right then",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "b",
+          "label": "Stop sharing my ideas with that person, and with most others",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "c",
+          "label": "Let it go, because a fight would be worse",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "d",
+          "label": "Make sure everyone knows, loudly, who did it",
+          "value": 1,
+          "dimension": "pride"
+        }
+      ]
+    },
+    {
+      "id": "bw8",
+      "type": "single_choice",
+      "prompt": "Your partner says 'we need to talk'. What goes through your head?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I am about to get hurt, so I will go cold",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "b",
+          "label": "What did I do to disappoint them?",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "c",
+          "label": "If they are right, I will not like it, so I will defend myself first",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "d",
+          "label": "Every possible version of what they could say, in order",
+          "value": 1,
+          "dimension": "loop"
+        }
+      ]
+    },
+    {
+      "id": "bw9",
+      "type": "single_choice",
+      "prompt": "You get a message from someone you have been avoiding. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reply immediately, in case they are upset",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "b",
+          "label": "Reply with something friendly and vague",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "c",
+          "label": "Read it ten times and put it off until tomorrow",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "d",
+          "label": "Answer in the heat of the moment",
+          "value": 1,
+          "dimension": "impulse"
+        }
+      ]
+    },
+    {
+      "id": "bw10",
+      "type": "single_choice",
+      "prompt": "You are halfway through a project and it is not working. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Insist it works and defend the plan",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "b",
+          "label": "Throw it out and start something new today",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "c",
+          "label": "Do it alone, because explaining it to someone else is a waste",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "d",
+          "label": "Keep going quietly, because admitting it would cause problems",
+          "value": 1,
+          "dimension": "peace"
+        }
+      ]
+    },
+    {
+      "id": "bw11",
+      "type": "single_choice",
+      "prompt": "A friend asks for honest feedback on something they made, and it is not good. What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I draft a careful answer, but it takes me so long they stop waiting",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "b",
+          "label": "Little. I do not like getting into people's feelings",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "c",
+          "label": "Something kind that I know they want to hear",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "d",
+          "label": "That I would have done it differently, and here is how",
+          "value": 1,
+          "dimension": "pride"
+        }
+      ]
+    },
+    {
+      "id": "bw12",
+      "type": "single_choice",
+      "prompt": "You are invited to a party where you only know the host. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say yes, arrive late and leave early on a whim",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "b",
+          "label": "Go, and spend the night trying to be liked",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "c",
+          "label": "Go because they asked, even though I would rather stay home",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "d",
+          "label": "Imagine all the awkward moments, then cancel",
+          "value": 1,
+          "dimension": "loop"
+        }
+      ]
+    },
+    {
+      "id": "bw13",
+      "type": "single_choice",
+      "prompt": "Someone asks you for a favor you do not have time for. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say yes to avoid an uncomfortable no",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "b",
+          "label": "Say no, and let them know their request was unreasonable",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "c",
+          "label": "Agree on the spot without checking my calendar",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "d",
+          "label": "Say no without explaining, since explanations invite arguments",
+          "value": 1,
+          "dimension": "wall"
+        }
+      ]
+    },
+    {
+      "id": "bw14",
+      "type": "single_choice",
+      "prompt": "You see something unfair happening at work. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Go over their heads and make it a fight",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "b",
+          "label": "Spend days working out the best way to raise it",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "c",
+          "label": "Keep my head down. It is not my battle",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "d",
+          "label": "Wait to see what others think so I do not stand out",
+          "value": 1,
+          "dimension": "need"
+        }
+      ]
+    },
+    {
+      "id": "bw15",
+      "type": "single_choice",
+      "prompt": "A new person you like says they want to get to know you better. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Over-analyze every message they send",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "b",
+          "label": "Move quickly, then change my mind",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "c",
+          "label": "Work hard to be the person I think they want",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "d",
+          "label": "Go along with whatever they suggest",
+          "value": 1,
+          "dimension": "peace"
+        }
+      ]
+    },
+    {
+      "id": "bw16",
+      "type": "single_choice",
+      "prompt": "You have made a plan and someone points out a flaw. What is your first reaction?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hear it as an attack and shut down",
+          "value": 1,
+          "dimension": "wall"
+        },
+        {
+          "id": "b",
+          "label": "Agree, and drop it to avoid friction",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "c",
+          "label": "Defend the plan and find something wrong with their idea",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "d",
+          "label": "Change it immediately without checking the new plan",
+          "value": 1,
+          "dimension": "impulse"
+        }
+      ]
+    },
+    {
+      "id": "bw17",
+      "type": "single_choice",
+      "prompt": "You have a big decision to make and everyone has advice. What do you do?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Collect opinions until the answer is the one most people like",
+          "value": 1,
+          "dimension": "need"
+        },
+        {
+          "id": "b",
+          "label": "Pick the opposite of what they say to prove a point",
+          "value": 1,
+          "dimension": "pride"
+        },
+        {
+          "id": "c",
+          "label": "Make a long table of pros and cons, and keep adding to it",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "d",
+          "label": "Decide alone and tell no one until it is done",
+          "value": 1,
+          "dimension": "wall"
+        }
+      ]
+    },
+    {
+      "id": "bw18",
+      "type": "single_choice",
+      "prompt": "Someone you care about disappoints you. What happens next?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I hide how I feel to avoid a fight",
+          "value": 1,
+          "dimension": "peace"
+        },
+        {
+          "id": "b",
+          "label": "I replay it for days and cannot move on",
+          "value": 1,
+          "dimension": "loop"
+        },
+        {
+          "id": "c",
+          "label": "I lash out, then regret it",
+          "value": 1,
+          "dimension": "impulse"
+        },
+        {
+          "id": "d",
+          "label": "I convince myself I expected too much",
+          "value": 1,
+          "dimension": "need"
+        }
+      ]
+    }
+  ]
+}

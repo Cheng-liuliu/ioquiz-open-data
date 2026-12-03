@@ -1,0 +1,538 @@
+{
+  "slug": "parenting-style-quiz",
+  "title": "Parenting Style Quiz",
+  "description": "This parenting style quiz shows whether you lean authoritative, authoritarian, permissive or uninvolved in everyday situations.",
+  "url": "https://ioquiz.com/tests/parenting-style-quiz",
+  "category": "Personality",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Baumrind and Maccoby and Martin parenting styles",
+    "license": "Original items; framework is published research",
+    "note": "The four styles follow the framework of Baumrind (1960s) and Maccoby and Martin (1983). All situations and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "authoritative",
+        "label": "Authoritative"
+      },
+      {
+        "id": "authoritarian",
+        "label": "Authoritarian"
+      },
+      {
+        "id": "permissive",
+        "label": "Permissive"
+      },
+      {
+        "id": "uninvolved",
+        "label": "Uninvolved"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "single_choice",
+      "prompt": "Your child refuses to put on shoes when you are already late. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell them to do it right now, or there will be consequences.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "b",
+          "label": "Leave it to them to sort out. They will work it out eventually.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "c",
+          "label": "Carry them out in socks and bring the shoes. It is not worth a fight.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "d",
+          "label": "Stay calm, name the problem, offer two choices and follow through.",
+          "value": 1,
+          "dimension": "authoritative"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "single_choice",
+      "prompt": "Your child brings home a bad grade. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Take away privileges until the grade goes up.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "b",
+          "label": "Barely notice. I trust the school to deal with it.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "c",
+          "label": "Say grades are not important and suggest ice cream.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "d",
+          "label": "Ask what happened, listen, and make a plan together to improve.",
+          "value": 1,
+          "dimension": "authoritative"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "single_choice",
+      "prompt": "Your teenager asks to stay out until midnight. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say whatever they decide is fine. I am usually busy anyway.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "b",
+          "label": "Say no. The rule is home by ten, and that is final.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "c",
+          "label": "Ask where and with whom, agree on a time and explain why it matters.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "d",
+          "label": "Say yes. They will be upset if I refuse, and I hate the argument.",
+          "value": 1,
+          "dimension": "permissive"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "single_choice",
+      "prompt": "Your child has a tantrum in the supermarket. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give them what they asked for, to calm things down.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "b",
+          "label": "Walk on without a fuss. They will stop on their own.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "c",
+          "label": "Get down to their level, name the feeling and hold the limit calmly.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "d",
+          "label": "Tell them sharply to stop at once, or we leave.",
+          "value": 1,
+          "dimension": "authoritarian"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "single_choice",
+      "prompt": "Your child says they hate a rule you set. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Listen to their view and explain my reasons, but keep the rule.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "b",
+          "label": "Drop it. If they hate it that much, it is not worth it.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "c",
+          "label": "Tell them rules are rules, and not to argue.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "d",
+          "label": "Shrug. I do not really keep track of the rules anyway.",
+          "value": 1,
+          "dimension": "uninvolved"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "type": "single_choice",
+      "prompt": "Bedtime on a school night is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Whenever they feel tired, and sometimes they fall asleep on the sofa.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "b",
+          "label": "A steady routine with a book and a chat, and some flexibility at weekends.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "c",
+          "label": "Up to them. I am usually busy by then.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "d",
+          "label": "Lights out at eight sharp, with no exceptions.",
+          "value": 1,
+          "dimension": "authoritarian"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "type": "single_choice",
+      "prompt": "You find out your child lied about doing their homework. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Laugh it off. Kids will be kids.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "b",
+          "label": "Talk about honesty and why it matters, and agree on how to make it right.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "c",
+          "label": "Punish them firmly, so they learn lying has a price.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "d",
+          "label": "Not something I would notice.",
+          "value": 1,
+          "dimension": "uninvolved"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "type": "single_choice",
+      "prompt": "Your child is nervous about a school performance. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leave them to get on with it. They will manage.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "b",
+          "label": "Tell them to toughen up and do it properly.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "c",
+          "label": "Listen, help them practice and tell them I will be there either way.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "d",
+          "label": "Say they do not have to do it if they do not want to.",
+          "value": 1,
+          "dimension": "permissive"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "type": "single_choice",
+      "prompt": "Your child hits their sibling. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Send them to their room at once and take away something they like.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "b",
+          "label": "Say 'please be nice' and hope it passes.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "c",
+          "label": "Let them work it out. I stay out of sibling fights.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "d",
+          "label": "Separate them, talk about what happened and set a consequence that fits.",
+          "value": 1,
+          "dimension": "authoritative"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "single_choice",
+      "prompt": "Screen time on a weekend is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Strict, set by me and not up for discussion.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "b",
+          "label": "Agreed together, with limits I explain.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "c",
+          "label": "Not something I track. They figure it out themselves.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "d",
+          "label": "Pretty much unlimited. It keeps them happy.",
+          "value": 1,
+          "dimension": "permissive"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "single_choice",
+      "prompt": "Your child wants to quit a sport they started. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask why, agree they will finish the season and then decide together.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "b",
+          "label": "Say it is their choice. I am not involved in the sport.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "c",
+          "label": "Let them stop right away. I just want them to be happy.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "d",
+          "label": "Say no quitting. They started it, so they finish it.",
+          "value": 1,
+          "dimension": "authoritarian"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "single_choice",
+      "prompt": "Your child asks for a pricey toy because a friend has one. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Explain our budget and offer a way to earn part of it.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "b",
+          "label": "Say absolutely not, and tell them not to ask again.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "c",
+          "label": "Say 'we will see' and do not think about it again.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "d",
+          "label": "Buy it. I hate to see them left out.",
+          "value": 1,
+          "dimension": "permissive"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "single_choice",
+      "prompt": "Your child breaks something by accident. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leave it for them to clean up while I get on with my work.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "b",
+          "label": "Scold them and make them pay for it out of their allowance.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "c",
+          "label": "Say it is fine, and clean it up myself.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "d",
+          "label": "Check they are okay, then help them clean up and talk about next time.",
+          "value": 1,
+          "dimension": "authoritative"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "single_choice",
+      "prompt": "Homework in your house is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Optional, with me doing parts of it when they get stuck.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "b",
+          "label": "A set place and routine, with help available and a chance to try first.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "c",
+          "label": "Done at the table with me sitting over them until it is right.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "d",
+          "label": "Their responsibility. I do not check.",
+          "value": 1,
+          "dimension": "uninvolved"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "single_choice",
+      "prompt": "Your child says something rude to you. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say it hurt, explain what is acceptable and ask them to try again.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "b",
+          "label": "Ignore it and hope the mood passes.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "c",
+          "label": "Tell them that kind of talk will not be tolerated, and punish it.",
+          "value": 1,
+          "dimension": "authoritarian"
+        },
+        {
+          "id": "d",
+          "label": "Walk away. I do not have the energy for it.",
+          "value": 1,
+          "dimension": "uninvolved"
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "single_choice",
+      "prompt": "Your child tells you about a problem with a friend. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nod, but do not really get involved.",
+          "value": 1,
+          "dimension": "uninvolved"
+        },
+        {
+          "id": "b",
+          "label": "Offer to call the other parent and fix it for them.",
+          "value": 1,
+          "dimension": "permissive"
+        },
+        {
+          "id": "c",
+          "label": "Listen, ask questions and help them think about what to do.",
+          "value": 1,
+          "dimension": "authoritative"
+        },
+        {
+          "id": "d",
+          "label": "Tell them exactly what to do, and expect them to do it.",
+          "value": 1,
+          "dimension": "authoritarian"
+        }
+      ]
+    }
+  ]
+}

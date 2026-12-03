@@ -1,0 +1,247 @@
+{
+  "slug": "left-brain-right-brain-test",
+  "title": "Left Brain Right Brain Test",
+  "description": "This left brain right brain test places your thinking style on a line from analytical to intuitive and creative.",
+  "url": "https://ioquiz.com/tests/left-brain-right-brain-test",
+  "category": "Personality",
+  "itemCount": 30,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on popular left-brain, right-brain quiz themes and cognitive-style scales",
+    "license": "Items are original ioquiz text",
+    "note": "Item themes such as logic versus imagination and plans versus improvising follow the popular quiz genre. All items are original, written by ioquiz, and none is copied from another test."
+  },
+  "howToScore": "Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score.",
+  "scoring": {
+    "kind": "likert_total",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe you?",
+    "lowLabel": "Analytical (left)",
+    "highLabel": "Intuitive (right)",
+    "unit": "score"
+  },
+  "questions": [
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "I often trust my gut feeling over a detailed analysis.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l1",
+      "type": "likert",
+      "prompt": "I like to analyze the facts before I make a decision.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "I think in pictures more than in words.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l2",
+      "type": "likert",
+      "prompt": "My thoughts come as sentences and lists, not images.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "I like to start with the big picture and fill in the details later.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l3",
+      "type": "likert",
+      "prompt": "I prefer to work through details one step at a time.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I get my best ideas when I let my mind wander.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l4",
+      "type": "likert",
+      "prompt": "I do my best thinking with a clear plan and a schedule.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "I prefer open-ended problems with more than one right answer.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l5",
+      "type": "likert",
+      "prompt": "I prefer problems with one clear right answer.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "I recall what a place looked like better than how to get there.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l6",
+      "type": "likert",
+      "prompt": "I recall the route to a place better than what it looked like.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r7",
+      "type": "likert",
+      "prompt": "I often rearrange my space just because I feel like it.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l7",
+      "type": "likert",
+      "prompt": "I keep my desk and files in a consistent system.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r8",
+      "type": "likert",
+      "prompt": "I would rather improvise than follow a plan.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l8",
+      "type": "likert",
+      "prompt": "I like to follow a set method rather than make it up as I go.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r9",
+      "type": "likert",
+      "prompt": "I express myself best through drawing, music or movement.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l9",
+      "type": "likert",
+      "prompt": "I am comfortable with numbers, formulas and logic puzzles.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r10",
+      "type": "likert",
+      "prompt": "My feelings play a big role in my decisions.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l10",
+      "type": "likert",
+      "prompt": "I try to keep feelings out of my decisions.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r11",
+      "type": "likert",
+      "prompt": "I enjoy daydreaming and imagining what could be.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l11",
+      "type": "likert",
+      "prompt": "I check my work carefully for errors.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r12",
+      "type": "likert",
+      "prompt": "I like explaining ideas with sketches, metaphors or stories.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l12",
+      "type": "likert",
+      "prompt": "I explain ideas best with facts, data and clear definitions.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r13",
+      "type": "likert",
+      "prompt": "I feel restless when a task is too structured.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l13",
+      "type": "likert",
+      "prompt": "I feel more at ease when a task has clear rules and steps.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r14",
+      "type": "likert",
+      "prompt": "I am drawn to art, design and beauty in everyday things.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l14",
+      "type": "likert",
+      "prompt": "I prefer practical, useful things to purely decorative ones.",
+      "dimension": "axis",
+      "reverse": true
+    },
+    {
+      "id": "r15",
+      "type": "likert",
+      "prompt": "I lose track of time when I am absorbed in something creative.",
+      "dimension": "axis",
+      "reverse": false
+    },
+    {
+      "id": "l15",
+      "type": "likert",
+      "prompt": "I stay on one task until it is done.",
+      "dimension": "axis",
+      "reverse": true
+    }
+  ]
+}

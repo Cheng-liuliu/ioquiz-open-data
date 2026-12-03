@@ -1,0 +1,21 @@
+Copyright (c) 2026 ioquiz (https://ioquiz.com)
+
+Unless a test file states otherwise in its "license" field, the questions in
+this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made. Suggested credit:
+
+  Questions from ioquiz (https://ioquiz.com), licensed under CC BY 4.0.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exceptions (see each test file's "license" field and README.md):
+- Items from the International Personality Item Pool (IPIP) are in the public
+  domain.
+- U.S. citizenship civics questions are a work of the U.S. government.
+- PHQ-9 and GAD-7 are copyright Pfizer Inc., which permits reproduction,
+  translation, display and distribution without permission. They are not
+  licensed under CC BY by this repository.

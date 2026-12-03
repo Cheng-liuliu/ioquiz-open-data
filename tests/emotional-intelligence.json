@@ -1,0 +1,408 @@
+{
+  "slug": "emotional-intelligence",
+  "title": "Emotional Intelligence Test",
+  "description": "This emotional intelligence test measures four EQ skills: noticing your feelings, managing them, reading other people and getting along.",
+  "url": "https://ioquiz.com/tests/emotional-intelligence",
+  "category": "Personality",
+  "itemCount": 48,
+  "license": {
+    "id": "CC-BY-4.0 + Public-Domain",
+    "name": "Original items: CC BY 4.0. Items marked with an IPIP source: public domain"
+  },
+  "itemSource": {
+    "kind": "hybrid",
+    "name": "ioquiz original themed items + IPIP-NEO-120 public-domain items",
+    "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "license": "Public domain (IPIP items) + original site content",
+    "note": "Themed statements are original to this site; a few are verbatim public-domain IPIP items (Johnson, 2014) selected for the same construct and tagged per item with source."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "self_awareness",
+        "label": "Self-awareness",
+        "lowLabel": "Unsure what I feel",
+        "highLabel": "Knows what I feel"
+      },
+      {
+        "id": "regulation",
+        "label": "Emotion regulation",
+        "lowLabel": "Swept along",
+        "highLabel": "Steady"
+      },
+      {
+        "id": "empathy",
+        "label": "Empathy",
+        "lowLabel": "Reads the words",
+        "highLabel": "Reads the room"
+      },
+      {
+        "id": "relationships",
+        "label": "Relationship management",
+        "lowLabel": "Keeps to the edges",
+        "highLabel": "Brings people together"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "a1",
+      "type": "likert",
+      "prompt": "I can usually name what I am feeling without needing time to work it out.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "a2",
+      "type": "likert",
+      "prompt": "I notice my mood shifting before it changes how I behave.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "a3",
+      "type": "likert",
+      "prompt": "I often do not know why I am irritated.",
+      "dimension": "self_awareness",
+      "reverse": true
+    },
+    {
+      "id": "a4",
+      "type": "likert",
+      "prompt": "I usually work out how I felt about something days later.",
+      "dimension": "self_awareness",
+      "reverse": true
+    },
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "I can feel angry without acting on it immediately.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "I have ways of getting back to baseline that actually work.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "When I am upset, it runs the rest of my day.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "I say things in the moment that I would not say otherwise.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "I can tell how someone is feeling before they say it.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I adjust what I say based on how it is landing.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "I find it hard to see why people react the way they do.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "Other people's moods rarely change how I read a situation.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "a5",
+      "type": "likert",
+      "prompt": "I can tell the difference between being tired and being upset.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "a6",
+      "type": "likert",
+      "prompt": "I am usually the last to notice that I am stressed.",
+      "dimension": "self_awareness",
+      "reverse": true
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "I can pause before replying when something lands badly.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "A small frustration can take up most of an hour for me.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "I notice when someone has gone quiet in a group.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I take what people say at face value rather than reading the tone.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "ipip_emotional-intelligence_1",
+      "type": "likert",
+      "prompt": "I can tell when my mood is affecting a decision I am making.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "ipip_emotional-intelligence_2",
+      "type": "likert",
+      "prompt": "I rarely notice my emotional reactions.",
+      "dimension": "self_awareness",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "O3:m1"
+      }
+    },
+    {
+      "id": "ipip_emotional-intelligence_3",
+      "type": "likert",
+      "prompt": "A bad moment can decide the rest of my day.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "ipip_emotional-intelligence_4",
+      "type": "likert",
+      "prompt": "When something upsets me, I wait before I respond.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "ipip_emotional-intelligence_5",
+      "type": "likert",
+      "prompt": "I feel sympathy for those who are worse off than myself.",
+      "dimension": "empathy",
+      "reverse": false,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:2"
+      }
+    },
+    {
+      "id": "ipip_emotional-intelligence_6",
+      "type": "likert",
+      "prompt": "I try not to think about the needy.",
+      "dimension": "empathy",
+      "reverse": true,
+      "source": {
+        "scale": "IPIP-NEO-120 (Johnson, 2014)",
+        "itemId": "A6:m2"
+      }
+    },
+    {
+      "id": "ei25",
+      "type": "likert",
+      "prompt": "I can tell when a feeling is about the situation and when it is about me.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "ei26",
+      "type": "likert",
+      "prompt": "I only notice my feelings once they have spilled out.",
+      "dimension": "self_awareness",
+      "reverse": true
+    },
+    {
+      "id": "ei27",
+      "type": "likert",
+      "prompt": "I know which situations reliably make me tense.",
+      "dimension": "self_awareness",
+      "reverse": false
+    },
+    {
+      "id": "ei28",
+      "type": "likert",
+      "prompt": "I am surprised by my own reactions more often than not.",
+      "dimension": "self_awareness",
+      "reverse": true
+    },
+    {
+      "id": "ei29",
+      "type": "likert",
+      "prompt": "I can name what I am feeling and still choose what to do.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "ei30",
+      "type": "likert",
+      "prompt": "When I am overwhelmed I cannot think of a single option.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "ei31",
+      "type": "likert",
+      "prompt": "I recover from a setback within a day.",
+      "dimension": "regulation",
+      "reverse": false
+    },
+    {
+      "id": "ei32",
+      "type": "likert",
+      "prompt": "One bad hour can color the whole week for me.",
+      "dimension": "regulation",
+      "reverse": true
+    },
+    {
+      "id": "ei33",
+      "type": "likert",
+      "prompt": "I can tell when someone is being polite rather than honest.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "ei34",
+      "type": "likert",
+      "prompt": "I take a compliment at face value even when it is perfunctory.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "ei35",
+      "type": "likert",
+      "prompt": "I notice what someone is not saying.",
+      "dimension": "empathy",
+      "reverse": false
+    },
+    {
+      "id": "ei36",
+      "type": "likert",
+      "prompt": "I only find out later that someone was upset.",
+      "dimension": "empathy",
+      "reverse": true
+    },
+    {
+      "id": "m1",
+      "type": "likert",
+      "prompt": "When two people around me disagree, I can usually help them find common ground.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m2",
+      "type": "likert",
+      "prompt": "I tend to stay out of other people's disagreements, even when I could help.",
+      "dimension": "relationships",
+      "reverse": true
+    },
+    {
+      "id": "m3",
+      "type": "likert",
+      "prompt": "I can tell someone they have made a mistake without making them defensive.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m4",
+      "type": "likert",
+      "prompt": "When I give critical feedback, the conversation often turns tense.",
+      "dimension": "relationships",
+      "reverse": true
+    },
+    {
+      "id": "m5",
+      "type": "likert",
+      "prompt": "People often come to me when a group needs to make a decision together.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m6",
+      "type": "likert",
+      "prompt": "I find it hard to bring a quiet or reluctant person into a group conversation.",
+      "dimension": "relationships",
+      "reverse": true
+    },
+    {
+      "id": "m7",
+      "type": "likert",
+      "prompt": "After a falling-out, I usually take the first step to repair things.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m8",
+      "type": "likert",
+      "prompt": "I let a strained relationship drift rather than raise what went wrong.",
+      "dimension": "relationships",
+      "reverse": true
+    },
+    {
+      "id": "m9",
+      "type": "likert",
+      "prompt": "I can change how I explain something when I see it is not landing.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m10",
+      "type": "likert",
+      "prompt": "I explain things the same way to everyone, whoever is listening.",
+      "dimension": "relationships",
+      "reverse": true
+    },
+    {
+      "id": "m11",
+      "type": "likert",
+      "prompt": "I can get a group excited about a plan without pushing anyone.",
+      "dimension": "relationships",
+      "reverse": false
+    },
+    {
+      "id": "m12",
+      "type": "likert",
+      "prompt": "Persuading people to try something new is not something I am good at.",
+      "dimension": "relationships",
+      "reverse": true
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "slug": "which-chinese-philosophy-are-you",
+  "title": "Which Chinese Philosophy Are You?",
+  "description": "This quiz matches you to one of eight Chinese schools of thought, including Taoism, Confucianism, Legalism, Mohism and Zen.",
+  "url": "https://ioquiz.com/tests/which-chinese-philosophy-are-you",
+  "category": "Personality",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Eight Chinese philosophical traditions",
+    "license": "Original items; ideas are in the public domain",
+    "note": "The eight schools follow standard summaries in the Stanford Encyclopedia of Philosophy. All scenarios and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "confucianism",
+        "label": "Confucianism"
+      },
+      {
+        "id": "taoism",
+        "label": "Taoism"
+      },
+      {
+        "id": "zhuangzi",
+        "label": "Zhuangzi"
+      },
+      {
+        "id": "legalism",
+        "label": "Legalism"
+      },
+      {
+        "id": "mohism",
+        "label": "Mohism"
+      },
+      {
+        "id": "strategists",
+        "label": "Strategists"
+      },
+      {
+        "id": "zen",
+        "label": "Zen Buddhism"
+      },
+      {
+        "id": "neo_confucianism",
+        "label": "Neo-Confucianism"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "single_choice",
+      "prompt": "A new manager changes the team's rules overnight. You think:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Good. Clear rules with clear consequences are what teams need.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "b",
+          "label": "The less forcing, the better. Things settle on their own if you don't push.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "c",
+          "label": "Rules and roles matter. I'll respect the structure and help it work.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "d",
+          "label": "Rules are just one way of looking at things. I'll play along lightly.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "single_choice",
+      "prompt": "Two neighbors are in a bitter conflict. You would most want to:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Find what would help both fairly, as if both were my own family.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "b",
+          "label": "Listen without taking sides and let the anger run out by itself.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "c",
+          "label": "Work out what each really wants and end it before it becomes a fight.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "d",
+          "label": "Ask each person what their own conscience already says is right.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "single_choice",
+      "prompt": "What does a good life mostly consist of?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wandering freely and not being owned by any role.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "b",
+          "label": "Learning, family and friends, and doing my role well.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "c",
+          "label": "Being fully here, and grasping less.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "d",
+          "label": "Being useful, and making sure everyone has enough.",
+          "value": 1,
+          "dimension": "mohism"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "single_choice",
+      "prompt": "A town has a problem with cheating. The best fix is:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Understand the incentives and change them so cheating stops paying.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "b",
+          "label": "Live simply enough that cheating loses its pull. Example works better than orders.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "c",
+          "label": "Help each person recognize the conscience they already have.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "d",
+          "label": "Clear, firm rules with penalties that apply to everyone, even the powerful.",
+          "value": 1,
+          "dimension": "legalism"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "single_choice",
+      "prompt": "Someone asks you how to treat other people. You say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Treat others as you would want to be treated, starting with those closest.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "b",
+          "label": "Care for everyone equally, not just the people near you.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "c",
+          "label": "Be gentle. Soft things outlast hard things.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "d",
+          "label": "Know them. Read what drives them, then act with that in mind.",
+          "value": 1,
+          "dimension": "strategists"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "single_choice",
+      "prompt": "You have failed at something important. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Review what went wrong and fix the system that let it happen.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "b",
+          "label": "Ask where my knowing and my doing came apart, and close the gap.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "c",
+          "label": "Laugh a little. Success and failure trade places more than we admit.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "d",
+          "label": "Notice the feeling, let it pass and not build a story around it.",
+          "value": 1,
+          "dimension": "zen"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "single_choice",
+      "prompt": "What makes a society work?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Policies that bring the greatest practical benefit to all.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "b",
+          "label": "Leaders and citizens who act from a clear, sincere conscience.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "c",
+          "label": "Clear laws and consistent enforcement.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "d",
+          "label": "People who know their roles and treat one another with respect.",
+          "value": 1,
+          "dimension": "confucianism"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "single_choice",
+      "prompt": "You face a large problem. Your instinct is to:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wait, observe and act only when the moment is ripe.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "b",
+          "label": "Reframe it. A big problem can look different from another angle.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "c",
+          "label": "Sit with it quietly until the next step shows itself.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "d",
+          "label": "Prepare well, find the point of leverage and avoid a head-on fight.",
+          "value": 1,
+          "dimension": "strategists"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "type": "single_choice",
+      "prompt": "In a heated debate, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say what I truly believe, then act on it.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "b",
+          "label": "Notice my own reaction first, before I answer.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "c",
+          "label": "Stay courteous. Preserving the relationship matters.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "d",
+          "label": "Say little. The loudest argument rarely wins.",
+          "value": 1,
+          "dimension": "taoism"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "type": "single_choice",
+      "prompt": "If you could change one thing about the world, it would be:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bringing order by understanding the real forces at play.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "b",
+          "label": "Nothing. Wise people don't treat their own view as the only view.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "c",
+          "label": "Ending waste and war, and making sure essentials reach everybody.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "d",
+          "label": "Enforcing what we have already agreed on, fairly and without exceptions.",
+          "value": 1,
+          "dimension": "legalism"
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "type": "single_choice",
+      "prompt": "A friend is stuck in a rut. You advise:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Stop waiting to feel ready. Act on what you already know is right.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "b",
+          "label": "Study, build good habits and lean on family.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "c",
+          "label": "Pick one realistic goal and work out the steps.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "d",
+          "label": "Stop trying so hard. Go for a walk and look at it differently.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "type": "single_choice",
+      "prompt": "A friend is about to make a quick, risky choice. You say:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Slow down. Patience is rewarded.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "b",
+          "label": "Check the rules and the consequences first.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "c",
+          "label": "Think about who else this affects, not just you.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "d",
+          "label": "Pause. What are you really chasing?",
+          "value": 1,
+          "dimension": "zen"
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "type": "single_choice",
+      "prompt": "A good leader should be:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm and compassionate, with little ego.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "b",
+          "label": "Clever and well prepared, so that conflict rarely happens.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "c",
+          "label": "Fair, firm and consistent with the rules.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "d",
+          "label": "A model of virtue whom people want to follow.",
+          "value": 1,
+          "dimension": "confucianism"
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "type": "single_choice",
+      "prompt": "On wealth and luxury, you feel:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rich or poor, we are all passing travelers.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "b",
+          "label": "Frugal. Resources should be put to use for others.",
+          "value": 1,
+          "dimension": "mohism"
+        },
+        {
+          "id": "c",
+          "label": "Honest. What counts is whether my conscience is clear.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        },
+        {
+          "id": "d",
+          "label": "The simpler the better. Less leaves room for peace.",
+          "value": 1,
+          "dimension": "taoism"
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "type": "single_choice",
+      "prompt": "When you commit to something, you:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the commitment, because it is part of who I am.",
+          "value": 1,
+          "dimension": "confucianism"
+        },
+        {
+          "id": "b",
+          "label": "Study the terrain first, then go in ready.",
+          "value": 1,
+          "dimension": "strategists"
+        },
+        {
+          "id": "c",
+          "label": "Commit lightly and stay open to change.",
+          "value": 1,
+          "dimension": "zhuangzi"
+        },
+        {
+          "id": "d",
+          "label": "Do it. Knowing without doing is not really knowing.",
+          "value": 1,
+          "dimension": "neo_confucianism"
+        }
+      ]
+    },
+    {
+      "id": "c16",
+      "type": "single_choice",
+      "prompt": "A peaceful mind comes mostly from:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not clinging to thoughts or outcomes.",
+          "value": 1,
+          "dimension": "zen"
+        },
+        {
+          "id": "b",
+          "label": "Living in an orderly society where fairness is guaranteed.",
+          "value": 1,
+          "dimension": "legalism"
+        },
+        {
+          "id": "c",
+          "label": "Letting things take their natural course.",
+          "value": 1,
+          "dimension": "taoism"
+        },
+        {
+          "id": "d",
+          "label": "Knowing I did my share to help others.",
+          "value": 1,
+          "dimension": "mohism"
+        }
+      ]
+    }
+  ]
+}

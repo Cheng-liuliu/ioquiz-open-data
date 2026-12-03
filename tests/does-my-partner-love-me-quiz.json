@@ -1,0 +1,228 @@
+{
+  "slug": "does-my-partner-love-me-quiz",
+  "title": "Does My Partner Love Me Quiz",
+  "description": "This does my partner love me quiz looks at care, effort, respect and commitment to show how loved you are and where the relationship is thin.",
+  "url": "https://ioquiz.com/tests/does-my-partner-love-me-quiz",
+  "category": "Love & Relationships",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Modeled on relationship responsiveness and commitment research themes",
+    "license": "Items are original ioquiz text",
+    "note": "The four areas follow research on how loved people feel in relationships. All items are original, written by ioquiz, and none is copied from another test."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "scaleHint": "How well does each statement describe your partner?",
+    "dimensions": [
+      {
+        "id": "care",
+        "label": "Cares about you",
+        "lowLabel": "Dismissive",
+        "highLabel": "Responsive"
+      },
+      {
+        "id": "effort",
+        "label": "Makes time and effort",
+        "lowLabel": "Low effort",
+        "highLabel": "Puts you first"
+      },
+      {
+        "id": "respect",
+        "label": "Respect and trust",
+        "lowLabel": "Disrespectful",
+        "highLabel": "Respectful and honest"
+      },
+      {
+        "id": "future",
+        "label": "Future together",
+        "lowLabel": "Uncommitted",
+        "highLabel": "Committed"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "My partner notices when I am down and responds.",
+      "dimension": "care",
+      "reverse": false
+    },
+    {
+      "id": "e1",
+      "type": "likert",
+      "prompt": "My partner makes time for us even when they are busy.",
+      "dimension": "effort",
+      "reverse": false
+    },
+    {
+      "id": "r1",
+      "type": "likert",
+      "prompt": "My partner values my opinions and asks what I think.",
+      "dimension": "respect",
+      "reverse": false
+    },
+    {
+      "id": "f1",
+      "type": "likert",
+      "prompt": "My partner talks about our future together.",
+      "dimension": "future",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "When I share a problem, my partner gets defensive.",
+      "dimension": "care",
+      "reverse": true
+    },
+    {
+      "id": "e2",
+      "type": "likert",
+      "prompt": "I am the one who suggests most dates and plans.",
+      "dimension": "effort",
+      "reverse": true
+    },
+    {
+      "id": "r2",
+      "type": "likert",
+      "prompt": "My partner puts me down, or makes jokes at my expense in front of others.",
+      "dimension": "respect",
+      "reverse": true
+    },
+    {
+      "id": "f2",
+      "type": "likert",
+      "prompt": "My partner avoids talking about where we are going.",
+      "dimension": "future",
+      "reverse": true
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "My partner listens when I talk about my day.",
+      "dimension": "care",
+      "reverse": false
+    },
+    {
+      "id": "e3",
+      "type": "likert",
+      "prompt": "My partner does thoughtful small things for me.",
+      "dimension": "effort",
+      "reverse": false
+    },
+    {
+      "id": "r3",
+      "type": "likert",
+      "prompt": "My partner is honest with me.",
+      "dimension": "respect",
+      "reverse": false
+    },
+    {
+      "id": "f3",
+      "type": "likert",
+      "prompt": "My partner includes me in their life and introduces me as their partner.",
+      "dimension": "future",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "My partner brushes off my feelings.",
+      "dimension": "care",
+      "reverse": true
+    },
+    {
+      "id": "e4",
+      "type": "likert",
+      "prompt": "Plans with me get dropped for other things.",
+      "dimension": "effort",
+      "reverse": true
+    },
+    {
+      "id": "r4",
+      "type": "likert",
+      "prompt": "My partner keeps important things from me.",
+      "dimension": "respect",
+      "reverse": true
+    },
+    {
+      "id": "f4",
+      "type": "likert",
+      "prompt": "I do not feel part of their long-term plans.",
+      "dimension": "future",
+      "reverse": true
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "My partner is happy for me when things go well.",
+      "dimension": "care",
+      "reverse": false
+    },
+    {
+      "id": "e5",
+      "type": "likert",
+      "prompt": "My partner plans things for us without being asked.",
+      "dimension": "effort",
+      "reverse": false
+    },
+    {
+      "id": "r5",
+      "type": "likert",
+      "prompt": "My partner treats me with respect when we disagree.",
+      "dimension": "respect",
+      "reverse": false
+    },
+    {
+      "id": "f5",
+      "type": "likert",
+      "prompt": "My partner works through problems with me rather than pulling away.",
+      "dimension": "future",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "My partner seems to care more about being right than about me.",
+      "dimension": "care",
+      "reverse": true
+    },
+    {
+      "id": "e6",
+      "type": "likert",
+      "prompt": "I get what is left of my partner's attention.",
+      "dimension": "effort",
+      "reverse": true
+    },
+    {
+      "id": "r6",
+      "type": "likert",
+      "prompt": "When my partner is angry, they say things that hurt me on purpose.",
+      "dimension": "respect",
+      "reverse": true
+    },
+    {
+      "id": "f6",
+      "type": "likert",
+      "prompt": "My partner seems to keep one foot out of the door.",
+      "dimension": "future",
+      "reverse": true
+    }
+  ]
+}
