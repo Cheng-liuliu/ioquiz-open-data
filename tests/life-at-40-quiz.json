@@ -1,340 +1,488 @@
 {
   "slug": "life-at-40-quiz",
   "title": "What Will Your Life Look Like at 40?",
-  "description": "This just-for-fun quiz turns your choices into a picture of what your life could look like at 40, from home to work to friends.",
+  "description": "This fun quiz tells you what your life will look like at 40: rich, married with kids, single and free, abroad, your own boss, settled or still figuring it out.",
   "url": "https://ioquiz.com/tests/life-at-40-quiz",
   "category": "Fun Quizzes",
-  "itemCount": 40,
+  "itemCount": 14,
   "license": {
     "id": "CC-BY-4.0",
     "name": "Creative Commons Attribution 4.0"
   },
   "itemSource": {
     "kind": "original",
-    "name": "Original entertainment statements written for ioquiz",
+    "name": "Original everyday-choice questions written for ioquiz",
     "license": "Site original content",
-    "note": "All forty statements and four portraits were written for this site. Sources under Methodology are cited for the general idea that people picture lives in story-like shapes, not as validation for this quiz."
+    "note": "All fourteen questions and seven results were written for this site. No other quiz's questions or results are copied."
   },
-  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
   "scoring": {
-    "kind": "likert_dimensions",
-    "min": 1,
-    "max": 5,
-    "scaleLabels": [
-      "Very inaccurate",
-      "Moderately inaccurate",
-      "Neither accurate nor inaccurate",
-      "Moderately accurate",
-      "Very accurate"
-    ],
-    "scaleHint": "How accurate is this description of you lately?",
+    "kind": "choice_dimensions",
     "dimensions": [
       {
-        "id": "steady",
-        "label": "The Steady Base",
-        "lowLabel": "Flexible",
-        "highLabel": "Settled rhythm"
+        "id": "rich",
+        "label": "Rich and Successful"
       },
       {
-        "id": "chaptered",
-        "label": "The Late Bloomer",
-        "lowLabel": "One long line",
-        "highLabel": "New chapters"
+        "id": "family",
+        "label": "Married With Kids"
       },
       {
-        "id": "table",
-        "label": "The Full House",
-        "lowLabel": "Small circle",
-        "highLabel": "People at the center"
+        "id": "free",
+        "label": "Happily Single and Free"
       },
       {
-        "id": "openroad",
-        "label": "The Open Road",
-        "lowLabel": "Commitments first",
-        "highLabel": "Room to move"
+        "id": "abroad",
+        "label": "Living Abroad"
+      },
+      {
+        "id": "boss",
+        "label": "Running Your Own Business"
+      },
+      {
+        "id": "settled",
+        "label": "Settled in a Cozy Home"
+      },
+      {
+        "id": "figuring",
+        "label": "Still Figuring It Out"
       }
     ]
   },
   "questions": [
     {
       "id": "f1",
-      "type": "likert",
-      "prompt": "A predictable week sounds comfortable rather than dull.",
-      "dimension": "steady",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "It is a Friday night at 40. Where are you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "At a nice restaurant I would not have been able to afford at 25.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "b",
+          "label": "At home, after getting the kids to bed.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "c",
+          "label": "Out with friends, with no one to answer to.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "d",
+          "label": "Finishing one last thing for my business.",
+          "value": 1,
+          "dimension": "boss"
+        }
+      ]
     },
     {
       "id": "f2",
-      "type": "likert",
-      "prompt": "I like having a place I come back to.",
-      "dimension": "steady",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "What matters most to you about where you live?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Good schools and a yard.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "b",
+          "label": "Being near the fun and the people I like.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "c",
+          "label": "That it is somewhere new, ideally another country.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "d",
+          "label": "That it is mine, quiet and close to everything I need.",
+          "value": 1,
+          "dimension": "settled"
+        }
+      ]
     },
     {
       "id": "f3",
-      "type": "likert",
-      "prompt": "A routine I chose is easier than constant deciding.",
-      "dimension": "steady",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "Someone offers you a job abroad for five years.",
+      "options": [
+        {
+          "id": "a",
+          "label": "I go. Nothing is holding me back.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "b",
+          "label": "I am already looking at apartments.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "c",
+          "label": "I say no; I would rather build my own thing at home.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "d",
+          "label": "I say yes, then no, then maybe. I am not sure what I want.",
+          "value": 1,
+          "dimension": "figuring"
+        }
+      ]
     },
     {
       "id": "f4",
-      "type": "likert",
-      "prompt": "I would rather know roughly what next year looks like.",
-      "dimension": "steady",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "How do you feel about having kids?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maybe one day, but I want to see the world first.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "b",
+          "label": "Later. Right now my energy goes into my work.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "c",
+          "label": "One or two, and a calm, steady home for them.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "d",
+          "label": "Yes, once I can give them everything I did not have.",
+          "value": 1,
+          "dimension": "rich"
+        }
+      ]
     },
     {
       "id": "f5",
-      "type": "likert",
-      "prompt": "Small repeated rituals are worth keeping.",
-      "dimension": "steady",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "Your idea of success at 40:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Being my own boss.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "b",
+          "label": "A home I love and no money worries.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "c",
+          "label": "Doing something that finally feels like me.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "d",
+          "label": "A happy family around the dinner table.",
+          "value": 1,
+          "dimension": "family"
+        }
+      ]
     },
     {
       "id": "f6",
-      "type": "likert",
-      "prompt": "Too much predictability makes me restless.",
-      "dimension": "steady",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "You get a $10,000 bonus. You:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pay down the mortgage.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "b",
+          "label": "Take time off to think about what I really want.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "c",
+          "label": "Invest it.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "d",
+          "label": "Book a trip with my friends.",
+          "value": 1,
+          "dimension": "free"
+        }
+      ]
     },
     {
       "id": "f7",
-      "type": "likert",
-      "prompt": "I would rather keep my options open than settle a routine.",
-      "dimension": "steady",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "Which one would bother you most at 40?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Feeling like my life chose me, instead of me choosing it.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "b",
+          "label": "Still worrying about money.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "c",
+          "label": "Coming home to an empty house.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "d",
+          "label": "Never having lived anywhere else.",
+          "value": 1,
+          "dimension": "abroad"
+        }
+      ]
     },
     {
       "id": "f8",
-      "type": "likert",
-      "prompt": "A fixed weekly shape feels limiting to me.",
-      "dimension": "steady",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "Pick the photo you would most want on your wall at 40:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Me in front of a house I bought with my own money.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "b",
+          "label": "A family photo where everyone is laughing.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "c",
+          "label": "Me and my friends on a trip, no plan in sight.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "d",
+          "label": "The opening day of my business.",
+          "value": 1,
+          "dimension": "boss"
+        }
+      ]
     },
     {
       "id": "f9",
-      "type": "likert",
-      "prompt": "I get bored when things stay the same for a long stretch.",
-      "dimension": "steady",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "How do you feel about routine?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Routine keeps a busy household running.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "b",
+          "label": "I like a little, as long as it never gets in the way of plans.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "c",
+          "label": "Routine makes me want to move to another city.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "d",
+          "label": "Routine is my favorite thing.",
+          "value": 1,
+          "dimension": "settled"
+        }
+      ]
     },
     {
       "id": "f10",
-      "type": "likert",
-      "prompt": "I prefer to decide each week from scratch.",
-      "dimension": "steady",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "What do your weekends look like now?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Whatever I feel like that morning.",
+          "value": 1,
+          "dimension": "free"
+        },
+        {
+          "id": "b",
+          "label": "Planning my next trip.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "c",
+          "label": "Working on a side project.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "d",
+          "label": "Trying something new: a class, a hobby, a new scene.",
+          "value": 1,
+          "dimension": "figuring"
+        }
+      ]
     },
     {
       "id": "f11",
-      "type": "likert",
-      "prompt": "I can imagine starting something quite different later on.",
-      "dimension": "chaptered",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "Your friends would describe you as:",
+      "options": [
+        {
+          "id": "a",
+          "label": "The one who is always somewhere else.",
+          "value": 1,
+          "dimension": "abroad"
+        },
+        {
+          "id": "b",
+          "label": "The one who always has a new idea.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "c",
+          "label": "The steady one.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "d",
+          "label": "The ambitious one.",
+          "value": 1,
+          "dimension": "rich"
+        }
+      ]
     },
     {
       "id": "f12",
-      "type": "likert",
-      "prompt": "Changing direction does not feel like starting over.",
-      "dimension": "chaptered",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "When you picture your career, you see:",
+      "options": [
+        {
+          "id": "a",
+          "label": "My name on the door.",
+          "value": 1,
+          "dimension": "boss"
+        },
+        {
+          "id": "b",
+          "label": "A good job I stay in for years.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "c",
+          "label": "Something different from what I do now.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "d",
+          "label": "A job that leaves room for my family.",
+          "value": 1,
+          "dimension": "family"
+        }
+      ]
     },
     {
       "id": "f13",
-      "type": "likert",
-      "prompt": "I like the idea of distinct chapters rather than one long line.",
-      "dimension": "chaptered",
-      "reverse": false
+      "type": "single_choice",
+      "prompt": "How do you deal with big decisions?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Slowly, and I usually choose the safe option.",
+          "value": 1,
+          "dimension": "settled"
+        },
+        {
+          "id": "b",
+          "label": "I change my mind a few times.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "c",
+          "label": "I run the numbers.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "d",
+          "label": "I trust my gut and go.",
+          "value": 1,
+          "dimension": "free"
+        }
+      ]
     },
     {
       "id": "f14",
-      "type": "likert",
-      "prompt": "A new skill taken up years from now sounds appealing.",
-      "dimension": "chaptered",
-      "reverse": false
-    },
-    {
-      "id": "f15",
-      "type": "likert",
-      "prompt": "I am comfortable not knowing what I will be into later.",
-      "dimension": "chaptered",
-      "reverse": false
-    },
-    {
-      "id": "f16",
-      "type": "likert",
-      "prompt": "I would rather follow one path all the way through.",
-      "dimension": "chaptered",
-      "reverse": true
-    },
-    {
-      "id": "f17",
-      "type": "likert",
-      "prompt": "A big change of direction would feel like losing ground.",
-      "dimension": "chaptered",
-      "reverse": true
-    },
-    {
-      "id": "f18",
-      "type": "likert",
-      "prompt": "I prefer to build on what I already know.",
-      "dimension": "chaptered",
-      "reverse": true
-    },
-    {
-      "id": "f19",
-      "type": "likert",
-      "prompt": "Starting again in a new field does not appeal to me.",
-      "dimension": "chaptered",
-      "reverse": true
-    },
-    {
-      "id": "f20",
-      "type": "likert",
-      "prompt": "Continuity matters more to me than reinvention.",
-      "dimension": "chaptered",
-      "reverse": true
-    },
-    {
-      "id": "f21",
-      "type": "likert",
-      "prompt": "A life with regular people around the table appeals to me.",
-      "dimension": "table",
-      "reverse": false
-    },
-    {
-      "id": "f22",
-      "type": "likert",
-      "prompt": "I would plan a week around seeing people I care about.",
-      "dimension": "table",
-      "reverse": false
-    },
-    {
-      "id": "f23",
-      "type": "likert",
-      "prompt": "Shared meals and small traditions matter more than big events.",
-      "dimension": "table",
-      "reverse": false
-    },
-    {
-      "id": "f24",
-      "type": "likert",
-      "prompt": "I like the idea of being nearby for the people close to me.",
-      "dimension": "table",
-      "reverse": false
-    },
-    {
-      "id": "f25",
-      "type": "likert",
-      "prompt": "A full house feels welcoming rather than exhausting.",
-      "dimension": "table",
-      "reverse": false
-    },
-    {
-      "id": "f26",
-      "type": "likert",
-      "prompt": "I would rather keep my time mostly to myself.",
-      "dimension": "table",
-      "reverse": true
-    },
-    {
-      "id": "f27",
-      "type": "likert",
-      "prompt": "Frequent gatherings sound like a lot of energy.",
-      "dimension": "table",
-      "reverse": true
-    },
-    {
-      "id": "f28",
-      "type": "likert",
-      "prompt": "I prefer a very small circle and plenty of space.",
-      "dimension": "table",
-      "reverse": true
-    },
-    {
-      "id": "f29",
-      "type": "likert",
-      "prompt": "Regular shared plans feel like an obligation.",
-      "dimension": "table",
-      "reverse": true
-    },
-    {
-      "id": "f30",
-      "type": "likert",
-      "prompt": "Being nearby for others is not central to how I picture a week.",
-      "dimension": "table",
-      "reverse": true
-    },
-    {
-      "id": "f31",
-      "type": "likert",
-      "prompt": "Keeping room to change my mind matters to me.",
-      "dimension": "openroad",
-      "reverse": false
-    },
-    {
-      "id": "f32",
-      "type": "likert",
-      "prompt": "I would leave a slot open rather than fill the calendar.",
-      "dimension": "openroad",
-      "reverse": false
-    },
-    {
-      "id": "f33",
-      "type": "likert",
-      "prompt": "Few fixed commitments sounds like freedom.",
-      "dimension": "openroad",
-      "reverse": false
-    },
-    {
-      "id": "f34",
-      "type": "likert",
-      "prompt": "I like plans that can be undone without much cost.",
-      "dimension": "openroad",
-      "reverse": false
-    },
-    {
-      "id": "f35",
-      "type": "likert",
-      "prompt": "Being able to pick up and go is worth keeping.",
-      "dimension": "openroad",
-      "reverse": false
-    },
-    {
-      "id": "f36",
-      "type": "likert",
-      "prompt": "I prefer commitments that tie things down clearly.",
-      "dimension": "openroad",
-      "reverse": true
-    },
-    {
-      "id": "f37",
-      "type": "likert",
-      "prompt": "A full calendar feels productive rather than crowded.",
-      "dimension": "openroad",
-      "reverse": true
-    },
-    {
-      "id": "f38",
-      "type": "likert",
-      "prompt": "I would rather have things settled than reversible.",
-      "dimension": "openroad",
-      "reverse": true
-    },
-    {
-      "id": "f39",
-      "type": "likert",
-      "prompt": "Open-ended plans make me uneasy.",
-      "dimension": "openroad",
-      "reverse": true
-    },
-    {
-      "id": "f40",
-      "type": "likert",
-      "prompt": "Long commitments are easier than keeping options open.",
-      "dimension": "openroad",
-      "reverse": true
+      "type": "single_choice",
+      "prompt": "At 40, you would most like to be known for:",
+      "options": [
+        {
+          "id": "a",
+          "label": "Never being afraid to start over.",
+          "value": 1,
+          "dimension": "figuring"
+        },
+        {
+          "id": "b",
+          "label": "Being successful.",
+          "value": 1,
+          "dimension": "rich"
+        },
+        {
+          "id": "c",
+          "label": "Being a great parent or partner.",
+          "value": 1,
+          "dimension": "family"
+        },
+        {
+          "id": "d",
+          "label": "Having lived an adventurous life.",
+          "value": 1,
+          "dimension": "abroad"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,554 @@
+{
+  "slug": "what-chapter-of-life-am-i-in",
+  "title": "What Chapter of Life Am I In?",
+  "description": "This just-for-fun what chapter of life am I in quiz finds your current chapter and draws a ten-year map with a turning year and a shake-up year.",
+  "url": "https://ioquiz.com/tests/what-chapter-of-life-am-i-in",
+  "category": "Fun Quizzes",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Original life-chapter situations",
+    "license": "Original site content; no third-party scale items used",
+    "note": "All sixteen situations and the ten-year templates are original to ioquiz. They do not reproduce any other quiz."
+  },
+  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "build",
+        "label": "Building the base"
+      },
+      {
+        "id": "cross",
+        "label": "At a crossroads"
+      },
+      {
+        "id": "launch",
+        "label": "Taking off"
+      },
+      {
+        "id": "peak",
+        "label": "At the peak"
+      },
+      {
+        "id": "roots",
+        "label": "Putting down roots"
+      },
+      {
+        "id": "low",
+        "label": "Weathering a low"
+      },
+      {
+        "id": "reset",
+        "label": "Starting over"
+      },
+      {
+        "id": "rest",
+        "label": "Rest and reflection"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "lc1",
+      "type": "single_choice",
+      "prompt": "What is the first thing on your mind when you wake up on an ordinary weekday?",
+      "options": [
+        {
+          "id": "a",
+          "label": "What I need to do today to stay on track",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "b",
+          "label": "Whether I am still on the right path",
+          "value": 1,
+          "dimension": "cross"
+        },
+        {
+          "id": "c",
+          "label": "A quiet pride in how things have turned out",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "d",
+          "label": "How long I can keep this up",
+          "value": 1,
+          "dimension": "low"
+        }
+      ]
+    },
+    {
+      "id": "lc2",
+      "type": "single_choice",
+      "prompt": "A free year with no money worries appears. What do you do with it?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start the big project I keep putting off",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "b",
+          "label": "Make a home and spend it on the people close to me",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "c",
+          "label": "Move somewhere new and begin from nothing",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "d",
+          "label": "Try three very different things to see what fits",
+          "value": 1,
+          "dimension": "cross"
+        }
+      ]
+    },
+    {
+      "id": "lc3",
+      "type": "single_choice",
+      "prompt": "What do friends ask you most these days?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Whether I am doing okay",
+          "value": 1,
+          "dimension": "low"
+        },
+        {
+          "id": "b",
+          "label": "Whether I am taking enough time off",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "c",
+          "label": "What is new and what I am planning",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "d",
+          "label": "How things are going so well",
+          "value": 1,
+          "dimension": "peak"
+        }
+      ]
+    },
+    {
+      "id": "lc4",
+      "type": "single_choice",
+      "prompt": "Your calendar for the next month looks like...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Half empty, because I have cleared a lot out",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "b",
+          "label": "Full of steady, useful routine",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "c",
+          "label": "Full of things I am proud of",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "d",
+          "label": "Built around family, neighbors and home",
+          "value": 1,
+          "dimension": "roots"
+        }
+      ]
+    },
+    {
+      "id": "lc5",
+      "type": "single_choice",
+      "prompt": "How do you feel about your age right now?",
+      "options": [
+        {
+          "id": "a",
+          "label": "In between versions of myself",
+          "value": 1,
+          "dimension": "cross"
+        },
+        {
+          "id": "b",
+          "label": "Old enough to want a stable place of my own",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "c",
+          "label": "Older than I feel, with a lot to carry",
+          "value": 1,
+          "dimension": "low"
+        },
+        {
+          "id": "d",
+          "label": "Ready to enjoy the time I have",
+          "value": 1,
+          "dimension": "rest"
+        }
+      ]
+    },
+    {
+      "id": "lc6",
+      "type": "single_choice",
+      "prompt": "When you look at old photos, you mostly feel...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Excited that the best is still ahead",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "b",
+          "label": "A little sad, and a little tender",
+          "value": 1,
+          "dimension": "low"
+        },
+        {
+          "id": "c",
+          "label": "Relieved that part of my life is over",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "d",
+          "label": "Glad I started working on things back then",
+          "value": 1,
+          "dimension": "build"
+        }
+      ]
+    },
+    {
+      "id": "lc7",
+      "type": "single_choice",
+      "prompt": "It is Sunday evening. What are you most likely doing?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sorting through things I do not need anymore",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "b",
+          "label": "Doing nothing, and not feeling guilty",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "c",
+          "label": "Scrolling through other lives and comparing",
+          "value": 1,
+          "dimension": "cross"
+        },
+        {
+          "id": "d",
+          "label": "Relaxing, knowing the week is under control",
+          "value": 1,
+          "dimension": "peak"
+        }
+      ]
+    },
+    {
+      "id": "lc8",
+      "type": "single_choice",
+      "prompt": "A big decision is due this week. You...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pick the one that asks the least of me",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "b",
+          "label": "Break it into small steps and start the first one",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "c",
+          "label": "Say yes and figure out the rest as I go",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "d",
+          "label": "Check how it would affect the people close to me",
+          "value": 1,
+          "dimension": "roots"
+        }
+      ]
+    },
+    {
+      "id": "lc9",
+      "type": "single_choice",
+      "prompt": "How is your energy lately?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Steady, because I am building it up on purpose",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "b",
+          "label": "High, with more ideas than hours",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "c",
+          "label": "Good, and I have learned how to use it",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "d",
+          "label": "Coming back in waves",
+          "value": 1,
+          "dimension": "reset"
+        }
+      ]
+    },
+    {
+      "id": "lc10",
+      "type": "single_choice",
+      "prompt": "Your home right now feels like...",
+      "options": [
+        {
+          "id": "a",
+          "label": "A place that finally looks like how I wanted it",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "b",
+          "label": "The center of my life, with my people in it",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "c",
+          "label": "A retreat I do not want to leave much",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "d",
+          "label": "A place I may leave soon",
+          "value": 1,
+          "dimension": "cross"
+        }
+      ]
+    },
+    {
+      "id": "lc11",
+      "type": "single_choice",
+      "prompt": "What would you tell your younger self?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The people matter more than the plans",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "b",
+          "label": "It does get lighter",
+          "value": 1,
+          "dimension": "low"
+        },
+        {
+          "id": "c",
+          "label": "It will take longer than you think, and it will be worth it",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "d",
+          "label": "Start the thing now, not next year",
+          "value": 1,
+          "dimension": "launch"
+        }
+      ]
+    },
+    {
+      "id": "lc12",
+      "type": "single_choice",
+      "prompt": "Someone offers you advice you did not ask for. You usually...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nod, since I am already changing things",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "b",
+          "label": "Add it to the pile of opinions I am weighing",
+          "value": 1,
+          "dimension": "cross"
+        },
+        {
+          "id": "c",
+          "label": "Listen, since I know what works for me by now",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "d",
+          "label": "Feel a little tired of it",
+          "value": 1,
+          "dimension": "low"
+        }
+      ]
+    },
+    {
+      "id": "lc13",
+      "type": "single_choice",
+      "prompt": "What has been taking most of your attention lately?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Something new that I have started",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "b",
+          "label": "People who depend on me, and a place to call my own",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "c",
+          "label": "Letting go of what is over",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "d",
+          "label": "Looking after myself",
+          "value": 1,
+          "dimension": "rest"
+        }
+      ]
+    },
+    {
+      "id": "lc14",
+      "type": "single_choice",
+      "prompt": "What would make this year a good one?",
+      "options": [
+        {
+          "id": "a",
+          "label": "More of what is already working",
+          "value": 1,
+          "dimension": "peak"
+        },
+        {
+          "id": "b",
+          "label": "Feeling like myself again",
+          "value": 1,
+          "dimension": "low"
+        },
+        {
+          "id": "c",
+          "label": "More time and less pressure",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "d",
+          "label": "One clear milestone I can point to",
+          "value": 1,
+          "dimension": "build"
+        }
+      ]
+    },
+    {
+      "id": "lc15",
+      "type": "single_choice",
+      "prompt": "Which line sounds most like your own thinking?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I want to be where my people are",
+          "value": 1,
+          "dimension": "roots"
+        },
+        {
+          "id": "b",
+          "label": "I am done with how it was",
+          "value": 1,
+          "dimension": "reset"
+        },
+        {
+          "id": "c",
+          "label": "It is a slow climb and I am on it",
+          "value": 1,
+          "dimension": "build"
+        },
+        {
+          "id": "d",
+          "label": "I am not sure which door to open",
+          "value": 1,
+          "dimension": "cross"
+        }
+      ]
+    },
+    {
+      "id": "lc16",
+      "type": "single_choice",
+      "prompt": "Which mood fits where you are right now?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft and slow",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "b",
+          "label": "Restless",
+          "value": 1,
+          "dimension": "cross"
+        },
+        {
+          "id": "c",
+          "label": "Hopeful and fast",
+          "value": 1,
+          "dimension": "launch"
+        },
+        {
+          "id": "d",
+          "label": "Heavy but holding on",
+          "value": 1,
+          "dimension": "low"
+        }
+      ]
+    }
+  ]
+}

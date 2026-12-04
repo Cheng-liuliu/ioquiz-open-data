@@ -1,6 +1,6 @@
 # ioquiz open data: free personality test and quiz questions
 
-Every question behind the 81 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,692 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
+Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,656 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
 
 **Want to take the tests instead of reading them?** Every test in this repository runs free on [ioquiz.com](https://ioquiz.com/tests), with instant results, no sign-up and no email. Each row below links to its online version.
 
@@ -10,7 +10,7 @@ Every question behind the 81 free questionnaires and quizzes on [ioquiz.com](htt
 | --- | --- |
 | [`tests/<slug>.json`](tests) | One file per test: title, link to the online test, license, item source, scoring key and every question |
 | [`index.json`](index.json) | A list of all tests with question counts, formats and licenses |
-| [`all-questions.csv`](all-questions.csv) | All 2,692 questions in one flat table, for spreadsheets and quick analysis |
+| [`all-questions.csv`](all-questions.csv) | All 2,656 questions in one flat table, for spreadsheets and quick analysis |
 
 Only the questions are published here. Result descriptions, articles and artwork stay on [ioquiz.com](https://ioquiz.com). The brain games on the site generate their puzzles in code, so they have no fixed question list and are not included; you can [play them on ioquiz.com](https://ioquiz.com/categories/brain-games).
 
@@ -100,8 +100,9 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Mental Age Test](tests/mental-age.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/mental-age) |
 | [Minimalist or Maximalist Quiz](tests/minimalist-maximalist.json) | 36 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/minimalist-maximalist) |
 | [Travel Personality Quiz](tests/travel-personality.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/travel-personality) |
-| [What Kind of Life Will I Have?](tests/life-destiny-quiz.json) | 40 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-destiny-quiz) |
-| [What Will Your Life Look Like at 40?](tests/life-at-40-quiz.json) | 40 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-at-40-quiz) |
+| [What Chapter of Life Am I In?](tests/what-chapter-of-life-am-i-in.json) | 16 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/what-chapter-of-life-am-i-in) |
+| [What Kind of Life Will I Have?](tests/life-destiny-quiz.json) | 14 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-destiny-quiz) |
+| [What Will Your Life Look Like at 40?](tests/life-at-40-quiz.json) | 14 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-at-40-quiz) |
 | [Which Decade Do I Belong In?](tests/which-decade-do-i-belong-in.json) | 36 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-decade-do-i-belong-in) |
 | [Which Tarot Card Are You?](tests/which-tarot-card-are-you.json) | 22 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-tarot-card-are-you) |
 | [Who Were You in a Past Life?](tests/who-were-you-in-a-past-life.json) | 16 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/who-were-you-in-a-past-life) |

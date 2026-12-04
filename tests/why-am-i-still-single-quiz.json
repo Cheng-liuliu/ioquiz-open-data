@@ -21,27 +21,27 @@
     "dimensions": [
       {
         "id": "high_standards",
-        "label": "High Standards"
+        "label": "Your Standards Are Very High"
       },
       {
         "id": "guarded_heart",
-        "label": "Guarded Heart"
+        "label": "You Keep Your Guard Up"
       },
       {
         "id": "out_of_the_pool",
-        "label": "Out of the Pool"
+        "label": "You Are Not Meeting New People"
       },
       {
         "id": "old_wounds",
-        "label": "Old Wounds"
+        "label": "You Are Not Over the Past"
       },
       {
         "id": "bad_timing",
-        "label": "Bad Timing"
+        "label": "It Is Just Bad Timing"
       },
       {
         "id": "self_doubt",
-        "label": "Self-Doubt"
+        "label": "You Doubt Yourself"
       }
     ]
   },

@@ -21,23 +21,23 @@
     "dimensions": [
       {
         "id": "make",
-        "label": "Producing"
+        "label": "Yes, Within 2 to 5 Years"
       },
       {
         "id": "process",
-        "label": "Processing"
+        "label": "Yes, Within 1 to 4 Years"
       },
       {
         "id": "hands",
-        "label": "Hands-on"
+        "label": "Not for 15+ Years"
       },
       {
         "id": "people",
-        "label": "People"
+        "label": "Only the Admin Part"
       },
       {
         "id": "decide",
-        "label": "Deciding"
+        "label": "Only the Routine Decisions"
       }
     ]
   },

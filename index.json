@@ -662,6 +662,16 @@
       "file": "tests/political-quiz-us.json"
     },
     {
+      "slug": "what-chapter-of-life-am-i-in",
+      "title": "What Chapter of Life Am I In?",
+      "url": "https://ioquiz.com/tests/what-chapter-of-life-am-i-in",
+      "category": "Fun Quizzes",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-chapter-of-life-am-i-in.json"
+    },
+    {
       "slug": "what-is-my-biggest-weakness",
       "title": "What Is My Biggest Weakness?",
       "url": "https://ioquiz.com/tests/what-is-my-biggest-weakness",
@@ -706,8 +716,8 @@
       "title": "What Kind of Life Will I Have?",
       "url": "https://ioquiz.com/tests/life-destiny-quiz",
       "category": "Fun Quizzes",
-      "itemCount": 40,
-      "format": "likert_dimensions",
+      "itemCount": 14,
+      "format": "choice_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/life-destiny-quiz.json"
     },
@@ -736,8 +746,8 @@
       "title": "What Will Your Life Look Like at 40?",
       "url": "https://ioquiz.com/tests/life-at-40-quiz",
       "category": "Fun Quizzes",
-      "itemCount": 40,
-      "format": "likert_dimensions",
+      "itemCount": 14,
+      "format": "choice_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/life-at-40-quiz.json"
     },

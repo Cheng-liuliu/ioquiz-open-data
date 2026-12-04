@@ -21,27 +21,27 @@
     "dimensions": [
       {
         "id": "charm",
-        "label": "Charm"
+        "label": "Easily Swayed by Charm"
       },
       {
         "id": "rush",
-        "label": "Urgency"
+        "label": "Easily Rushed by Deadlines"
       },
       {
         "id": "rank",
-        "label": "Authority"
+        "label": "Easily Swayed by Authority"
       },
       {
         "id": "crowd",
-        "label": "The Crowd"
+        "label": "Easily Swayed by the Crowd"
       },
       {
         "id": "owe",
-        "label": "Favors and guilt"
+        "label": "Easily Guilt-Tripped"
       },
       {
         "id": "warmth",
-        "label": "Hot and cold"
+        "label": "Easily Hooked by Mixed Signals"
       }
     ]
   },

@@ -21,11 +21,11 @@
     "dimensions": [
       {
         "id": "need",
-        "label": "Needing approval"
+        "label": "People-Pleasing"
       },
       {
         "id": "peace",
-        "label": "Avoiding conflict"
+        "label": "Avoiding Conflict"
       },
       {
         "id": "pride",
@@ -41,7 +41,7 @@
       },
       {
         "id": "wall",
-        "label": "Keeping walls up"
+        "label": "Keeping People at a Distance"
       }
     ]
   },

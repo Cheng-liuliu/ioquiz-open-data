@@ -22,25 +22,25 @@
     "dimensions": [
       {
         "id": "logical",
-        "label": "Logic",
+        "label": "Logical Genius",
         "lowLabel": "Intuitive",
         "highLabel": "Rule-finding"
       },
       {
         "id": "creative",
-        "label": "Invention",
+        "label": "Creative Genius",
         "lowLabel": "Refines",
         "highLabel": "Makes new"
       },
       {
         "id": "verbal",
-        "label": "Language",
+        "label": "Word Genius",
         "lowLabel": "Shows",
         "highLabel": "Puts into words"
       },
       {
         "id": "spatial",
-        "label": "Space",
+        "label": "Visual Genius",
         "lowLabel": "Sequential",
         "highLabel": "Sees the shape"
       }
