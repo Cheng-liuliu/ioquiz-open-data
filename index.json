@@ -296,7 +296,7 @@
       "title": "Enneagram Test",
       "url": "https://ioquiz.com/tests/enneagram-test",
       "category": "Personality",
-      "itemCount": 36,
+      "itemCount": 47,
       "format": "choice_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/enneagram-test.json"

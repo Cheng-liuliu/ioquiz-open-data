@@ -1,6 +1,6 @@
 # ioquiz open data: free personality test and quiz questions
 
-Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,656 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
+Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,667 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
 
 **Want to take the tests instead of reading them?** Every test in this repository runs free on [ioquiz.com](https://ioquiz.com/tests), with instant results, no sign-up and no email. Each row below links to its online version.
 
@@ -10,7 +10,7 @@ Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](htt
 | --- | --- |
 | [`tests/<slug>.json`](tests) | One file per test: title, link to the online test, license, item source, scoring key and every question |
 | [`index.json`](index.json) | A list of all tests with question counts, formats and licenses |
-| [`all-questions.csv`](all-questions.csv) | All 2,656 questions in one flat table, for spreadsheets and quick analysis |
+| [`all-questions.csv`](all-questions.csv) | All 2,667 questions in one flat table, for spreadsheets and quick analysis |
 
 Only the questions are published here. Result descriptions, articles and artwork stay on [ioquiz.com](https://ioquiz.com). The brain games on the site generate their puzzles in code, so they have no fixed question list and are not included; you can [play them on ioquiz.com](https://ioquiz.com/categories/brain-games).
 
@@ -44,7 +44,7 @@ A shortened example from `tests/big-five-personality.json`:
 | `likert_dimensions` | Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100. |
 | `likert_total` | Each statement is rated on the scale, reverse-keyed items are flipped, and all items are averaged into one 0-100 score. |
 | `likert_axes` | Each statement belongs to one axis. Reverse-keyed items are flipped. Each axis score is the mean of its items, rescaled to 0-100 between its two ends. |
-| `choice_dimensions` | Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result. |
+| `choice_dimensions` | Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met. |
 | `sum_choices` | Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age). |
 | `correct_answers` | One option per question is correct (correct: true). The score is the number answered correctly. |
 
@@ -178,7 +178,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [DnD Alignment Test](tests/dnd-alignment-test.json) | 18 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/dnd-alignment-test) |
 | [Emotional Intelligence Test](tests/emotional-intelligence.json) | 48 | Rating scale, several scores | CC-BY-4.0 + Public-Domain | [Take the free test](https://ioquiz.com/tests/emotional-intelligence) |
 | [Empathy Test](tests/empathy-test.json) | 36 | Rating scale, several scores | CC-BY-4.0 + Public-Domain | [Take the free test](https://ioquiz.com/tests/empathy-test) |
-| [Enneagram Test](tests/enneagram-test.json) | 36 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/enneagram-test) |
+| [Enneagram Test](tests/enneagram-test.json) | 47 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/enneagram-test) |
 | [Highly Sensitive Person Test (HSP Test)](tests/highly-sensitive-person-test.json) | 32 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/highly-sensitive-person-test) |
 | [Introvert or Extrovert Test](tests/introvert-extrovert.json) | 36 | Rating scale, one score | CC-BY-4.0 + Public-Domain | [Take the free test](https://ioquiz.com/tests/introvert-extrovert) |
 | [Left Brain Right Brain Test](tests/left-brain-right-brain-test.json) | 30 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/left-brain-right-brain-test) |

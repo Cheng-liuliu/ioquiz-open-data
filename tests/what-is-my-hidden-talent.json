@@ -15,7 +15,7 @@
     "license": "Original site content; no third-party scale items used",
     "note": "All eighteen situations are original to ioquiz. They do not reproduce any other quiz or published scale."
   },
-  "howToScore": "Each option belongs to one dimension. A dimension's score is how often it was picked out of how often it was offered, as 0-100. The highest dimension is the result.",
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
   "scoring": {
     "kind": "choice_dimensions",
     "dimensions": [
