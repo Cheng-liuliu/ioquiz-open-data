@@ -312,6 +312,26 @@
       "file": "tests/executive-function-test.json"
     },
     {
+      "slug": "feminine-archetype-quiz",
+      "title": "Feminine Archetype Quiz",
+      "url": "https://ioquiz.com/tests/feminine-archetype-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 42,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/feminine-archetype-quiz.json"
+    },
+    {
+      "slug": "financial-freedom-calculator",
+      "title": "Financial Freedom Calculator",
+      "url": "https://ioquiz.com/tests/financial-freedom-calculator",
+      "category": "Money",
+      "itemCount": 12,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/financial-freedom-calculator.json"
+    },
+    {
       "slug": "financial-iq-quiz",
       "title": "Financial IQ Quiz",
       "url": "https://ioquiz.com/tests/financial-iq-quiz",
@@ -490,6 +510,16 @@
       "format": "likert_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/love-language.json"
+    },
+    {
+      "slug": "masculine-archetype-quiz",
+      "title": "Masculine Archetype Quiz",
+      "url": "https://ioquiz.com/tests/masculine-archetype-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 32,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/masculine-archetype-quiz.json"
     },
     {
       "slug": "mental-age",

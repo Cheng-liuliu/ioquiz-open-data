@@ -1,0 +1,371 @@
+{
+  "slug": "feminine-archetype-quiz",
+  "title": "Feminine Archetype Quiz",
+  "description": "What is my feminine archetype? Rate 42 statements to find your strongest of seven: Maiden, Mother, Queen, Lover, Huntress, Mystic or Sage.",
+  "url": "https://ioquiz.com/tests/feminine-archetype-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 42,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original statements based on published trait constructs",
+    "license": "Site original",
+    "note": "All forty-two statements are original to ioquiz. They follow the construct definitions in the cited research and do not reproduce any questionnaire or other quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "maiden",
+        "label": "Maiden",
+        "lowLabel": "Settled in the familiar",
+        "highLabel": "Curious and open"
+      },
+      {
+        "id": "mother",
+        "label": "Mother",
+        "lowLabel": "Keeps care limited",
+        "highLabel": "Cares for everyone near"
+      },
+      {
+        "id": "queen",
+        "label": "Queen",
+        "lowLabel": "Lets others lead",
+        "highLabel": "Takes charge"
+      },
+      {
+        "id": "lover",
+        "label": "Lover",
+        "lowLabel": "Reserved with feeling",
+        "highLabel": "Openly warm and sensual"
+      },
+      {
+        "id": "huntress",
+        "label": "Huntress",
+        "lowLabel": "Prefers company and consensus",
+        "highLabel": "Fiercely self-reliant"
+      },
+      {
+        "id": "mystic",
+        "label": "Mystic",
+        "lowLabel": "Outward and practical",
+        "highLabel": "Inward and intuitive"
+      },
+      {
+        "id": "sage",
+        "label": "Sage",
+        "lowLabel": "Goes with instinct",
+        "highLabel": "Analyzes and seeks truth"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "f1",
+      "type": "likert",
+      "prompt": "I still get excited about trying something I have never done before.",
+      "dimension": "maiden",
+      "reverse": false
+    },
+    {
+      "id": "f2",
+      "type": "likert",
+      "prompt": "I notice quickly when someone close to me is not okay.",
+      "dimension": "mother",
+      "reverse": false
+    },
+    {
+      "id": "f3",
+      "type": "likert",
+      "prompt": "I take charge naturally when a group needs direction.",
+      "dimension": "queen",
+      "reverse": false
+    },
+    {
+      "id": "f4",
+      "type": "likert",
+      "prompt": "I show affection openly, with words, touch or small gestures.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "f5",
+      "type": "likert",
+      "prompt": "I would rather work something out alone than ask for help.",
+      "dimension": "huntress",
+      "reverse": false
+    },
+    {
+      "id": "f6",
+      "type": "likert",
+      "prompt": "I need regular quiet time alone to feel like myself.",
+      "dimension": "mystic",
+      "reverse": false
+    },
+    {
+      "id": "f7",
+      "type": "likert",
+      "prompt": "I enjoy taking a problem apart until I understand how it works.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "f8",
+      "type": "likert",
+      "prompt": "I find it easy to be playful, even with people I have just met.",
+      "dimension": "maiden",
+      "reverse": false
+    },
+    {
+      "id": "f9",
+      "type": "likert",
+      "prompt": "I feel most useful when I am looking after someone.",
+      "dimension": "mother",
+      "reverse": false
+    },
+    {
+      "id": "f10",
+      "type": "likert",
+      "prompt": "I hold high standards for how I am treated.",
+      "dimension": "queen",
+      "reverse": false
+    },
+    {
+      "id": "f11",
+      "type": "likert",
+      "prompt": "I care a lot about how a place looks, smells and feels.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "f12",
+      "type": "likert",
+      "prompt": "I feel restless when someone else sets my schedule.",
+      "dimension": "huntress",
+      "reverse": false
+    },
+    {
+      "id": "f13",
+      "type": "likert",
+      "prompt": "I trust my gut feelings about people and situations.",
+      "dimension": "mystic",
+      "reverse": false
+    },
+    {
+      "id": "f14",
+      "type": "likert",
+      "prompt": "I would rather hear the truth than something comforting.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "f15",
+      "type": "likert",
+      "prompt": "I follow my curiosity even when I cannot say where it leads.",
+      "dimension": "maiden",
+      "reverse": false
+    },
+    {
+      "id": "f16",
+      "type": "likert",
+      "prompt": "People tend to come to me when they need comfort.",
+      "dimension": "mother",
+      "reverse": false
+    },
+    {
+      "id": "f17",
+      "type": "likert",
+      "prompt": "I am comfortable making the final call, even if some people disagree.",
+      "dimension": "queen",
+      "reverse": false
+    },
+    {
+      "id": "f18",
+      "type": "likert",
+      "prompt": "I slip into deep, intense conversations with people quite easily.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "f19",
+      "type": "likert",
+      "prompt": "I go after what I want even when it is a long shot.",
+      "dimension": "huntress",
+      "reverse": false
+    },
+    {
+      "id": "f20",
+      "type": "likert",
+      "prompt": "I often sense that there is something larger than everyday life.",
+      "dimension": "mystic",
+      "reverse": false
+    },
+    {
+      "id": "f21",
+      "type": "likert",
+      "prompt": "I read or look things up simply for the pleasure of knowing.",
+      "dimension": "sage",
+      "reverse": false
+    },
+    {
+      "id": "f22",
+      "type": "likert",
+      "prompt": "I would rather stick with what I know than try something unfamiliar.",
+      "dimension": "maiden",
+      "reverse": true
+    },
+    {
+      "id": "f23",
+      "type": "likert",
+      "prompt": "I find it hard to make time for other people's problems.",
+      "dimension": "mother",
+      "reverse": true
+    },
+    {
+      "id": "f24",
+      "type": "likert",
+      "prompt": "I avoid being the person in charge.",
+      "dimension": "queen",
+      "reverse": true
+    },
+    {
+      "id": "f25",
+      "type": "likert",
+      "prompt": "I keep my feelings to myself, even with people I love.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "f26",
+      "type": "likert",
+      "prompt": "I feel uneasy making a big decision without talking it over first.",
+      "dimension": "huntress",
+      "reverse": true
+    },
+    {
+      "id": "f27",
+      "type": "likert",
+      "prompt": "I rarely stop to think about the meaning of my life.",
+      "dimension": "mystic",
+      "reverse": true
+    },
+    {
+      "id": "f28",
+      "type": "likert",
+      "prompt": "I rarely stay with a complicated idea once it gets difficult.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "f29",
+      "type": "likert",
+      "prompt": "Most things feel less magical to me than they used to.",
+      "dimension": "maiden",
+      "reverse": true
+    },
+    {
+      "id": "f30",
+      "type": "likert",
+      "prompt": "Looking after others drains me more than it rewards me.",
+      "dimension": "mother",
+      "reverse": true
+    },
+    {
+      "id": "f31",
+      "type": "likert",
+      "prompt": "In a group I often let other people's preferences override mine.",
+      "dimension": "queen",
+      "reverse": true
+    },
+    {
+      "id": "f32",
+      "type": "likert",
+      "prompt": "I rarely pay attention to how things feel to the touch or taste.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "f33",
+      "type": "likert",
+      "prompt": "I am happiest when my plans fit neatly with other people's.",
+      "dimension": "huntress",
+      "reverse": true
+    },
+    {
+      "id": "f34",
+      "type": "likert",
+      "prompt": "I am more at ease with practical matters than with my inner life.",
+      "dimension": "mystic",
+      "reverse": true
+    },
+    {
+      "id": "f35",
+      "type": "likert",
+      "prompt": "I would rather not think too hard about why things happen.",
+      "dimension": "sage",
+      "reverse": true
+    },
+    {
+      "id": "f36",
+      "type": "likert",
+      "prompt": "I find it hard to stay hopeful when plans fall through.",
+      "dimension": "maiden",
+      "reverse": true
+    },
+    {
+      "id": "f37",
+      "type": "likert",
+      "prompt": "I prefer that people sort out their own troubles.",
+      "dimension": "mother",
+      "reverse": true
+    },
+    {
+      "id": "f38",
+      "type": "likert",
+      "prompt": "I find it hard to ask for the recognition I have earned.",
+      "dimension": "queen",
+      "reverse": true
+    },
+    {
+      "id": "f39",
+      "type": "likert",
+      "prompt": "Physical affection tends to feel awkward to me.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "f40",
+      "type": "likert",
+      "prompt": "I find it hard to spend a weekend alone.",
+      "dimension": "huntress",
+      "reverse": true
+    },
+    {
+      "id": "f41",
+      "type": "likert",
+      "prompt": "Silence makes me uncomfortable.",
+      "dimension": "mystic",
+      "reverse": true
+    },
+    {
+      "id": "f42",
+      "type": "likert",
+      "prompt": "I make most decisions on feeling alone, without weighing the facts.",
+      "dimension": "sage",
+      "reverse": true
+    }
+  ]
+}
