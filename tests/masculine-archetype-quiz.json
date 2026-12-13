@@ -1,0 +1,283 @@
+{
+  "slug": "masculine-archetype-quiz",
+  "title": "Masculine Archetype Quiz",
+  "description": "What is my masculine archetype? Rate 32 statements to find your strongest of four: King, Warrior, Magician or Lover.",
+  "url": "https://ioquiz.com/tests/masculine-archetype-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 32,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "ioquiz original statements based on published trait constructs",
+    "license": "Site original",
+    "note": "All thirty-two statements are original to ioquiz. They follow the construct definitions in the cited research and do not reproduce any questionnaire or other quiz."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Very inaccurate",
+      "Moderately inaccurate",
+      "Neither accurate nor inaccurate",
+      "Moderately accurate",
+      "Very accurate"
+    ],
+    "dimensions": [
+      {
+        "id": "king",
+        "label": "King",
+        "lowLabel": "Leaves the deciding to others",
+        "highLabel": "Orders, decides and takes responsibility"
+      },
+      {
+        "id": "warrior",
+        "label": "Warrior",
+        "lowLabel": "Eases off when it gets hard",
+        "highLabel": "Disciplined and committed"
+      },
+      {
+        "id": "magician",
+        "label": "Magician",
+        "lowLabel": "Follows the method",
+        "highLabel": "Insightful and strategic"
+      },
+      {
+        "id": "lover",
+        "label": "Lover",
+        "lowLabel": "Reserved with feeling",
+        "highLabel": "Passionate and connected"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "m1",
+      "type": "likert",
+      "prompt": "I feel responsible for how the people around me are doing.",
+      "dimension": "king",
+      "reverse": false
+    },
+    {
+      "id": "m2",
+      "type": "likert",
+      "prompt": "I keep going on a hard goal long after the excitement has worn off.",
+      "dimension": "warrior",
+      "reverse": false
+    },
+    {
+      "id": "m3",
+      "type": "likert",
+      "prompt": "I enjoy figuring out how things really work.",
+      "dimension": "magician",
+      "reverse": false
+    },
+    {
+      "id": "m4",
+      "type": "likert",
+      "prompt": "I feel other people's emotions strongly.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "m5",
+      "type": "likert",
+      "prompt": "I stay calm and fair when the people around me are upset.",
+      "dimension": "king",
+      "reverse": false
+    },
+    {
+      "id": "m6",
+      "type": "likert",
+      "prompt": "I stay loyal to a cause or a person even when it costs me.",
+      "dimension": "warrior",
+      "reverse": false
+    },
+    {
+      "id": "m7",
+      "type": "likert",
+      "prompt": "I can usually tell what someone wants beneath what they say.",
+      "dimension": "magician",
+      "reverse": false
+    },
+    {
+      "id": "m8",
+      "type": "likert",
+      "prompt": "I throw myself into what I love, whether it is a person, a craft or a place.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "m9",
+      "type": "likert",
+      "prompt": "I like building something, such as a family, team or project, that will outlast me.",
+      "dimension": "king",
+      "reverse": false
+    },
+    {
+      "id": "m10",
+      "type": "likert",
+      "prompt": "I train or practice on a routine even on days I do not feel like it.",
+      "dimension": "warrior",
+      "reverse": false
+    },
+    {
+      "id": "m11",
+      "type": "likert",
+      "prompt": "I like to learn a skill deeply and then teach it to others.",
+      "dimension": "magician",
+      "reverse": false
+    },
+    {
+      "id": "m12",
+      "type": "likert",
+      "prompt": "I enjoy food, music, nature and touch fully in the moment.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "m13",
+      "type": "likert",
+      "prompt": "I give credit to people who earn it, and I say so.",
+      "dimension": "king",
+      "reverse": false
+    },
+    {
+      "id": "m14",
+      "type": "likert",
+      "prompt": "I face a difficult situation head on rather than avoid it.",
+      "dimension": "warrior",
+      "reverse": false
+    },
+    {
+      "id": "m15",
+      "type": "likert",
+      "prompt": "I often see a clever way around a problem that others have missed.",
+      "dimension": "magician",
+      "reverse": false
+    },
+    {
+      "id": "m16",
+      "type": "likert",
+      "prompt": "I speak openly about how I feel to people I trust.",
+      "dimension": "lover",
+      "reverse": false
+    },
+    {
+      "id": "m17",
+      "type": "likert",
+      "prompt": "I find it hard to make a final decision that other people rely on.",
+      "dimension": "king",
+      "reverse": true
+    },
+    {
+      "id": "m18",
+      "type": "likert",
+      "prompt": "I tend to give up when a goal turns out to be tougher than expected.",
+      "dimension": "warrior",
+      "reverse": true
+    },
+    {
+      "id": "m19",
+      "type": "likert",
+      "prompt": "I rarely look for the reason behind why things happen.",
+      "dimension": "magician",
+      "reverse": true
+    },
+    {
+      "id": "m20",
+      "type": "likert",
+      "prompt": "I keep my feelings to myself, even with people I love.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "m21",
+      "type": "likert",
+      "prompt": "I tend to let things drift rather than set rules or standards.",
+      "dimension": "king",
+      "reverse": true
+    },
+    {
+      "id": "m22",
+      "type": "likert",
+      "prompt": "I put off hard tasks until the last moment.",
+      "dimension": "warrior",
+      "reverse": true
+    },
+    {
+      "id": "m23",
+      "type": "likert",
+      "prompt": "I would rather follow a method than understand why it works.",
+      "dimension": "magician",
+      "reverse": true
+    },
+    {
+      "id": "m24",
+      "type": "likert",
+      "prompt": "I find it hard to get excited about things.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "m25",
+      "type": "likert",
+      "prompt": "I would rather someone else were responsible for the outcome.",
+      "dimension": "king",
+      "reverse": true
+    },
+    {
+      "id": "m26",
+      "type": "likert",
+      "prompt": "I avoid confrontation even when it is necessary.",
+      "dimension": "warrior",
+      "reverse": true
+    },
+    {
+      "id": "m27",
+      "type": "likert",
+      "prompt": "I have little patience for complicated ideas.",
+      "dimension": "magician",
+      "reverse": true
+    },
+    {
+      "id": "m28",
+      "type": "likert",
+      "prompt": "I rarely notice the mood in a room.",
+      "dimension": "lover",
+      "reverse": true
+    },
+    {
+      "id": "m29",
+      "type": "likert",
+      "prompt": "I find it hard to be generous with praise when others do well.",
+      "dimension": "king",
+      "reverse": true
+    },
+    {
+      "id": "m30",
+      "type": "likert",
+      "prompt": "My commitments change often, depending on my mood.",
+      "dimension": "warrior",
+      "reverse": true
+    },
+    {
+      "id": "m31",
+      "type": "likert",
+      "prompt": "I tend to miss hidden motives or subtext in a conversation.",
+      "dimension": "magician",
+      "reverse": true
+    },
+    {
+      "id": "m32",
+      "type": "likert",
+      "prompt": "I am uncomfortable showing affection.",
+      "dimension": "lover",
+      "reverse": true
+    }
+  ]
+}

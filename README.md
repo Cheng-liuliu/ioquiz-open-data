@@ -1,6 +1,6 @@
 # ioquiz open data: free personality test and quiz questions
 
-Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,667 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
+Every question behind the 85 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,753 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
 
 **Want to take the tests instead of reading them?** Every test in this repository runs free on [ioquiz.com](https://ioquiz.com/tests), with instant results, no sign-up and no email. Each row below links to its online version.
 
@@ -10,7 +10,7 @@ Every question behind the 82 free questionnaires and quizzes on [ioquiz.com](htt
 | --- | --- |
 | [`tests/<slug>.json`](tests) | One file per test: title, link to the online test, license, item source, scoring key and every question |
 | [`index.json`](index.json) | A list of all tests with question counts, formats and licenses |
-| [`all-questions.csv`](all-questions.csv) | All 2,667 questions in one flat table, for spreadsheets and quick analysis |
+| [`all-questions.csv`](all-questions.csv) | All 2,753 questions in one flat table, for spreadsheets and quick analysis |
 
 Only the questions are published here. Result descriptions, articles and artwork stay on [ioquiz.com](https://ioquiz.com). The brain games on the site generate their puzzles in code, so they have no fixed question list and are not included; you can [play them on ioquiz.com](https://ioquiz.com/categories/brain-games).
 
@@ -96,7 +96,9 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Does My Cat Love Me Quiz](tests/does-my-cat-love-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-cat-love-me-quiz) |
 | [Does My Dog Love Me Quiz](tests/does-my-dog-love-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-dog-love-me-quiz) |
 | [Dog Personality Quiz](tests/dog-personality-quiz.json) | 30 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/dog-personality-quiz) |
+| [Feminine Archetype Quiz](tests/feminine-archetype-quiz.json) | 42 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/feminine-archetype-quiz) |
 | [How Long Would You Survive Without Your Phone?](tests/how-long-would-you-survive-without-your-phone.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/how-long-would-you-survive-without-your-phone) |
+| [Masculine Archetype Quiz](tests/masculine-archetype-quiz.json) | 32 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/masculine-archetype-quiz) |
 | [Mental Age Test](tests/mental-age.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/mental-age) |
 | [Minimalist or Maximalist Quiz](tests/minimalist-maximalist.json) | 36 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/minimalist-maximalist) |
 | [Travel Personality Quiz](tests/travel-personality.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/travel-personality) |
@@ -160,6 +162,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 
 | Test | Questions | Format | License | Take it online |
 | --- | ---: | --- | --- | --- |
+| [Financial Freedom Calculator](tests/financial-freedom-calculator.json) | 12 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/financial-freedom-calculator) |
 | [Financial IQ Quiz](tests/financial-iq-quiz.json) | 36 | Knowledge quiz with answers | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/financial-iq-quiz) |
 | [Financial Literacy Quiz](tests/financial-literacy-quiz.json) | 36 | Knowledge quiz with answers | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/financial-literacy-quiz) |
 | [How Rich Will I Be?](tests/how-rich-could-you-become.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/how-rich-could-you-become) |
