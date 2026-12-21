@@ -1,7 +1,7 @@
 {
   "slug": "who-were-you-in-a-past-life",
   "title": "Who Were You in a Past Life?",
-  "description": "This past life quiz finds who you were in a past life among eight roles, from Warrior to Merchant.",
+  "description": "Find out who you were in a past life, from a Viking warrior to a cat in Ancient Egypt, plus where you lived, how long you lived and your secret.",
   "url": "https://ioquiz.com/tests/who-were-you-in-a-past-life",
   "category": "Fun Quizzes",
   "itemCount": 16,
@@ -11,9 +11,9 @@
   },
   "itemSource": {
     "kind": "original",
-    "name": "Eight past-life roles",
+    "name": "Sixteen past lives from history",
     "license": "Original items",
-    "note": "The eight roles are broad, long-standing categories of work and temperament. All questions and results are original text written by ioquiz, and none is copied from another quiz."
+    "note": "The sixteen lives are well-documented times and places. All questions and results are original text written by ioquiz, and none is copied from another quiz."
   },
   "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
   "scoring": {
@@ -21,35 +21,67 @@
     "dimensions": [
       {
         "id": "warrior",
-        "label": "The Warrior"
-      },
-      {
-        "id": "healer",
-        "label": "The Healer"
-      },
-      {
-        "id": "scholar",
-        "label": "The Scholar"
+        "label": "Viking warrior"
       },
       {
         "id": "explorer",
-        "label": "The Explorer"
-      },
-      {
-        "id": "artisan",
-        "label": "The Artisan"
+        "label": "Caribbean pirate"
       },
       {
         "id": "ruler",
-        "label": "The Ruler"
+        "label": "Egyptian pharaoh"
+      },
+      {
+        "id": "scholar",
+        "label": "Monk scribe"
       },
       {
         "id": "mystic",
-        "label": "The Mystic"
+        "label": "Greek oracle"
+      },
+      {
+        "id": "artisan",
+        "label": "Renaissance painter"
       },
       {
         "id": "merchant",
-        "label": "The Merchant"
+        "label": "Silk Road trader"
+      },
+      {
+        "id": "healer",
+        "label": "1800s nurse"
+      },
+      {
+        "id": "gladiator",
+        "label": "Roman gladiator"
+      },
+      {
+        "id": "polar",
+        "label": "Polar explorer"
+      },
+      {
+        "id": "jester",
+        "label": "Court jester"
+      },
+      {
+        "id": "alchemist",
+        "label": "Alchemist"
+      },
+      {
+        "id": "keeper",
+        "label": "Lighthouse keeper"
+      },
+      {
+        "id": "jazz",
+        "label": "Jazz musician"
+      },
+      {
+        "id": "samurai",
+        "label": "Samurai"
+      },
+      {
+        "id": "cat",
+        "label": "Egyptian cat"
       }
     ]
   },
@@ -57,496 +89,704 @@
     {
       "id": "p1",
       "type": "single_choice",
-      "prompt": "You have a free day with nothing planned. You:",
+      "prompt": "Pick a free Saturday:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Spend it reading, or looking something up until it is dark.",
-          "value": 1,
-          "dimension": "scholar"
-        },
-        {
-          "id": "b",
-          "label": "Go for a hard workout or a run, and enjoy being worn out.",
+          "label": "Chopping firewood, then a big dinner",
           "value": 1,
           "dimension": "warrior"
         },
         {
-          "id": "c",
-          "label": "Sit somewhere quiet, light a candle and let my thoughts settle.",
+          "id": "b",
+          "label": "A boat, a cooler and no plan",
           "value": 1,
-          "dimension": "mystic"
+          "dimension": "explorer"
+        },
+        {
+          "id": "c",
+          "label": "A library window seat, all day",
+          "value": 1,
+          "dimension": "scholar"
         },
         {
           "id": "d",
-          "label": "Check in on someone who has had a hard week.",
+          "label": "Making soup for a sick friend",
           "value": 1,
           "dimension": "healer"
+        },
+        {
+          "id": "e",
+          "label": "A winter hike where nobody goes",
+          "value": 1,
+          "dimension": "polar"
+        },
+        {
+          "id": "f",
+          "label": "Alone on a beach, watching the weather",
+          "value": 1,
+          "dimension": "keeper"
         }
       ]
     },
     {
       "id": "p2",
       "type": "single_choice",
-      "prompt": "On a group trip, you naturally become:",
+      "prompt": "At a party, you are:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "The one who makes the decisions and keeps everyone on schedule.",
-          "value": 1,
-          "dimension": "ruler"
-        },
-        {
-          "id": "b",
-          "label": "The one who finds the hidden alley or the best viewpoint.",
+          "label": "The one starting a dare",
           "value": 1,
           "dimension": "explorer"
         },
         {
-          "id": "c",
-          "label": "The one who carries the heavy bags and watches out for everyone.",
+          "id": "b",
+          "label": "The one deciding where we go next",
           "value": 1,
-          "dimension": "warrior"
+          "dimension": "ruler"
+        },
+        {
+          "id": "c",
+          "label": "In the corner, reading the room",
+          "value": 1,
+          "dimension": "mystic"
         },
         {
           "id": "d",
-          "label": "The one who finds the best deal and haggles over a souvenir.",
+          "label": "Winning the arm-wrestling",
           "value": 1,
-          "dimension": "merchant"
+          "dimension": "gladiator"
+        },
+        {
+          "id": "e",
+          "label": "The one doing impressions",
+          "value": 1,
+          "dimension": "jester"
+        },
+        {
+          "id": "f",
+          "label": "At the piano, or next to the speakers",
+          "value": 1,
+          "dimension": "jazz"
         }
       ]
     },
     {
       "id": "p3",
       "type": "single_choice",
-      "prompt": "A stranger shouts for help on the street. You:",
+      "prompt": "Which would you most like to own?",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Kneel to check whether they are hurt, and call for help.",
-          "value": 1,
-          "dimension": "healer"
-        },
-        {
-          "id": "b",
-          "label": "Take charge and tell people what to do.",
+          "label": "A house with a staff of twenty",
           "value": 1,
           "dimension": "ruler"
         },
         {
-          "id": "c",
-          "label": "Scan the street to work out what happened before anyone moves.",
+          "id": "b",
+          "label": "A first edition of an old book",
           "value": 1,
-          "dimension": "explorer"
+          "dimension": "scholar"
+        },
+        {
+          "id": "c",
+          "label": "A set of really good brushes",
+          "value": 1,
+          "dimension": "artisan"
         },
         {
           "id": "d",
-          "label": "Rush in to protect them.",
+          "label": "A coat rated for minus 40",
           "value": 1,
-          "dimension": "warrior"
+          "dimension": "polar"
+        },
+        {
+          "id": "e",
+          "label": "A chemistry set with real chemicals",
+          "value": 1,
+          "dimension": "alchemist"
+        },
+        {
+          "id": "f",
+          "label": "A perfectly balanced sword",
+          "value": 1,
+          "dimension": "samurai"
         }
       ]
     },
     {
       "id": "p4",
       "type": "single_choice",
-      "prompt": "Which museum room would you stay in longest?",
+      "prompt": "Where would you love to live?",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Trade routes, old coins and maps.",
-          "value": 1,
-          "dimension": "merchant"
-        },
-        {
-          "id": "b",
-          "label": "Crowns, palaces and portraits of old rulers.",
-          "value": 1,
-          "dimension": "ruler"
-        },
-        {
-          "id": "c",
-          "label": "Manuscripts and early scientific instruments.",
+          "label": "A stone cottage with thick walls",
           "value": 1,
           "dimension": "scholar"
         },
         {
-          "id": "d",
-          "label": "Temples, sacred objects and carved ritual masks.",
+          "id": "b",
+          "label": "High on a hill, with a view",
           "value": 1,
           "dimension": "mystic"
+        },
+        {
+          "id": "c",
+          "label": "Above a busy market",
+          "value": 1,
+          "dimension": "merchant"
+        },
+        {
+          "id": "d",
+          "label": "Anywhere with an audience",
+          "value": 1,
+          "dimension": "jester"
+        },
+        {
+          "id": "e",
+          "label": "On a cliff by the sea",
+          "value": 1,
+          "dimension": "keeper"
+        },
+        {
+          "id": "f",
+          "label": "Wherever the sun hits the floor",
+          "value": 1,
+          "dimension": "cat"
         }
       ]
     },
     {
       "id": "p5",
       "type": "single_choice",
-      "prompt": "Your best skill is:",
+      "prompt": "Pick a smell:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Getting people to follow a plan.",
+          "label": "Incense smoke",
           "value": 1,
-          "dimension": "ruler"
+          "dimension": "mystic"
         },
         {
           "id": "b",
-          "label": "Spotting value and striking a good bargain.",
+          "label": "Oil paint and fresh sawdust",
           "value": 1,
-          "dimension": "merchant"
+          "dimension": "artisan"
         },
         {
           "id": "c",
-          "label": "Understanding how things work.",
+          "label": "Clean sheets and soap",
           "value": 1,
-          "dimension": "scholar"
+          "dimension": "healer"
         },
         {
           "id": "d",
-          "label": "Finding my way in unfamiliar places.",
+          "label": "Something odd burning on a stove",
           "value": 1,
-          "dimension": "explorer"
+          "dimension": "alchemist"
+        },
+        {
+          "id": "e",
+          "label": "A smoky bar at midnight",
+          "value": 1,
+          "dimension": "jazz"
+        },
+        {
+          "id": "f",
+          "label": "Wood smoke and salt air",
+          "value": 1,
+          "dimension": "warrior"
         }
       ]
     },
     {
       "id": "p6",
       "type": "single_choice",
-      "prompt": "Which tool would you most like to own?",
+      "prompt": "Your best skill is:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "A sturdy pair of boots and a good pocket knife.",
-          "value": 1,
-          "dimension": "warrior"
-        },
-        {
-          "id": "b",
-          "label": "A set of fine hand tools that fit my grip.",
+          "label": "Getting tiny details exactly right",
           "value": 1,
           "dimension": "artisan"
         },
         {
-          "id": "c",
-          "label": "A big map of everything I am responsible for.",
+          "id": "b",
+          "label": "Getting a good price",
           "value": 1,
-          "dimension": "ruler"
+          "dimension": "merchant"
+        },
+        {
+          "id": "c",
+          "label": "Performing under pressure",
+          "value": 1,
+          "dimension": "gladiator"
         },
         {
           "id": "d",
-          "label": "A library card and a quiet desk.",
+          "label": "Staying alert when everyone sleeps",
           "value": 1,
-          "dimension": "scholar"
+          "dimension": "keeper"
+        },
+        {
+          "id": "e",
+          "label": "Self-discipline",
+          "value": 1,
+          "dimension": "samurai"
+        },
+        {
+          "id": "f",
+          "label": "Talking my way out of trouble",
+          "value": 1,
+          "dimension": "explorer"
         }
       ]
     },
     {
       "id": "p7",
       "type": "single_choice",
-      "prompt": "A good day's work feels like:",
+      "prompt": "Pick a drink:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Hard, physical and finished before sunset.",
+          "label": "Sweet mint tea, very strong",
           "value": 1,
-          "dimension": "warrior"
+          "dimension": "merchant"
         },
         {
           "id": "b",
-          "label": "Calm and meaningful, even if nobody noticed.",
+          "label": "A proper cup of tea",
           "value": 1,
-          "dimension": "mystic"
+          "dimension": "healer"
         },
         {
           "id": "c",
-          "label": "Making something I can hold in my hands.",
+          "label": "Anything hot, from a flask",
           "value": 1,
-          "dimension": "artisan"
+          "dimension": "polar"
         },
         {
           "id": "d",
-          "label": "A busy day full of deals and conversations.",
+          "label": "A cocktail after midnight",
           "value": 1,
-          "dimension": "merchant"
+          "dimension": "jazz"
+        },
+        {
+          "id": "e",
+          "label": "Milk, from a saucer, thank you",
+          "value": 1,
+          "dimension": "cat"
+        },
+        {
+          "id": "f",
+          "label": "Whatever is most expensive",
+          "value": 1,
+          "dimension": "ruler"
         }
       ]
     },
     {
       "id": "p8",
       "type": "single_choice",
-      "prompt": "Which long trip would you choose?",
+      "prompt": "Something goes wrong. You:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "A one-way ticket and no plan.",
+          "label": "Check who is hurt",
           "value": 1,
-          "dimension": "explorer"
+          "dimension": "healer"
         },
         {
           "id": "b",
-          "label": "A tour of old libraries and universities.",
+          "label": "Step forward. People are watching.",
           "value": 1,
-          "dimension": "scholar"
+          "dimension": "gladiator"
         },
         {
           "id": "c",
-          "label": "A tough trek that tests my limits.",
+          "label": "Crack a joke to break the tension",
+          "value": 1,
+          "dimension": "jester"
+        },
+        {
+          "id": "d",
+          "label": "Stay calm and wait for the right moment",
+          "value": 1,
+          "dimension": "samurai"
+        },
+        {
+          "id": "e",
+          "label": "Grab something heavy and go",
           "value": 1,
           "dimension": "warrior"
         },
         {
-          "id": "d",
-          "label": "A pilgrimage, or a stay in a monastery.",
+          "id": "f",
+          "label": "Write down exactly what happened",
           "value": 1,
-          "dimension": "mystic"
+          "dimension": "scholar"
         }
       ]
     },
     {
       "id": "p9",
       "type": "single_choice",
-      "prompt": "Your home would have:",
+      "prompt": "Pick a pet:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Maps, souvenirs and a packed bag by the door.",
+          "label": "A big, loyal dog",
+          "value": 1,
+          "dimension": "gladiator"
+        },
+        {
+          "id": "b",
+          "label": "A team of sled dogs",
+          "value": 1,
+          "dimension": "polar"
+        },
+        {
+          "id": "c",
+          "label": "A raven",
+          "value": 1,
+          "dimension": "alchemist"
+        },
+        {
+          "id": "d",
+          "label": "I am the pet",
+          "value": 1,
+          "dimension": "cat"
+        },
+        {
+          "id": "e",
+          "label": "A parrot, obviously",
           "value": 1,
           "dimension": "explorer"
         },
         {
-          "id": "b",
-          "label": "A workbench with half-finished projects.",
-          "value": 1,
-          "dimension": "artisan"
-        },
-        {
-          "id": "c",
-          "label": "Candles, incense and a shelf of meaningful objects.",
+          "id": "f",
+          "label": "A snake",
           "value": 1,
           "dimension": "mystic"
-        },
-        {
-          "id": "d",
-          "label": "A big table where everyone gathers and decisions get made.",
-          "value": 1,
-          "dimension": "ruler"
         }
       ]
     },
     {
       "id": "p10",
       "type": "single_choice",
-      "prompt": "People compliment you on your:",
+      "prompt": "Which job sounds most fun today?",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Eye for detail and steady hands.",
+          "label": "Expedition guide",
           "value": 1,
-          "dimension": "artisan"
+          "dimension": "polar"
         },
         {
           "id": "b",
-          "label": "Charm and sense of what people want.",
+          "label": "Stand-up comedian",
           "value": 1,
-          "dimension": "merchant"
+          "dimension": "jester"
         },
         {
           "id": "c",
-          "label": "Gentle touch and good listening.",
+          "label": "Any quiet night shift",
           "value": 1,
-          "dimension": "healer"
+          "dimension": "keeper"
         },
         {
           "id": "d",
-          "label": "Courage and endurance.",
+          "label": "Anything outdoors and physical",
           "value": 1,
           "dimension": "warrior"
+        },
+        {
+          "id": "e",
+          "label": "CEO",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "f",
+          "label": "Furniture maker",
+          "value": 1,
+          "dimension": "artisan"
         }
       ]
     },
     {
       "id": "p11",
       "type": "single_choice",
-      "prompt": "When you are stressed, you:",
+      "prompt": "How do you learn something new?",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Look after somebody else, which calms me.",
+          "label": "Mess it up in public and laugh",
           "value": 1,
-          "dimension": "healer"
+          "dimension": "jester"
         },
         {
           "id": "b",
-          "label": "Read up on the problem until I understand it.",
+          "label": "Experiments, even ones that explode",
+          "value": 1,
+          "dimension": "alchemist"
+        },
+        {
+          "id": "c",
+          "label": "By ear, making it up as I go",
+          "value": 1,
+          "dimension": "jazz"
+        },
+        {
+          "id": "d",
+          "label": "On the job, no manual",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "e",
+          "label": "Read every book on it",
           "value": 1,
           "dimension": "scholar"
         },
         {
-          "id": "c",
-          "label": "Make a list and take charge of the plan.",
+          "id": "f",
+          "label": "Ask a lot of strangers",
           "value": 1,
-          "dimension": "ruler"
-        },
-        {
-          "id": "d",
-          "label": "Work with my hands, cooking, fixing or making something.",
-          "value": 1,
-          "dimension": "artisan"
+          "dimension": "merchant"
         }
       ]
     },
     {
       "id": "p12",
       "type": "single_choice",
-      "prompt": "A smell that makes you happy is:",
+      "prompt": "What would bother you most?",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "A busy market, with spices, leather and coffee.",
+          "label": "Never finding the answer",
           "value": 1,
-          "dimension": "merchant"
+          "dimension": "alchemist"
         },
         {
           "id": "b",
-          "label": "Incense and candle smoke.",
+          "label": "Missing something important",
+          "value": 1,
+          "dimension": "keeper"
+        },
+        {
+          "id": "c",
+          "label": "Letting my people down",
+          "value": 1,
+          "dimension": "samurai"
+        },
+        {
+          "id": "d",
+          "label": "Being forgotten",
+          "value": 1,
+          "dimension": "ruler"
+        },
+        {
+          "id": "e",
+          "label": "Being misunderstood",
           "value": 1,
           "dimension": "mystic"
         },
         {
-          "id": "c",
-          "label": "Sea air and rain on a tent.",
+          "id": "f",
+          "label": "Someone suffering when I could help",
           "value": 1,
-          "dimension": "explorer"
-        },
-        {
-          "id": "d",
-          "label": "Sawdust, fresh bread or hot metal.",
-          "value": 1,
-          "dimension": "artisan"
+          "dimension": "healer"
         }
       ]
     },
     {
       "id": "p13",
       "type": "single_choice",
-      "prompt": "When a friend asks you for help, it is usually to:",
+      "prompt": "Pick a time of day:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Fix, build or make something.",
+          "label": "Dusk, when the lights come on",
+          "value": 1,
+          "dimension": "keeper"
+        },
+        {
+          "id": "b",
+          "label": "2 a.m.",
+          "value": 1,
+          "dimension": "jazz"
+        },
+        {
+          "id": "c",
+          "label": "Whenever my nap ends",
+          "value": 1,
+          "dimension": "cat"
+        },
+        {
+          "id": "d",
+          "label": "Before sunrise",
+          "value": 1,
+          "dimension": "scholar"
+        },
+        {
+          "id": "e",
+          "label": "Late afternoon light",
           "value": 1,
           "dimension": "artisan"
         },
         {
-          "id": "b",
-          "label": "Talk through a problem, or feel better.",
+          "id": "f",
+          "label": "High noon",
           "value": 1,
-          "dimension": "healer"
-        },
-        {
-          "id": "c",
-          "label": "Find something they need at a fair price.",
-          "value": 1,
-          "dimension": "merchant"
-        },
-        {
-          "id": "d",
-          "label": "Explain something they do not understand.",
-          "value": 1,
-          "dimension": "scholar"
+          "dimension": "gladiator"
         }
       ]
     },
     {
       "id": "p14",
       "type": "single_choice",
-      "prompt": "Which feeling do you chase?",
+      "prompt": "Pick a souvenir:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Awe, standing under a night sky or in a silent church.",
+          "label": "A signed vinyl record",
           "value": 1,
-          "dimension": "mystic"
+          "dimension": "jazz"
         },
         {
           "id": "b",
-          "label": "The rush of pushing through something hard.",
+          "label": "A hand-forged knife",
+          "value": 1,
+          "dimension": "samurai"
+        },
+        {
+          "id": "c",
+          "label": "A carved drinking horn",
           "value": 1,
           "dimension": "warrior"
         },
         {
-          "id": "c",
-          "label": "The quiet pleasure of helping someone get better.",
+          "id": "d",
+          "label": "A smooth stone from a sacred place",
           "value": 1,
-          "dimension": "healer"
+          "dimension": "mystic"
         },
         {
-          "id": "d",
-          "label": "The thrill of a place nobody I know has seen.",
+          "id": "e",
+          "label": "A silk scarf from a street market",
           "value": 1,
-          "dimension": "explorer"
+          "dimension": "merchant"
+        },
+        {
+          "id": "f",
+          "label": "A rock from the coldest place I went",
+          "value": 1,
+          "dimension": "polar"
         }
       ]
     },
     {
       "id": "p15",
       "type": "single_choice",
-      "prompt": "In a crisis, other people see you as:",
+      "prompt": "Someone is rude to you. You:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "The calm presence who seems to know what is going on.",
+          "label": "Stay perfectly polite and never forget it",
           "value": 1,
-          "dimension": "mystic"
+          "dimension": "samurai"
         },
         {
           "id": "b",
-          "label": "The one they want standing next to them.",
+          "label": "Stare at them, then walk away slowly",
+          "value": 1,
+          "dimension": "cat"
+        },
+        {
+          "id": "c",
+          "label": "Tell them exactly where to go",
+          "value": 1,
+          "dimension": "explorer"
+        },
+        {
+          "id": "d",
+          "label": "Go back to my work",
+          "value": 1,
+          "dimension": "artisan"
+        },
+        {
+          "id": "e",
+          "label": "Assume they are having a bad day",
           "value": 1,
           "dimension": "healer"
         },
         {
-          "id": "c",
-          "label": "The one who finds a way to get what is needed.",
+          "id": "f",
+          "label": "Mock them so well they laugh too",
           "value": 1,
-          "dimension": "merchant"
-        },
-        {
-          "id": "d",
-          "label": "The one in charge.",
-          "value": 1,
-          "dimension": "ruler"
+          "dimension": "jester"
         }
       ]
     },
     {
       "id": "p16",
       "type": "single_choice",
-      "prompt": "Which hobby fits you best?",
+      "prompt": "Pick a motto:",
+      "shuffleOptions": true,
       "options": [
         {
           "id": "a",
-          "label": "Reading history or learning a language.",
+          "label": "Nap first, questions later",
           "value": 1,
-          "dimension": "scholar"
+          "dimension": "cat"
         },
         {
           "id": "b",
-          "label": "Hiking, travel or exploring an unfamiliar neighborhood.",
+          "label": "Fortune favors the bold",
           "value": 1,
-          "dimension": "explorer"
+          "dimension": "warrior"
         },
         {
           "id": "c",
-          "label": "Woodwork, pottery, knitting or baking.",
+          "label": "Build something that lasts",
           "value": 1,
-          "dimension": "artisan"
+          "dimension": "ruler"
         },
         {
           "id": "d",
-          "label": "Gardening, cooking for others or volunteering.",
+          "label": "Everything has a price",
           "value": 1,
-          "dimension": "healer"
+          "dimension": "merchant"
+        },
+        {
+          "id": "e",
+          "label": "Win the crowd",
+          "value": 1,
+          "dimension": "gladiator"
+        },
+        {
+          "id": "f",
+          "label": "Anything can become gold",
+          "value": 1,
+          "dimension": "alchemist"
         }
       ]
     }
