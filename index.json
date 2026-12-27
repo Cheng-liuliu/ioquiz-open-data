@@ -82,6 +82,16 @@
       "file": "tests/archetype-quiz.json"
     },
     {
+      "slug": "main-character-or-npc-quiz",
+      "title": "Are You the Main Character or an NPC?",
+      "url": "https://ioquiz.com/tests/main-character-or-npc-quiz",
+      "category": "Fun Quizzes",
+      "itemCount": 16,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/main-character-or-npc-quiz.json"
+    },
+    {
       "slug": "attachment-style",
       "title": "Attachment Style Test",
       "url": "https://ioquiz.com/tests/attachment-style",
@@ -382,6 +392,16 @@
       "file": "tests/history-quiz.json"
     },
     {
+      "slug": "holland-code-career-test",
+      "title": "Holland Code Career Test",
+      "url": "https://ioquiz.com/tests/holland-code-career-test",
+      "category": "Career & Work",
+      "itemCount": 40,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/holland-code-career-test.json"
+    },
+    {
       "slug": "how-long-would-you-survive-without-your-phone",
       "title": "How Long Would You Survive Without Your Phone?",
       "url": "https://ioquiz.com/tests/how-long-would-you-survive-without-your-phone",
@@ -570,6 +590,16 @@
       "format": "likert_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/narcissist-test.json"
+    },
+    {
+      "slug": "ocd-test",
+      "title": "OCD Test",
+      "url": "https://ioquiz.com/tests/ocd-test",
+      "category": "Mental Health",
+      "itemCount": 24,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/ocd-test.json"
     },
     {
       "slug": "parenting-style-quiz",
@@ -810,6 +840,16 @@
       "format": "choice_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/which-tarot-card-are-you.json"
+    },
+    {
+      "slug": "who-are-you-in-a-parallel-universe",
+      "title": "Who Are You in a Parallel Universe?",
+      "url": "https://ioquiz.com/tests/who-are-you-in-a-parallel-universe",
+      "category": "Fun Quizzes",
+      "itemCount": 12,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/who-are-you-in-a-parallel-universe.json"
     },
     {
       "slug": "who-were-you-in-a-past-life",

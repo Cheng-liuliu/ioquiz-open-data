@@ -1,0 +1,754 @@
+{
+  "slug": "main-character-or-npc-quiz",
+  "title": "Are You the Main Character or an NPC?",
+  "description": "Find out if you're the main character, a side character or an NPC in your own life, from the sidekick to the rival.",
+  "url": "https://ioquiz.com/tests/main-character-or-npc-quiz",
+  "category": "Fun Quizzes",
+  "itemCount": 16,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Six story roles",
+    "license": "Original items",
+    "note": "The six roles are common story types. All questions and results are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "main",
+        "label": "Main character"
+      },
+      {
+        "id": "sidekick",
+        "label": "Sidekick"
+      },
+      {
+        "id": "mentor",
+        "label": "Mentor"
+      },
+      {
+        "id": "rival",
+        "label": "Rival"
+      },
+      {
+        "id": "comic",
+        "label": "Comic relief"
+      },
+      {
+        "id": "npc",
+        "label": "NPC"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "n1",
+      "type": "single_choice",
+      "prompt": "A fire alarm goes off at work. You:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Lead everyone out and count heads",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Grab your work bestie's bag along with yours",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Calmly show the new hire where the exit is",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Make sure you get out before Kevin does",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Narrate the evacuation like a nature documentary",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Follow the crowd and check your phone outside",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "single_choice",
+      "prompt": "Your friends are planning a trip. Your part:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "The trip exists because you wanted it",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "You book whatever the planner picks",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "You pack the first-aid kit and check the weather",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "You quietly plan a better trip for the same weekend",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "You name the group chat",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "You find out about it from the photos",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "single_choice",
+      "prompt": "At a party, where are you?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "In the middle of the story everyone is listening to",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Next to the host, refilling drinks",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "In the kitchen, giving someone life advice",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Keeping track of who got invited and who didn't",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Doing an impression that makes the room lose it",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "By the snacks, nodding at people you sort of know",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "type": "single_choice",
+      "prompt": "Something goes badly wrong in your life. You:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Treat it as the start of your comeback",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Call your person before anyone else",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Ask yourself what the lesson is",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Get fired up to prove someone wrong",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Make a joke about it first and feel it later",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Go to work the next day like nothing happened",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "type": "single_choice",
+      "prompt": "Your inner monologue is mostly:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Narrating your life like a movie",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Wondering how your friends are doing",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Advice for people who did not ask",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Comparing yourself to one specific person",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Bits you will never say out loud",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "What to have for lunch",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "type": "single_choice",
+      "prompt": "Someone new joins your team. You:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Wonder how they fit into your story",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Offer to show them around",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Tell them what you wish you had known",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Check if they are better than you",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Win them over with a joke on day one",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Learn their name three months later",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "type": "single_choice",
+      "prompt": "Pick your ideal Friday night:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Anything that will make a good story",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Whatever your best friend wants to do",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "A long dinner with a deep conversation",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Working on the thing that puts you ahead",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Game night with a lot of trash talk",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Same takeout, same show, same couch",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "type": "single_choice",
+      "prompt": "In a group project, you are:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "The one presenting",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "The one quietly making the slides",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "The one explaining it to everyone",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "The one whose part is secretly the best",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "The one keeping everyone's spirits up",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "The one whose name is on it",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "type": "single_choice",
+      "prompt": "Your camera roll is mostly:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "You, at your best angle",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Your friends",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Screenshots to send people later",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Receipts, real and otherwise",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Memes",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Parking spots and grocery lists",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "type": "single_choice",
+      "prompt": "When you walk into a room, people usually:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Notice",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Wave you over",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Come to you with a question",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Get a little competitive",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Wait for you to say something funny",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Keep talking",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "type": "single_choice",
+      "prompt": "Your biggest fear, story-wise:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Being forgotten",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Losing your person",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Watching someone repeat your mistakes",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Coming in second",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "A silent room after your joke",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Being noticed",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "type": "single_choice",
+      "prompt": "Pick a superpower:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Making things go your way",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Showing up exactly when you're needed",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Seeing how things will turn out",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Copying anyone's best skill",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Making anyone laugh",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Being invisible",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "type": "single_choice",
+      "prompt": "Your texts usually look like:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Long voice notes about your day",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "\"omw, want anything?\"",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Thoughtful paragraphs",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "\"congrats!!\" (you are not happy)",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Five memes in a row",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "\"k\"",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n14",
+      "type": "single_choice",
+      "prompt": "Plans fall through at the last minute. You:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Make new and better plans",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "Check that your friend is okay",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Say it was probably for the best",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "Find out who canceled and why",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "Send a dramatic \"RIP our plans\" GIF",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Feel quietly relieved",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n15",
+      "type": "single_choice",
+      "prompt": "If your life had a soundtrack, it would be:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A big pop anthem",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "A song about friendship",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "Something old and wise",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "A villain theme you secretly love",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "A sitcom laugh track",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "Elevator music",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    },
+    {
+      "id": "n16",
+      "type": "single_choice",
+      "prompt": "Your role in the friend group:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "The one the stories are about",
+          "value": 1,
+          "dimension": "main"
+        },
+        {
+          "id": "b",
+          "label": "The ride-or-die",
+          "value": 1,
+          "dimension": "sidekick"
+        },
+        {
+          "id": "c",
+          "label": "The therapist friend",
+          "value": 1,
+          "dimension": "mentor"
+        },
+        {
+          "id": "d",
+          "label": "The friendly competitor",
+          "value": 1,
+          "dimension": "rival"
+        },
+        {
+          "id": "e",
+          "label": "The funny one",
+          "value": 1,
+          "dimension": "comic"
+        },
+        {
+          "id": "f",
+          "label": "The one who is just there, and that's fine",
+          "value": 1,
+          "dimension": "npc"
+        }
+      ]
+    }
+  ]
+}

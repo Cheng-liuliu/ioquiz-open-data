@@ -1,6 +1,6 @@
 # ioquiz open data: free personality test and quiz questions
 
-Every question behind the 85 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,753 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
+Every question behind the 89 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,845 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
 
 **Want to take the tests instead of reading them?** Every test in this repository runs free on [ioquiz.com](https://ioquiz.com/tests), with instant results, no sign-up and no email. Each row below links to its online version.
 
@@ -10,7 +10,7 @@ Every question behind the 85 free questionnaires and quizzes on [ioquiz.com](htt
 | --- | --- |
 | [`tests/<slug>.json`](tests) | One file per test: title, link to the online test, license, item source, scoring key and every question |
 | [`index.json`](index.json) | A list of all tests with question counts, formats and licenses |
-| [`all-questions.csv`](all-questions.csv) | All 2,753 questions in one flat table, for spreadsheets and quick analysis |
+| [`all-questions.csv`](all-questions.csv) | All 2,845 questions in one flat table, for spreadsheets and quick analysis |
 
 Only the questions are published here. Result descriptions, articles and artwork stay on [ioquiz.com](https://ioquiz.com). The brain games on the site generate their puzzles in code, so they have no fixed question list and are not included; you can [play them on ioquiz.com](https://ioquiz.com/categories/brain-games).
 
@@ -79,6 +79,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Am I a Good Boss? Quiz](tests/am-i-a-good-boss.json) | 36 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/am-i-a-good-boss) |
 | [Could You Be a CEO?](tests/could-you-be-a-ceo.json) | 40 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/could-you-be-a-ceo) |
 | [Does My Boss Like Me Quiz](tests/does-my-boss-like-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-boss-like-me-quiz) |
+| [Holland Code Career Test](tests/holland-code-career-test.json) | 40 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/holland-code-career-test) |
 | [Leader or Follower Quiz](tests/born-to-lead-or-follow.json) | 36 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/born-to-lead-or-follow) |
 | [Leadership Quiz](tests/successful-leader.json) | 36 | Rating scale, two-ended axes | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/successful-leader) |
 | [Social Intelligence Test](tests/social-intelligence.json) | 28 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/social-intelligence) |
@@ -92,6 +93,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | --- | ---: | --- | --- | --- |
 | [Animal Personality Quiz](tests/animal-personality-quiz.json) | 40 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/animal-personality-quiz) |
 | [Archetype Quiz](tests/archetype-quiz.json) | 40 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/archetype-quiz) |
+| [Are You the Main Character or an NPC?](tests/main-character-or-npc-quiz.json) | 16 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/main-character-or-npc-quiz) |
 | [Cat Personality Quiz](tests/cat-personality-quiz.json) | 30 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/cat-personality-quiz) |
 | [Does My Cat Love Me Quiz](tests/does-my-cat-love-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-cat-love-me-quiz) |
 | [Does My Dog Love Me Quiz](tests/does-my-dog-love-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-dog-love-me-quiz) |
@@ -107,6 +109,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [What Will Your Life Look Like at 40?](tests/life-at-40-quiz.json) | 14 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-at-40-quiz) |
 | [Which Decade Do I Belong In?](tests/which-decade-do-i-belong-in.json) | 36 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-decade-do-i-belong-in) |
 | [Which Tarot Card Are You?](tests/which-tarot-card-are-you.json) | 22 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-tarot-card-are-you) |
+| [Who Are You in a Parallel Universe?](tests/who-are-you-in-a-parallel-universe.json) | 12 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/who-are-you-in-a-parallel-universe) |
 | [Who Were You in a Past Life?](tests/who-were-you-in-a-past-life.json) | 16 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/who-were-you-in-a-past-life) |
 
 ### IQ & Knowledge
@@ -156,6 +159,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Depression Test (PHQ-9)](tests/depression-test.json) | 9 | Multiple choice, points | Pfizer-free-use | [Take the free test](https://ioquiz.com/tests/depression-test) |
 | [Executive Function Test](tests/executive-function-test.json) | 36 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/executive-function-test) |
 | [Loneliness Test](tests/loneliness-test.json) | 20 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/loneliness-test) |
+| [OCD Test](tests/ocd-test.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/ocd-test) |
 | [Stress Level Test](tests/stress-level-self-check.json) | 20 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/stress-level-self-check) |
 
 ### Money
