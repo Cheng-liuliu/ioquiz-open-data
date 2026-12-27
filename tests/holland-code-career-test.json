@@ -1,0 +1,1102 @@
+{
+  "slug": "holland-code-career-test",
+  "title": "Holland Code Career Test",
+  "description": "This free Holland Code (RIASEC) career test finds your top interest types and the careers that match them.",
+  "url": "https://ioquiz.com/tests/holland-code-career-test",
+  "category": "Career & Work",
+  "itemCount": 40,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz activities modeled on the RIASEC types",
+    "license": "Site original content",
+    "note": "Activities written by ioquiz for the six Holland types, in the activity-preference format used by common interest inventories. No item is copied from the O*NET Interest Profiler or another test."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "realistic",
+        "label": "Realistic (R)",
+        "lowLabel": "Not hands-on",
+        "highLabel": "Hands-on"
+      },
+      {
+        "id": "investigative",
+        "label": "Investigative (I)",
+        "lowLabel": "Not analytical",
+        "highLabel": "Analytical"
+      },
+      {
+        "id": "artistic",
+        "label": "Artistic (A)",
+        "lowLabel": "Not creative",
+        "highLabel": "Creative"
+      },
+      {
+        "id": "social",
+        "label": "Social (S)",
+        "lowLabel": "Not helping",
+        "highLabel": "Helping"
+      },
+      {
+        "id": "enterprising",
+        "label": "Enterprising (E)",
+        "lowLabel": "Not leading",
+        "highLabel": "Leading"
+      },
+      {
+        "id": "conventional",
+        "label": "Conventional (C)",
+        "lowLabel": "Not organizing",
+        "highLabel": "Organizing"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "h1",
+      "type": "single_choice",
+      "prompt": "Which would you rather do?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Fix a leaky faucet",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Figure out why a plant is dying",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Write a short story",
+          "value": 1,
+          "dimension": "artistic"
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "type": "single_choice",
+      "prompt": "Pick the one you'd enjoy most:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Build a bookshelf from scratch",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Design a logo for a new brand",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Pitch an idea to investors",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "type": "single_choice",
+      "prompt": "Which sounds like a good workday?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Drive a forklift in a warehouse",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Teach a child to read",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Start your own business",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "type": "single_choice",
+      "prompt": "Which would you happily do for free?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Play in a band",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Sell a product at a trade show",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Organize files so anything can be found",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h5",
+      "type": "single_choice",
+      "prompt": "Pick the task you'd volunteer for:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Run an experiment in a lab",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Help a friend through a hard week",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Keep the books for a small business",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h6",
+      "type": "single_choice",
+      "prompt": "Which would you rather spend an afternoon on?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Find a pattern hidden in data",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Paint a mural on a wall",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Run a team meeting",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h7",
+      "type": "single_choice",
+      "prompt": "Which job would you take for a week?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Repair the gears on a bike",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Study how the brain stores memories",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Coach a youth soccer team",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h8",
+      "type": "single_choice",
+      "prompt": "Which would hold your attention longest?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Grow a vegetable garden",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Act in a play",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Care for patients in a hospital",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h9",
+      "type": "single_choice",
+      "prompt": "A friend needs help with a project. Which part do you grab?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Wire a new light fixture",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Lead a support group",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Check a contract for errors",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "type": "single_choice",
+      "prompt": "Which would you sign up to learn this summer?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Photograph a wedding",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Train new employees",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Build a spreadsheet to track spending",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "type": "single_choice",
+      "prompt": "Your school offers one free class. Which one?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Solve a hard math puzzle",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Run for city council",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Plan a detailed schedule for an event",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "type": "single_choice",
+      "prompt": "Which would you be proud to put on your resume?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Read research on a new topic",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Design the inside of a new cafe",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Volunteer at a homeless shelter",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h13",
+      "type": "single_choice",
+      "prompt": "Which would make you lose track of time?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Rebuild a car engine",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Work out why a program keeps crashing",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Negotiate a deal",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h14",
+      "type": "single_choice",
+      "prompt": "Pick the internship you'd apply for:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Operate a crane on a building site",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Track how a disease spreads",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Proofread a long report",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h15",
+      "type": "single_choice",
+      "prompt": "Which would you choose if pay were the same?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Train a working dog",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Manage a busy restaurant",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Manage stock in a warehouse",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h16",
+      "type": "single_choice",
+      "prompt": "Which sounds least like work to you?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Write song lyrics",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Tutor a student in math",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Win people over to a cause",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h17",
+      "type": "single_choice",
+      "prompt": "You get a paid day to try a new job. Which one?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Edit a short film",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Help a family find a place to live",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Launch a marketing campaign",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h18",
+      "type": "single_choice",
+      "prompt": "Which would you most like to get good at?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Install solar panels on a roof",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Plan a company's next big move",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Process insurance claims",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h19",
+      "type": "single_choice",
+      "prompt": "Which task would you pick first from a to-do list?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Lay bricks for a garden wall",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Test water samples from a river",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Keep a database up to date",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h20",
+      "type": "single_choice",
+      "prompt": "Which would you watch a video about?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Fight wildfires on a ground crew",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Study the night sky through a telescope",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Host a fundraiser",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h21",
+      "type": "single_choice",
+      "prompt": "Which would you enjoy on a rainy Saturday?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Learn how a medicine works in the body",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Choreograph a dance",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Answer calls on a help line",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h22",
+      "type": "single_choice",
+      "prompt": "Your manager offers you a side project. Which one?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Investigate the cause of a plane crash",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Close a big sale",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Prepare tax returns",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h23",
+      "type": "single_choice",
+      "prompt": "Pick the club you'd join:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Sketch a line of clothing",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Care for an older adult at home",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Match bank statements to receipts",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h24",
+      "type": "single_choice",
+      "prompt": "Which would feel most satisfying to finish?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Weld two pieces of metal together",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Run activities at a summer camp",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Set up a filing system for an office",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h25",
+      "type": "single_choice",
+      "prompt": "Which would you do even if nobody noticed?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Work on a fishing boat",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Write a screenplay",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Help refugees settle in a new city",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h26",
+      "type": "single_choice",
+      "prompt": "Which would you rather be known for?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Set up stage lights for a concert",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Map the genes of a rare animal",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Teach a fitness class",
+          "value": 1,
+          "dimension": "social"
+        }
+      ]
+    },
+    {
+      "id": "h27",
+      "type": "single_choice",
+      "prompt": "Which hobby could you see turning into a job?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Build a model that predicts the weather",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Design characters for a video game",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Run the business side of a sports team",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h28",
+      "type": "single_choice",
+      "prompt": "Which would you try at a career fair booth?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Learn how a gadget works inside",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Help two friends settle an argument",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Track a project's budget",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h29",
+      "type": "single_choice",
+      "prompt": "Pick the job shadow you'd want:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Make pottery on a wheel",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "b",
+          "label": "Buy a house, fix it up and sell it",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Enter and double-check data",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h30",
+      "type": "single_choice",
+      "prompt": "Which would you be excited to start on Monday?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Paint the outside of a house",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Run a study-skills workshop",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Run your own store",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h31",
+      "type": "single_choice",
+      "prompt": "Which would you ask a mentor to teach you?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Cut and fit a new kitchen counter",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Illustrate a children's book",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Give a speech to a crowd",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h32",
+      "type": "single_choice",
+      "prompt": "Which would you rather read a book about?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Maintain trails in a national park",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Check a study's numbers for mistakes",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "c",
+          "label": "Compose music for an ad",
+          "value": 1,
+          "dimension": "artistic"
+        }
+      ]
+    },
+    {
+      "id": "h33",
+      "type": "single_choice",
+      "prompt": "Which would give you the most energy?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Date a rock layer from its fossils",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Lay out the pages of a magazine",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Follow a safety inspection checklist",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h34",
+      "type": "single_choice",
+      "prompt": "Which would you pick for a team-building day?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Find the cause of a mystery illness",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Work as a school counselor",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Recruit people for a new project",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h35",
+      "type": "single_choice",
+      "prompt": "Which would you do in your first year at a new job?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Help someone recover after an injury",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "b",
+          "label": "Represent clients as an agent",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Write up the notes from a meeting",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h36",
+      "type": "single_choice",
+      "prompt": "Which challenge sounds most fun?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Fix a jammed printer",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Perform stand-up comedy",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Sort and label a library's books",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h37",
+      "type": "single_choice",
+      "prompt": "If you had to pick one gig this month, which?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Put together a computer from parts",
+          "value": 1,
+          "dimension": "realistic"
+        },
+        {
+          "id": "b",
+          "label": "Design the set for a theater show",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Calculate payroll for a company",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h38",
+      "type": "single_choice",
+      "prompt": "Which would you most like to see your name on?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Welcome new members to a club",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "b",
+          "label": "Turn a hobby into a side business",
+          "value": 1,
+          "dimension": "enterprising"
+        },
+        {
+          "id": "c",
+          "label": "Check that orders shipped correctly",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    },
+    {
+      "id": "h39",
+      "type": "single_choice",
+      "prompt": "Which would you rather spend a whole summer doing?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Write code to analyze a huge dataset",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Explain a diagnosis to a worried patient",
+          "value": 1,
+          "dimension": "social"
+        },
+        {
+          "id": "c",
+          "label": "Turn around a failing project",
+          "value": 1,
+          "dimension": "enterprising"
+        }
+      ]
+    },
+    {
+      "id": "h40",
+      "type": "single_choice",
+      "prompt": "Which would you pick for a dream job?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Compare theories about how life began",
+          "value": 1,
+          "dimension": "investigative"
+        },
+        {
+          "id": "b",
+          "label": "Invent a recipe and plate it beautifully",
+          "value": 1,
+          "dimension": "artistic"
+        },
+        {
+          "id": "c",
+          "label": "Write the step-by-step rules for a new process",
+          "value": 1,
+          "dimension": "conventional"
+        }
+      ]
+    }
+  ]
+}

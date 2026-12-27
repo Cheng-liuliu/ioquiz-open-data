@@ -1,0 +1,602 @@
+{
+  "slug": "who-are-you-in-a-parallel-universe",
+  "title": "Who Are You in a Parallel Universe?",
+  "description": "Meet the other you: a rock star, an astronaut, a spy or a bush pilot in Alaska, plus where they live and where your lives split.",
+  "url": "https://ioquiz.com/tests/who-are-you-in-a-parallel-universe",
+  "category": "Fun Quizzes",
+  "itemCount": 12,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Twelve other lives",
+    "license": "Original items",
+    "note": "All questions, results and rolled details are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "rockstar",
+        "label": "Rock star"
+      },
+      {
+        "id": "astronaut",
+        "label": "Astronaut"
+      },
+      {
+        "id": "baker",
+        "label": "Baker"
+      },
+      {
+        "id": "founder",
+        "label": "Tech billionaire"
+      },
+      {
+        "id": "cabin",
+        "label": "Off-grid cabin"
+      },
+      {
+        "id": "spy",
+        "label": "Spy"
+      },
+      {
+        "id": "athlete",
+        "label": "Olympic athlete"
+      },
+      {
+        "id": "moviestar",
+        "label": "Movie star"
+      },
+      {
+        "id": "marine",
+        "label": "Marine biologist"
+      },
+      {
+        "id": "bookshop",
+        "label": "Bookshop owner"
+      },
+      {
+        "id": "pilot",
+        "label": "Bush pilot"
+      },
+      {
+        "id": "fashion",
+        "label": "Fashion designer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "u1",
+      "type": "single_choice",
+      "prompt": "Pick the perfect evening:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A loud concert in a sweaty room",
+          "value": 1,
+          "dimension": "rockstar"
+        },
+        {
+          "id": "b",
+          "label": "Stargazing far from the city",
+          "value": 1,
+          "dimension": "astronaut"
+        },
+        {
+          "id": "c",
+          "label": "A meeting where a big idea takes off",
+          "value": 1,
+          "dimension": "founder"
+        },
+        {
+          "id": "d",
+          "label": "A quiet morning with no signal",
+          "value": 1,
+          "dimension": "cabin"
+        },
+        {
+          "id": "e",
+          "label": "An early run before anyone is awake",
+          "value": 1,
+          "dimension": "athlete"
+        },
+        {
+          "id": "f",
+          "label": "A rainy afternoon with a good book",
+          "value": 1,
+          "dimension": "bookshop"
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "type": "single_choice",
+      "prompt": "Pick a dream weekend project:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Learn something nobody else has done",
+          "value": 1,
+          "dimension": "astronaut"
+        },
+        {
+          "id": "b",
+          "label": "The smell of a warm kitchen at dawn",
+          "value": 1,
+          "dimension": "baker"
+        },
+        {
+          "id": "c",
+          "label": "Build something with your own hands",
+          "value": 1,
+          "dimension": "cabin"
+        },
+        {
+          "id": "d",
+          "label": "People-watching in a busy cafe",
+          "value": 1,
+          "dimension": "spy"
+        },
+        {
+          "id": "e",
+          "label": "A premiere with a red carpet",
+          "value": 1,
+          "dimension": "moviestar"
+        },
+        {
+          "id": "f",
+          "label": "A window seat over the mountains",
+          "value": 1,
+          "dimension": "pilot"
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "type": "single_choice",
+      "prompt": "Pick the item you'd grab in a fire:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Make something by hand, slowly",
+          "value": 1,
+          "dimension": "baker"
+        },
+        {
+          "id": "b",
+          "label": "Turn a side project into a company",
+          "value": 1,
+          "dimension": "founder"
+        },
+        {
+          "id": "c",
+          "label": "Learn a language in secret",
+          "value": 1,
+          "dimension": "spy"
+        },
+        {
+          "id": "d",
+          "label": "Practice one thing until it is perfect",
+          "value": 1,
+          "dimension": "athlete"
+        },
+        {
+          "id": "e",
+          "label": "Snorkeling in clear water",
+          "value": 1,
+          "dimension": "marine"
+        },
+        {
+          "id": "f",
+          "label": "A city street full of great outfits",
+          "value": 1,
+          "dimension": "fashion"
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "type": "single_choice",
+      "prompt": "Pick your secret strength:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Your phone, at 4% battery, still ringing",
+          "value": 1,
+          "dimension": "founder"
+        },
+        {
+          "id": "b",
+          "label": "Wool socks and a fire going",
+          "value": 1,
+          "dimension": "cabin"
+        },
+        {
+          "id": "c",
+          "label": "Running shoes you have worn out twice",
+          "value": 1,
+          "dimension": "athlete"
+        },
+        {
+          "id": "d",
+          "label": "Pretend to be someone else for a day",
+          "value": 1,
+          "dimension": "moviestar"
+        },
+        {
+          "id": "e",
+          "label": "Recommend the perfect book to a stranger",
+          "value": 1,
+          "dimension": "bookshop"
+        },
+        {
+          "id": "f",
+          "label": "Stay up until 3 a.m. writing something",
+          "value": 1,
+          "dimension": "rockstar"
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "type": "single_choice",
+      "prompt": "Pick the risk you'd most like to take:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Being fine on your own for days",
+          "value": 1,
+          "dimension": "cabin"
+        },
+        {
+          "id": "b",
+          "label": "A coat with a lot of inside pockets",
+          "value": 1,
+          "dimension": "spy"
+        },
+        {
+          "id": "c",
+          "label": "Sunglasses, even indoors",
+          "value": 1,
+          "dimension": "moviestar"
+        },
+        {
+          "id": "d",
+          "label": "Spend months studying one creature",
+          "value": 1,
+          "dimension": "marine"
+        },
+        {
+          "id": "e",
+          "label": "Learn to fly something small",
+          "value": 1,
+          "dimension": "pilot"
+        },
+        {
+          "id": "f",
+          "label": "A watch that tells the time in three zones",
+          "value": 1,
+          "dimension": "astronaut"
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "type": "single_choice",
+      "prompt": "Pick the moment you'd most like to live:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Reading people before they speak",
+          "value": 1,
+          "dimension": "spy"
+        },
+        {
+          "id": "b",
+          "label": "Never quitting halfway",
+          "value": 1,
+          "dimension": "athlete"
+        },
+        {
+          "id": "c",
+          "label": "A wetsuit that smells like salt",
+          "value": 1,
+          "dimension": "marine"
+        },
+        {
+          "id": "d",
+          "label": "A tote bag full of paperbacks",
+          "value": 1,
+          "dimension": "bookshop"
+        },
+        {
+          "id": "e",
+          "label": "Sketch an idea the second it hits",
+          "value": 1,
+          "dimension": "fashion"
+        },
+        {
+          "id": "f",
+          "label": "A flour-dusted apron",
+          "value": 1,
+          "dimension": "baker"
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "type": "single_choice",
+      "prompt": "Pick a perfect morning:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Commit to a goal for four years straight",
+          "value": 1,
+          "dimension": "athlete"
+        },
+        {
+          "id": "b",
+          "label": "Making a room feel something",
+          "value": 1,
+          "dimension": "moviestar"
+        },
+        {
+          "id": "c",
+          "label": "Remembering what everyone likes to read",
+          "value": 1,
+          "dimension": "bookshop"
+        },
+        {
+          "id": "d",
+          "label": "A beat-up leather jacket",
+          "value": 1,
+          "dimension": "pilot"
+        },
+        {
+          "id": "e",
+          "label": "Your old band T-shirt",
+          "value": 1,
+          "dimension": "rockstar"
+        },
+        {
+          "id": "f",
+          "label": "Seeing a gap nobody else sees",
+          "value": 1,
+          "dimension": "founder"
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "type": "single_choice",
+      "prompt": "Pick a way to spend a free month:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Move to Los Angeles with one suitcase",
+          "value": 1,
+          "dimension": "moviestar"
+        },
+        {
+          "id": "b",
+          "label": "Patience with things you cannot control",
+          "value": 1,
+          "dimension": "marine"
+        },
+        {
+          "id": "c",
+          "label": "Keeping a cool head when plans change",
+          "value": 1,
+          "dimension": "pilot"
+        },
+        {
+          "id": "d",
+          "label": "Something you made or altered yourself",
+          "value": 1,
+          "dimension": "fashion"
+        },
+        {
+          "id": "e",
+          "label": "Staying calm while everything beeps",
+          "value": 1,
+          "dimension": "astronaut"
+        },
+        {
+          "id": "f",
+          "label": "Sell most of what you own",
+          "value": 1,
+          "dimension": "cabin"
+        }
+      ]
+    },
+    {
+      "id": "u9",
+      "type": "single_choice",
+      "prompt": "Pick what you'd want on your wall:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Live on a boat for a year",
+          "value": 1,
+          "dimension": "marine"
+        },
+        {
+          "id": "b",
+          "label": "Open a shop with a cat in the window",
+          "value": 1,
+          "dimension": "bookshop"
+        },
+        {
+          "id": "c",
+          "label": "Noticing what everyone is wearing",
+          "value": 1,
+          "dimension": "fashion"
+        },
+        {
+          "id": "d",
+          "label": "Being the loudest in the room",
+          "value": 1,
+          "dimension": "rockstar"
+        },
+        {
+          "id": "e",
+          "label": "Remembering everyone's usual order",
+          "value": 1,
+          "dimension": "baker"
+        },
+        {
+          "id": "f",
+          "label": "Change your name and start over",
+          "value": 1,
+          "dimension": "spy"
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "type": "single_choice",
+      "prompt": "Pick a compliment you'd love to get:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A town that knows your name",
+          "value": 1,
+          "dimension": "bookshop"
+        },
+        {
+          "id": "b",
+          "label": "Move to the edge of the map",
+          "value": 1,
+          "dimension": "pilot"
+        },
+        {
+          "id": "c",
+          "label": "Grow your hair out and buy a guitar",
+          "value": 1,
+          "dimension": "rockstar"
+        },
+        {
+          "id": "d",
+          "label": "Train for something that scares you",
+          "value": 1,
+          "dimension": "astronaut"
+        },
+        {
+          "id": "e",
+          "label": "Quit your job and go all in",
+          "value": 1,
+          "dimension": "founder"
+        },
+        {
+          "id": "f",
+          "label": "Standing on a podium with a medal",
+          "value": 1,
+          "dimension": "athlete"
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "type": "single_choice",
+      "prompt": "Pick a door to open:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Landing on a strip of snow at sunset",
+          "value": 1,
+          "dimension": "pilot"
+        },
+        {
+          "id": "b",
+          "label": "Move to Paris without speaking French",
+          "value": 1,
+          "dimension": "fashion"
+        },
+        {
+          "id": "c",
+          "label": "Seeing the whole Earth at once",
+          "value": 1,
+          "dimension": "astronaut"
+        },
+        {
+          "id": "d",
+          "label": "Move somewhere small and open a shop",
+          "value": 1,
+          "dimension": "baker"
+        },
+        {
+          "id": "e",
+          "label": "Total silence and a lake view",
+          "value": 1,
+          "dimension": "cabin"
+        },
+        {
+          "id": "f",
+          "label": "Seeing your face on a billboard",
+          "value": 1,
+          "dimension": "moviestar"
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "type": "single_choice",
+      "prompt": "Pick a headline about you:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A runway show with your name on it",
+          "value": 1,
+          "dimension": "fashion"
+        },
+        {
+          "id": "b",
+          "label": "A crowd singing your words back",
+          "value": 1,
+          "dimension": "rockstar"
+        },
+        {
+          "id": "c",
+          "label": "A regular telling you it made their day",
+          "value": 1,
+          "dimension": "baker"
+        },
+        {
+          "id": "d",
+          "label": "Your idea used by millions of people",
+          "value": 1,
+          "dimension": "founder"
+        },
+        {
+          "id": "e",
+          "label": "Knowing something nobody else knows",
+          "value": 1,
+          "dimension": "spy"
+        },
+        {
+          "id": "f",
+          "label": "Swimming next to a whale",
+          "value": 1,
+          "dimension": "marine"
+        }
+      ]
+    }
+  ]
+}

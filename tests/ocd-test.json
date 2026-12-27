@@ -1,0 +1,229 @@
+{
+  "slug": "ocd-test",
+  "title": "OCD Test",
+  "description": "This OCD test for adults checks how much obsessions and compulsions bother you and which OCD themes stand out.",
+  "url": "https://ioquiz.com/tests/ocd-test",
+  "category": "Mental Health",
+  "itemCount": 24,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz statements modeled on the DOCS symptom dimensions",
+    "url": "https://doi.org/10.1037/a0018260",
+    "license": "Site original content",
+    "note": "Statements written by ioquiz, six per DOCS dimension, in the OCI-R distress format; no DOCS or OCI-R item wording is reproduced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "A lot",
+      "Extremely"
+    ],
+    "scaleHint": "How much has this bothered you in the past month?",
+    "dimensions": [
+      {
+        "id": "contamination",
+        "label": "Contamination",
+        "lowLabel": "Unbothered",
+        "highLabel": "Germ-focused"
+      },
+      {
+        "id": "harm",
+        "label": "Harm and checking",
+        "lowLabel": "Trusting",
+        "highLabel": "Checking"
+      },
+      {
+        "id": "thoughts",
+        "label": "Unwanted thoughts",
+        "lowLabel": "Thoughts pass",
+        "highLabel": "Thoughts stick"
+      },
+      {
+        "id": "symmetry",
+        "label": "Symmetry",
+        "lowLabel": "Flexible",
+        "highLabel": "Just-right"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "likert",
+      "prompt": "After touching things like door handles or cash, I feel I must wash right away.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h1",
+      "type": "likert",
+      "prompt": "Before I can leave, I check locks, the stove or appliances several times.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t1",
+      "type": "likert",
+      "prompt": "Unwanted thoughts that are violent, sexual or against my values pop into my head.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "I feel uneasy until things are lined up, even or arranged in a particular way.",
+      "dimension": "symmetry",
+      "reverse": false
+    },
+    {
+      "id": "c2",
+      "type": "likert",
+      "prompt": "I wash my hands or shower for much longer than other people do.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h2",
+      "type": "likert",
+      "prompt": "I fear that something terrible will happen, and be my fault, if I am not careful.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t2",
+      "type": "likert",
+      "prompt": "I try hard to push certain thoughts away, and they keep coming back anyway.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "I redo things, like rereading or rewriting, until they feel just right.",
+      "dimension": "symmetry",
+      "reverse": false
+    },
+    {
+      "id": "c3",
+      "type": "likert",
+      "prompt": "I stay away from places or objects because they might be dirty or contaminated.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h3",
+      "type": "likert",
+      "prompt": "I go back to check something even though I know I already checked it.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t3",
+      "type": "likert",
+      "prompt": "I worry that having a disturbing thought means I am a bad person or might act on it.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "I count things or repeat actions a set number of times.",
+      "dimension": "symmetry",
+      "reverse": false
+    },
+    {
+      "id": "c4",
+      "type": "likert",
+      "prompt": "Thoughts about germs, illness or dirt stick in my head when I try to drop them.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h4",
+      "type": "likert",
+      "prompt": "I ask other people again and again to tell me that nothing bad happened.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t4",
+      "type": "likert",
+      "prompt": "I use special words, prayers or counting in my head to cancel out a bad thought.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "When something is out of place or uneven, I can hardly think about anything else.",
+      "dimension": "symmetry",
+      "reverse": false
+    },
+    {
+      "id": "c5",
+      "type": "likert",
+      "prompt": "Washing and cleaning take an hour or more out of a normal day for me.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h5",
+      "type": "likert",
+      "prompt": "Checking makes me late or eats up a large part of my day.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t5",
+      "type": "likert",
+      "prompt": "I avoid people, places or things that set off thoughts I do not want.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "Arranging, ordering or redoing things uses up hours of my week.",
+      "dimension": "symmetry",
+      "reverse": false
+    },
+    {
+      "id": "c6",
+      "type": "likert",
+      "prompt": "If I cannot wash when I feel dirty, the anxiety builds until it is hard to bear.",
+      "dimension": "contamination",
+      "reverse": false
+    },
+    {
+      "id": "h6",
+      "type": "likert",
+      "prompt": "I replay events in my head to be sure I did not hurt anyone or make a mistake.",
+      "dimension": "harm",
+      "reverse": false
+    },
+    {
+      "id": "t6",
+      "type": "likert",
+      "prompt": "Upsetting thoughts get in the way of my work, my sleep or my time with people.",
+      "dimension": "thoughts",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I get very upset if someone moves my things or changes the order I left them in.",
+      "dimension": "symmetry",
+      "reverse": false
+    }
+  ]
+}
