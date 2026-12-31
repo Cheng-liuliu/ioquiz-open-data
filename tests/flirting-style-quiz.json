@@ -1,0 +1,435 @@
+{
+  "slug": "flirting-style-quiz",
+  "title": "What's Your Flirting Style?",
+  "description": "Twelve everyday moments show how you flirt, whether it works the way you think, and what the other person sees.",
+  "url": "https://ioquiz.com/tests/flirting-style-quiz",
+  "category": "Love & Relationships",
+  "itemCount": 12,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Situations modeled on the Flirting Styles Inventory",
+    "url": "https://doi.org/10.1080/01463373.2010.524874",
+    "license": "Original items",
+    "note": "All situations and results are written by ioquiz around the published style descriptions; no wording from the inventory is reproduced."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "teasing",
+        "label": "Teasing"
+      },
+      {
+        "id": "direct",
+        "label": "Just saying it"
+      },
+      {
+        "id": "sincere",
+        "label": "Really listening"
+      },
+      {
+        "id": "touch",
+        "label": "Body language"
+      },
+      {
+        "id": "polite",
+        "label": "Politely"
+      },
+      {
+        "id": "accidental",
+        "label": "Without knowing it"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "f1",
+      "type": "single_choice",
+      "prompt": "You like someone at a party. Your first move is...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Making fun of their drink order",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "b",
+          "label": "Walking over and introducing myself",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "c",
+          "label": "Asking a real question and staying for the answer",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "d",
+          "label": "Catching their eye, then waiting to see",
+          "value": 1,
+          "dimension": "polite"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "type": "single_choice",
+      "prompt": "They ask what you do for fun. You say...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "\"This, mostly. Are you free Thursday?\"",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "b",
+          "label": "The true answer, then I ask about theirs",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "c",
+          "label": "Something, while leaning in closer",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "d",
+          "label": "A very long answer about my hobby",
+          "value": 1,
+          "dimension": "accidental"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "type": "single_choice",
+      "prompt": "How would they first find out that you like them?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "I'd remember something small they told me",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "b",
+          "label": "I'd touch their arm when they made me laugh",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "c",
+          "label": "I'd offer to walk them home",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "d",
+          "label": "I'd give them a nickname they pretend to hate",
+          "value": 1,
+          "dimension": "teasing"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "type": "single_choice",
+      "prompt": "You text them the next day. You send...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A photo from last night with us squeezed together",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "b",
+          "label": "\"It was lovely to meet you. Hope you got home safe\"",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "c",
+          "label": "A link about the thing we discussed. Just the link",
+          "value": 1,
+          "dimension": "accidental"
+        },
+        {
+          "id": "d",
+          "label": "\"I had fun. Dinner Friday?\"",
+          "value": 1,
+          "dimension": "direct"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "type": "single_choice",
+      "prompt": "They compliment your outfit. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Say thank you and return a kind one",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "b",
+          "label": "Tell them where it was on sale",
+          "value": 1,
+          "dimension": "accidental"
+        },
+        {
+          "id": "c",
+          "label": "Say \"I know\" and grin",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "d",
+          "label": "Tell them it made my day",
+          "value": 1,
+          "dimension": "sincere"
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "type": "single_choice",
+      "prompt": "You are sitting next to them at a movie. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Watch the movie. It's a movie",
+          "value": 1,
+          "dimension": "accidental"
+        },
+        {
+          "id": "b",
+          "label": "Whisper a running commentary until they crack",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "c",
+          "label": "Take their hand",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "d",
+          "label": "Let our shoulders touch and stay there",
+          "value": 1,
+          "dimension": "touch"
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "type": "single_choice",
+      "prompt": "They are clearly having a bad day. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Make them laugh, whatever it takes",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "b",
+          "label": "Ask what happened and really listen",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "c",
+          "label": "Bring a coffee and give them space",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "d",
+          "label": "Send help, a spreadsheet and three phone numbers",
+          "value": 1,
+          "dimension": "accidental"
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "type": "single_choice",
+      "prompt": "Your friends would say that you flirt...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Like someone with nowhere to hide it",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "b",
+          "label": "With your whole body",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "c",
+          "label": "Like you're starting an argument",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "d",
+          "label": "\"Wait, that was flirting?\"",
+          "value": 1,
+          "dimension": "accidental"
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "type": "single_choice",
+      "prompt": "Someone hot joins your quiz team. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Find out what they love talking about",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "b",
+          "label": "Pull out a chair and pour them a drink",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "c",
+          "label": "Say \"I'm glad you're on my team\" and hold their gaze",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "d",
+          "label": "Bet them they can't name one capital",
+          "value": 1,
+          "dimension": "teasing"
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "type": "single_choice",
+      "prompt": "A stranger smiles at you on the train. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Smile back and move a little closer",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "b",
+          "label": "Check if there's something on my face",
+          "value": 1,
+          "dimension": "accidental"
+        },
+        {
+          "id": "c",
+          "label": "Ask about the book they are reading",
+          "value": 1,
+          "dimension": "sincere"
+        },
+        {
+          "id": "d",
+          "label": "Say \"I like your smile\"",
+          "value": 1,
+          "dimension": "direct"
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "type": "single_choice",
+      "prompt": "What do people get wrong about you when you like them?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "They think I'm not interested",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "b",
+          "label": "They think I'm joking",
+          "value": 1,
+          "dimension": "teasing"
+        },
+        {
+          "id": "c",
+          "label": "They think I'm like this with everyone",
+          "value": 1,
+          "dimension": "touch"
+        },
+        {
+          "id": "d",
+          "label": "They think I just want to be friends",
+          "value": 1,
+          "dimension": "sincere"
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "type": "single_choice",
+      "prompt": "You find out that somebody has liked you for months. You think...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "How was I supposed to know?",
+          "value": 1,
+          "dimension": "accidental"
+        },
+        {
+          "id": "b",
+          "label": "Why didn't they say so?",
+          "value": 1,
+          "dimension": "direct"
+        },
+        {
+          "id": "c",
+          "label": "I had a feeling, but didn't want to assume",
+          "value": 1,
+          "dimension": "polite"
+        },
+        {
+          "id": "d",
+          "label": "So that's why they sat so close",
+          "value": 1,
+          "dimension": "touch"
+        }
+      ]
+    }
+  ]
+}

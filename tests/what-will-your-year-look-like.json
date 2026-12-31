@@ -1,0 +1,522 @@
+{
+  "slug": "what-will-your-year-look-like",
+  "title": "What Will Your 2027 Look Like?",
+  "description": "Find out what kind of year 2027 will be for you: love, money, a new home, a big trip or a fresh start, plus your big month.",
+  "url": "https://ioquiz.com/tests/what-will-your-year-look-like",
+  "category": "Fun Quizzes",
+  "itemCount": 12,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Ten kinds of year",
+    "license": "Original items",
+    "note": "All questions, results and rolled details are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "love",
+        "label": "Fall in love"
+      },
+      {
+        "id": "money",
+        "label": "Money gets easier"
+      },
+      {
+        "id": "career",
+        "label": "Career takes off"
+      },
+      {
+        "id": "home",
+        "label": "Move somewhere new"
+      },
+      {
+        "id": "travel",
+        "label": "Finally travel"
+      },
+      {
+        "id": "friends",
+        "label": "Find your people"
+      },
+      {
+        "id": "rest",
+        "label": "Slow down"
+      },
+      {
+        "id": "body",
+        "label": "Get strong"
+      },
+      {
+        "id": "start",
+        "label": "Start your own thing"
+      },
+      {
+        "id": "letgo",
+        "label": "Let go"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "y1",
+      "type": "single_choice",
+      "prompt": "What did you want more of in 2026?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Someone to share it with",
+          "value": 1,
+          "dimension": "love"
+        },
+        {
+          "id": "b",
+          "label": "Money left at the end of the month",
+          "value": 1,
+          "dimension": "money"
+        },
+        {
+          "id": "c",
+          "label": "Credit for the work I do",
+          "value": 1,
+          "dimension": "career"
+        },
+        {
+          "id": "d",
+          "label": "Time with people who get me",
+          "value": 1,
+          "dimension": "friends"
+        },
+        {
+          "id": "e",
+          "label": "Energy",
+          "value": 1,
+          "dimension": "body"
+        }
+      ]
+    },
+    {
+      "id": "y2",
+      "type": "single_choice",
+      "prompt": "It is Sunday night. What is on your mind?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "What I spent this week",
+          "value": 1,
+          "dimension": "money"
+        },
+        {
+          "id": "b",
+          "label": "How to get ahead at work",
+          "value": 1,
+          "dimension": "career"
+        },
+        {
+          "id": "c",
+          "label": "How done I am with where I live",
+          "value": 1,
+          "dimension": "home"
+        },
+        {
+          "id": "d",
+          "label": "How nice one more day off would be",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "e",
+          "label": "An idea I can't stop thinking about",
+          "value": 1,
+          "dimension": "start"
+        }
+      ]
+    },
+    {
+      "id": "y3",
+      "type": "single_choice",
+      "prompt": "Pick a photo you'd love to post in December 2027:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "My name on a new office door",
+          "value": 1,
+          "dimension": "career"
+        },
+        {
+          "id": "b",
+          "label": "Keys to a new place",
+          "value": 1,
+          "dimension": "home"
+        },
+        {
+          "id": "c",
+          "label": "A beach I can't pronounce",
+          "value": 1,
+          "dimension": "travel"
+        },
+        {
+          "id": "d",
+          "label": "Me at a finish line",
+          "value": 1,
+          "dimension": "body"
+        },
+        {
+          "id": "e",
+          "label": "Me laughing, looking lighter",
+          "value": 1,
+          "dimension": "letgo"
+        }
+      ]
+    },
+    {
+      "id": "y4",
+      "type": "single_choice",
+      "prompt": "You get a surprise free Saturday. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Browse homes in another city",
+          "value": 1,
+          "dimension": "home"
+        },
+        {
+          "id": "b",
+          "label": "Take a day trip somewhere new",
+          "value": 1,
+          "dimension": "travel"
+        },
+        {
+          "id": "c",
+          "label": "Text the group chat",
+          "value": 1,
+          "dimension": "friends"
+        },
+        {
+          "id": "d",
+          "label": "Work on my own project",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "e",
+          "label": "Plan something romantic",
+          "value": 1,
+          "dimension": "love"
+        }
+      ]
+    },
+    {
+      "id": "y5",
+      "type": "single_choice",
+      "prompt": "Someone hands you $1,000. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Book a flight",
+          "value": 1,
+          "dimension": "travel"
+        },
+        {
+          "id": "b",
+          "label": "Throw a dinner for everyone",
+          "value": 1,
+          "dimension": "friends"
+        },
+        {
+          "id": "c",
+          "label": "Take a week off and do nothing",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "d",
+          "label": "Pay to close an old chapter for good",
+          "value": 1,
+          "dimension": "letgo"
+        },
+        {
+          "id": "e",
+          "label": "Put it straight into savings",
+          "value": 1,
+          "dimension": "money"
+        }
+      ]
+    },
+    {
+      "id": "y6",
+      "type": "single_choice",
+      "prompt": "What do friends tell you lately?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "\"We never see you anymore\"",
+          "value": 1,
+          "dimension": "friends"
+        },
+        {
+          "id": "b",
+          "label": "\"You look exhausted\"",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "c",
+          "label": "\"Come to the gym with me\"",
+          "value": 1,
+          "dimension": "body"
+        },
+        {
+          "id": "d",
+          "label": "\"You deserve someone great\"",
+          "value": 1,
+          "dimension": "love"
+        },
+        {
+          "id": "e",
+          "label": "\"You should be running that place\"",
+          "value": 1,
+          "dimension": "career"
+        }
+      ]
+    },
+    {
+      "id": "y7",
+      "type": "single_choice",
+      "prompt": "Pick the resolution you'd actually keep:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "In bed by eleven",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "b",
+          "label": "Move my body most days",
+          "value": 1,
+          "dimension": "body"
+        },
+        {
+          "id": "c",
+          "label": "Finally launch the thing",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "d",
+          "label": "Check my bank account without fear",
+          "value": 1,
+          "dimension": "money"
+        },
+        {
+          "id": "e",
+          "label": "Find a place that feels like home",
+          "value": 1,
+          "dimension": "home"
+        }
+      ]
+    },
+    {
+      "id": "y8",
+      "type": "single_choice",
+      "prompt": "What are you quietly proud of?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Sticking with a workout",
+          "value": 1,
+          "dimension": "body"
+        },
+        {
+          "id": "b",
+          "label": "Teaching myself something new",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "c",
+          "label": "Walking away from something bad for me",
+          "value": 1,
+          "dimension": "letgo"
+        },
+        {
+          "id": "d",
+          "label": "Handling a hard job well",
+          "value": 1,
+          "dimension": "career"
+        },
+        {
+          "id": "e",
+          "label": "Going somewhere alone",
+          "value": 1,
+          "dimension": "travel"
+        }
+      ]
+    },
+    {
+      "id": "y9",
+      "type": "single_choice",
+      "prompt": "Which text would make your whole week?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "\"How much for one? I want to buy it\"",
+          "value": 1,
+          "dimension": "start"
+        },
+        {
+          "id": "b",
+          "label": "\"I'm sorry. You were right\"",
+          "value": 1,
+          "dimension": "letgo"
+        },
+        {
+          "id": "c",
+          "label": "\"Are you free Friday? Just us\"",
+          "value": 1,
+          "dimension": "love"
+        },
+        {
+          "id": "d",
+          "label": "\"Application approved. Welcome home\"",
+          "value": 1,
+          "dimension": "home"
+        },
+        {
+          "id": "e",
+          "label": "\"Everyone's coming. Your place?\"",
+          "value": 1,
+          "dimension": "friends"
+        }
+      ]
+    },
+    {
+      "id": "y10",
+      "type": "single_choice",
+      "prompt": "What are you most tired of?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Thinking about the past",
+          "value": 1,
+          "dimension": "letgo"
+        },
+        {
+          "id": "b",
+          "label": "Love that goes nowhere",
+          "value": 1,
+          "dimension": "love"
+        },
+        {
+          "id": "c",
+          "label": "Checking prices twice",
+          "value": 1,
+          "dimension": "money"
+        },
+        {
+          "id": "d",
+          "label": "Seeing the same four streets",
+          "value": 1,
+          "dimension": "travel"
+        },
+        {
+          "id": "e",
+          "label": "Being busy all the time",
+          "value": 1,
+          "dimension": "rest"
+        }
+      ]
+    },
+    {
+      "id": "y11",
+      "type": "single_choice",
+      "prompt": "Pick a small sign of good luck:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Eye contact that lasts a second too long",
+          "value": 1,
+          "dimension": "love"
+        },
+        {
+          "id": "b",
+          "label": "An email that starts with \"Congratulations\"",
+          "value": 1,
+          "dimension": "career"
+        },
+        {
+          "id": "c",
+          "label": "A free upgrade at the airport",
+          "value": 1,
+          "dimension": "travel"
+        },
+        {
+          "id": "d",
+          "label": "A canceled meeting",
+          "value": 1,
+          "dimension": "rest"
+        },
+        {
+          "id": "e",
+          "label": "A stranger asking where you got the thing you made",
+          "value": 1,
+          "dimension": "start"
+        }
+      ]
+    },
+    {
+      "id": "y12",
+      "type": "single_choice",
+      "prompt": "It is December 31, 2027. What do you toast to?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Zero debt",
+          "value": 1,
+          "dimension": "money"
+        },
+        {
+          "id": "b",
+          "label": "The new address",
+          "value": 1,
+          "dimension": "home"
+        },
+        {
+          "id": "c",
+          "label": "The people in this room",
+          "value": 1,
+          "dimension": "friends"
+        },
+        {
+          "id": "d",
+          "label": "The body that got me here",
+          "value": 1,
+          "dimension": "body"
+        },
+        {
+          "id": "e",
+          "label": "Everything I left behind",
+          "value": 1,
+          "dimension": "letgo"
+        }
+      ]
+    }
+  ]
+}

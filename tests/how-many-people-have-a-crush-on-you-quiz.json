@@ -1,0 +1,403 @@
+{
+  "slug": "how-many-people-have-a-crush-on-you-quiz",
+  "title": "How Many People Have a Crush on You?",
+  "description": "Answer 14 questions about how people act around you and get a number, plus a clue about who it could be.",
+  "url": "https://ioquiz.com/tests/how-many-people-have-a-crush-on-you-quiz",
+  "category": "Love & Relationships",
+  "itemCount": 14,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "Signs of a crush",
+    "license": "Original items",
+    "note": "All questions, results and clues are original text written by ioquiz, and none is copied from another quiz."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "people"
+  },
+  "questions": [
+    {
+      "id": "c1",
+      "type": "single_choice",
+      "prompt": "When you walk into a room where people know you...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nobody looks up",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A few people say hi",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Someone's face lights up",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Someone makes space next to them right away",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "type": "single_choice",
+      "prompt": "How often does someone text you first, for no real reason?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Almost never",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Now and then",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Most weeks",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Most days, and I know exactly who",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "single_choice",
+      "prompt": "You post a photo of yourself. What happens?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mostly silence",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "The usual likes from friends",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "One person likes it within minutes, every time",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "A message from someone I didn't expect",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "single_choice",
+      "prompt": "Has someone remembered a tiny thing you said weeks ago?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not that I noticed",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Once, maybe",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "A few times",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Yes, and they brought me the snack I mentioned",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "single_choice",
+      "prompt": "You catch someone looking at you. They...",
+      "options": [
+        {
+          "id": "a",
+          "label": "That never happens",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Were looking at the clock behind me",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Look away fast",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Look away, then smile",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "type": "single_choice",
+      "prompt": "How do people act when you talk about someone you're dating?",
+      "options": [
+        {
+          "id": "a",
+          "label": "They ask normal questions",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "They change the subject after a while",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Someone goes a bit quiet",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Someone always finds a flaw in the person",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "type": "single_choice",
+      "prompt": "Friends have told you that somebody likes you...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Never",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Years ago",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "In the last year",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "More than once this year",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "type": "single_choice",
+      "prompt": "In a group, who laughs hardest at your jokes?",
+      "options": [
+        {
+          "id": "a",
+          "label": "What jokes?",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "It depends on the joke",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "The same person every time",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "The same two or three people, even at the bad ones",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "type": "single_choice",
+      "prompt": "How many people keep finding small reasons to be near you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "None that I know of",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Maybe one",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "One, definitely",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I can name a few",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "type": "single_choice",
+      "prompt": "You mention that you need help moving a couch. You get...",
+      "options": [
+        {
+          "id": "a",
+          "label": "A thumbs-up emoji",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "One friend who owes me",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Someone who offers before I finish the sentence",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Too many people for one couch",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "type": "single_choice",
+      "prompt": "How do strangers treat you when you're out?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Like furniture",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Politely",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "They start conversations",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "I get compliments or numbers",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "type": "single_choice",
+      "prompt": "An ex or old flame...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Has moved on completely",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "Watches my stories",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Sends the odd \"how are you?\"",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Would come back tomorrow",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c13",
+      "type": "single_choice",
+      "prompt": "Does anyone act differently around you than around others?",
+      "options": [
+        {
+          "id": "a",
+          "label": "No, same as with everyone",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "One person is a bit shy",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "One person teases me and nobody else",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Yes, my friends have started pointing it out",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "c14",
+      "type": "single_choice",
+      "prompt": "You skip an event. The next day...",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nobody mentions it",
+          "value": 0
+        },
+        {
+          "id": "b",
+          "label": "A friend asks where I was",
+          "value": 1
+        },
+        {
+          "id": "c",
+          "label": "Someone says it wasn't the same without me",
+          "value": 2
+        },
+        {
+          "id": "d",
+          "label": "Several people ask, and one asks twice",
+          "value": 3
+        }
+      ]
+    }
+  ]
+}
