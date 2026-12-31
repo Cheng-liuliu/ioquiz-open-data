@@ -1,0 +1,1825 @@
+{
+  "slug": "purity-test",
+  "title": "Purity Test",
+  "description": "Tick everything you have ever done from a list of 100 and get your purity score from 0 to 100. Lower means wilder.",
+  "url": "https://ioquiz.com/tests/purity-test",
+  "category": "Fun Quizzes",
+  "itemCount": 100,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "original",
+    "name": "100 things people do",
+    "license": "Original items",
+    "note": "All 100 items are written by ioquiz for this list and are not copied from the Rice Purity Test or any other version."
+  },
+  "howToScore": "Each option has a point value. The score is the sum of the chosen options; a few tests then map the total onto their own scale (for example an age).",
+  "scoring": {
+    "kind": "sum_choices",
+    "unit": "points"
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "single_choice",
+      "prompt": "Held hands with someone you liked",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "type": "single_choice",
+      "prompt": "Gone on a date",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "type": "single_choice",
+      "prompt": "Been on a blind date",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "type": "single_choice",
+      "prompt": "Had a crush on a teacher",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "type": "single_choice",
+      "prompt": "Kissed someone",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "type": "single_choice",
+      "prompt": "Slow-danced with someone",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "type": "single_choice",
+      "prompt": "Written a love letter or poem",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "type": "single_choice",
+      "prompt": "Said \"I love you\" first",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "type": "single_choice",
+      "prompt": "Been in a relationship",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "single_choice",
+      "prompt": "Celebrated an anniversary",
+      "topic": "First steps",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "single_choice",
+      "prompt": "Kissed someone you had just met",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "single_choice",
+      "prompt": "Dated two people at once",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "single_choice",
+      "prompt": "Been dumped",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "type": "single_choice",
+      "prompt": "Broken up with someone by text",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "single_choice",
+      "prompt": "Gotten back together with an ex",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "single_choice",
+      "prompt": "Gone out with a friend's ex",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "type": "single_choice",
+      "prompt": "Been cheated on",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p18",
+      "type": "single_choice",
+      "prompt": "Cheated on someone",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "type": "single_choice",
+      "prompt": "Ghosted someone",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "type": "single_choice",
+      "prompt": "Been in love with a friend",
+      "topic": "Love life",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p21",
+      "type": "single_choice",
+      "prompt": "Slept in the same bed as a date",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p22",
+      "type": "single_choice",
+      "prompt": "Made out for over an hour",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p23",
+      "type": "single_choice",
+      "prompt": "Had a hickey",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p24",
+      "type": "single_choice",
+      "prompt": "Kissed someone in a movie theater",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p25",
+      "type": "single_choice",
+      "prompt": "Sent a flirty photo",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p26",
+      "type": "single_choice",
+      "prompt": "Gone skinny-dipping",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p27",
+      "type": "single_choice",
+      "prompt": "Had sex",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "single_choice",
+      "prompt": "Had a friend with benefits",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p29",
+      "type": "single_choice",
+      "prompt": "Been walked in on",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p30",
+      "type": "single_choice",
+      "prompt": "Snuck someone into your room",
+      "topic": "Getting close",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p31",
+      "type": "single_choice",
+      "prompt": "Tried alcohol",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p32",
+      "type": "single_choice",
+      "prompt": "Been drunk",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "type": "single_choice",
+      "prompt": "Danced on a table",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "type": "single_choice",
+      "prompt": "Stayed out until sunrise",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "type": "single_choice",
+      "prompt": "Played spin the bottle",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p36",
+      "type": "single_choice",
+      "prompt": "Thrown a party while your parents were away",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p37",
+      "type": "single_choice",
+      "prompt": "Gone to a party uninvited",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p38",
+      "type": "single_choice",
+      "prompt": "Forgotten part of a night",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p39",
+      "type": "single_choice",
+      "prompt": "Thrown up from drinking",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p40",
+      "type": "single_choice",
+      "prompt": "Had a hangover at work or school",
+      "topic": "Parties",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p41",
+      "type": "single_choice",
+      "prompt": "Smoked a cigarette",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p42",
+      "type": "single_choice",
+      "prompt": "Vaped",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p43",
+      "type": "single_choice",
+      "prompt": "Tried weed",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p44",
+      "type": "single_choice",
+      "prompt": "Used a fake ID",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p45",
+      "type": "single_choice",
+      "prompt": "Gambled for money",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p46",
+      "type": "single_choice",
+      "prompt": "Bought a lottery ticket",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p47",
+      "type": "single_choice",
+      "prompt": "Lost a bet and had to pay up",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p48",
+      "type": "single_choice",
+      "prompt": "Gotten a tattoo",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p49",
+      "type": "single_choice",
+      "prompt": "Gotten a piercing in secret",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p50",
+      "type": "single_choice",
+      "prompt": "Dyed your hair a wild color",
+      "topic": "Smoke and luck",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p51",
+      "type": "single_choice",
+      "prompt": "Skipped a class",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p52",
+      "type": "single_choice",
+      "prompt": "Cheated on a test",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p53",
+      "type": "single_choice",
+      "prompt": "Been sent to the principal",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p54",
+      "type": "single_choice",
+      "prompt": "Gotten detention",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p55",
+      "type": "single_choice",
+      "prompt": "Copied homework",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p56",
+      "type": "single_choice",
+      "prompt": "Faked being sick",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p57",
+      "type": "single_choice",
+      "prompt": "Faked a parent's signature",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p58",
+      "type": "single_choice",
+      "prompt": "Fallen asleep in class",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p59",
+      "type": "single_choice",
+      "prompt": "Pulled a prank on a teacher",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p60",
+      "type": "single_choice",
+      "prompt": "Talked your way out of trouble",
+      "topic": "School",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p61",
+      "type": "single_choice",
+      "prompt": "Trespassed somewhere",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p62",
+      "type": "single_choice",
+      "prompt": "Been stopped by the police",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p63",
+      "type": "single_choice",
+      "prompt": "Gotten a speeding ticket",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p64",
+      "type": "single_choice",
+      "prompt": "Shoplifted something small",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p65",
+      "type": "single_choice",
+      "prompt": "Ridden public transit without paying",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p66",
+      "type": "single_choice",
+      "prompt": "Snuck into a movie or concert",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p67",
+      "type": "single_choice",
+      "prompt": "Set off fireworks illegally",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p68",
+      "type": "single_choice",
+      "prompt": "Broken something and blamed another person",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p69",
+      "type": "single_choice",
+      "prompt": "Lied about your age",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p70",
+      "type": "single_choice",
+      "prompt": "Been thrown out of a place",
+      "topic": "Rules",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p71",
+      "type": "single_choice",
+      "prompt": "Snuck out at night",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p72",
+      "type": "single_choice",
+      "prompt": "Lied to your parents about where you were",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p73",
+      "type": "single_choice",
+      "prompt": "Been grounded",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p74",
+      "type": "single_choice",
+      "prompt": "Read someone's diary or messages",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p75",
+      "type": "single_choice",
+      "prompt": "Hidden something from your family",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p76",
+      "type": "single_choice",
+      "prompt": "Run away from home, even for an hour",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p77",
+      "type": "single_choice",
+      "prompt": "Taken money from a parent's wallet",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p78",
+      "type": "single_choice",
+      "prompt": "Used a parent's car without asking",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p79",
+      "type": "single_choice",
+      "prompt": "Opened someone else's mail",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p80",
+      "type": "single_choice",
+      "prompt": "Regifted a present",
+      "topic": "Home and family",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p81",
+      "type": "single_choice",
+      "prompt": "Stalked an ex online",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p82",
+      "type": "single_choice",
+      "prompt": "Made a secret account",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p83",
+      "type": "single_choice",
+      "prompt": "Read a partner's texts",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p84",
+      "type": "single_choice",
+      "prompt": "Texted the wrong person something bad",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p85",
+      "type": "single_choice",
+      "prompt": "Texted an ex late at night",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p86",
+      "type": "single_choice",
+      "prompt": "Lied on a dating profile",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p87",
+      "type": "single_choice",
+      "prompt": "Met someone from the internet",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p88",
+      "type": "single_choice",
+      "prompt": "Pretended your battery died",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p89",
+      "type": "single_choice",
+      "prompt": "Posted something and deleted it in panic",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p90",
+      "type": "single_choice",
+      "prompt": "Had a screenshot of you go around",
+      "topic": "Phone and internet",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p91",
+      "type": "single_choice",
+      "prompt": "Hitchhiked",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p92",
+      "type": "single_choice",
+      "prompt": "Traveled alone",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p93",
+      "type": "single_choice",
+      "prompt": "Gone on a trip without telling anyone",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p94",
+      "type": "single_choice",
+      "prompt": "Slept in a car",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p95",
+      "type": "single_choice",
+      "prompt": "Slept in an airport or train station",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p96",
+      "type": "single_choice",
+      "prompt": "Jumped off a cliff or bridge into water",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p97",
+      "type": "single_choice",
+      "prompt": "Quit a job without notice",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p98",
+      "type": "single_choice",
+      "prompt": "Crashed a wedding",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p99",
+      "type": "single_choice",
+      "prompt": "Kissed someone on vacation",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "p100",
+      "type": "single_choice",
+      "prompt": "Done a dare you still regret",
+      "topic": "Adventure",
+      "options": [
+        {
+          "id": "yes",
+          "label": "I have done this",
+          "value": 0
+        },
+        {
+          "id": "no",
+          "label": "I have not",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

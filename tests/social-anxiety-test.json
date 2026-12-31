@@ -1,0 +1,201 @@
+{
+  "slug": "social-anxiety-test",
+  "title": "Social Anxiety Test",
+  "description": "Twenty statements about the past month show your level of social anxiety and which kind of situation is hardest for you.",
+  "url": "https://ioquiz.com/tests/social-anxiety-test",
+  "category": "Mental Health",
+  "itemCount": 20,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "ioquiz statements modeled on research on social interaction and scrutiny fears",
+    "url": "https://doi.org/10.1016/S0005-7967(97)10031-6",
+    "license": "Site original content",
+    "note": "Statements written by ioquiz, five for each of four areas; no wording from the SPS, SIAS, SPIN or other published scales is reproduced."
+  },
+  "howToScore": "Each statement is rated on the scale. Reverse-keyed items are flipped (max + min - answer). Each dimension score is the mean of its items, rescaled to 0-100.",
+  "scoring": {
+    "kind": "likert_dimensions",
+    "min": 1,
+    "max": 5,
+    "scaleLabels": [
+      "Not at all",
+      "A little",
+      "Moderately",
+      "A lot",
+      "Extremely"
+    ],
+    "scaleHint": "In the past month, how much did this apply to you?",
+    "dimensions": [
+      {
+        "id": "talking",
+        "label": "Talking to people",
+        "lowLabel": "At ease in conversation",
+        "highLabel": "Conversations feel hard"
+      },
+      {
+        "id": "watched",
+        "label": "Being watched",
+        "lowLabel": "Fine with being seen",
+        "highLabel": "Uneasy when seen"
+      },
+      {
+        "id": "speaking",
+        "label": "Speaking up",
+        "lowLabel": "Comfortable speaking up",
+        "highLabel": "Fear of speaking up"
+      },
+      {
+        "id": "judged",
+        "label": "Being judged",
+        "lowLabel": "Little worry about judgment",
+        "highLabel": "Strong fear of judgment"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "s1",
+      "type": "likert",
+      "prompt": "Starting a conversation with someone I don't know makes me very nervous.",
+      "dimension": "talking",
+      "reverse": false
+    },
+    {
+      "id": "s2",
+      "type": "likert",
+      "prompt": "Eating or drinking in front of other people makes me uncomfortable.",
+      "dimension": "watched",
+      "reverse": false
+    },
+    {
+      "id": "s3",
+      "type": "likert",
+      "prompt": "Speaking in front of a group scares me, even a small group.",
+      "dimension": "speaking",
+      "reverse": false
+    },
+    {
+      "id": "s4",
+      "type": "likert",
+      "prompt": "I am afraid of saying something that makes me look stupid.",
+      "dimension": "judged",
+      "reverse": false
+    },
+    {
+      "id": "s5",
+      "type": "likert",
+      "prompt": "At a party or gathering, I stay close to one person or look for a way to leave.",
+      "dimension": "talking",
+      "reverse": false
+    },
+    {
+      "id": "s6",
+      "type": "likert",
+      "prompt": "I find it hard to work, write or type while someone is watching me.",
+      "dimension": "watched",
+      "reverse": false
+    },
+    {
+      "id": "s7",
+      "type": "likert",
+      "prompt": "I keep quiet in meetings or classes although I have something to say.",
+      "dimension": "speaking",
+      "reverse": false
+    },
+    {
+      "id": "s8",
+      "type": "likert",
+      "prompt": "After talking with people, I go over what I said and cringe.",
+      "dimension": "judged",
+      "reverse": false
+    },
+    {
+      "id": "s9",
+      "type": "likert",
+      "prompt": "I worry about running out of things to say when I talk with someone.",
+      "dimension": "talking",
+      "reverse": false
+    },
+    {
+      "id": "s10",
+      "type": "likert",
+      "prompt": "Walking into a room where everyone is already seated makes me anxious.",
+      "dimension": "watched",
+      "reverse": false
+    },
+    {
+      "id": "s11",
+      "type": "likert",
+      "prompt": "My heart races or my mind goes blank when attention turns to me.",
+      "dimension": "speaking",
+      "reverse": false
+    },
+    {
+      "id": "s12",
+      "type": "likert",
+      "prompt": "I assume that people will think less of me once they get to know me.",
+      "dimension": "judged",
+      "reverse": false
+    },
+    {
+      "id": "s13",
+      "type": "likert",
+      "prompt": "I avoid making phone calls when a message would do.",
+      "dimension": "talking",
+      "reverse": false
+    },
+    {
+      "id": "s14",
+      "type": "likert",
+      "prompt": "I worry that people will notice me blushing, sweating or shaking.",
+      "dimension": "watched",
+      "reverse": false
+    },
+    {
+      "id": "s15",
+      "type": "likert",
+      "prompt": "I have turned down a task or a role because it meant presenting or speaking up.",
+      "dimension": "speaking",
+      "reverse": false
+    },
+    {
+      "id": "s16",
+      "type": "likert",
+      "prompt": "I say no to invitations because I am afraid of embarrassing myself.",
+      "dimension": "judged",
+      "reverse": false
+    },
+    {
+      "id": "s17",
+      "type": "likert",
+      "prompt": "Meeting new people leaves me tense for hours before or after.",
+      "dimension": "talking",
+      "reverse": false
+    },
+    {
+      "id": "s18",
+      "type": "likert",
+      "prompt": "I feel as if everyone is looking at me in public places like a bus or a store.",
+      "dimension": "watched",
+      "reverse": false
+    },
+    {
+      "id": "s19",
+      "type": "likert",
+      "prompt": "Talking to someone in charge, like a boss or teacher, makes me very uneasy.",
+      "dimension": "speaking",
+      "reverse": false
+    },
+    {
+      "id": "s20",
+      "type": "likert",
+      "prompt": "Being criticized or teased in front of others stays with me for days.",
+      "dimension": "judged",
+      "reverse": false
+    }
+  ]
+}

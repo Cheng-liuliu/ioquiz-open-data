@@ -1,0 +1,531 @@
+{
+  "slug": "love-styles-test",
+  "title": "Love Styles Test",
+  "description": "Fifteen situations show how you love: Eros, Ludus, Storge, Pragma, Mania or Agape, and what that means for the two of you.",
+  "url": "https://ioquiz.com/tests/love-styles-test",
+  "category": "Love & Relationships",
+  "itemCount": 15,
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0"
+  },
+  "itemSource": {
+    "kind": "adapted",
+    "name": "Situations modeled on Lee's six love styles",
+    "url": "https://doi.org/10.1037/0022-3514.50.2.392",
+    "license": "Original items",
+    "note": "All situations and results are written by ioquiz around the six published styles; no wording from the Love Attitudes Scale is reproduced."
+  },
+  "howToScore": "Each option belongs to one dimension and may carry a weight (default 1). A dimension's score is the points it received out of the most it could have received (in each question, the largest weight among its options), as 0-100. Paired items (pair: true) have four options: clearly A (weight 2), slightly A (1), slightly B (1), clearly B (2). The highest dimension is the result; with tieBreak head_to_head, ties are settled by the items where the tied dimensions met.",
+  "scoring": {
+    "kind": "choice_dimensions",
+    "dimensions": [
+      {
+        "id": "eros",
+        "label": "Eros (passion)"
+      },
+      {
+        "id": "mania",
+        "label": "Mania (intensity)"
+      },
+      {
+        "id": "ludus",
+        "label": "Ludus (play)"
+      },
+      {
+        "id": "pragma",
+        "label": "Pragma (practical)"
+      },
+      {
+        "id": "storge",
+        "label": "Storge (friendship)"
+      },
+      {
+        "id": "agape",
+        "label": "Agape (giving)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "l1",
+      "type": "single_choice",
+      "prompt": "How do you usually fall in love?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "At first sight, or close to it",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "b",
+          "label": "So slowly that friends notice before I do",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "c",
+          "label": "Once I'm sure we want the same things",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "d",
+          "label": "Completely, and I can't think of anything else",
+          "value": 1,
+          "dimension": "mania"
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "single_choice",
+      "prompt": "What makes a first date a success?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Instant chemistry",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "b",
+          "label": "A lot of laughing and no heavy talk",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "c",
+          "label": "Finding out that our plans match",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "d",
+          "label": "Seeing them relax and enjoy themselves",
+          "value": 1,
+          "dimension": "agape"
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "type": "single_choice",
+      "prompt": "Your partner doesn't reply all evening. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Hardly notice, I have plans too",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "b",
+          "label": "Assume they are busy, as I would with a friend",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "c",
+          "label": "Check my phone every few minutes",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "d",
+          "label": "Hope they are all right and leave them something kind to wake up to",
+          "value": 1,
+          "dimension": "agape"
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "single_choice",
+      "prompt": "What do you miss most when you're single?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "The spark and the touching",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "b",
+          "label": "Having my best friend around",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "c",
+          "label": "Being the most important person to someone",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "d",
+          "label": "Having someone to take care of",
+          "value": 1,
+          "dimension": "agape"
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "single_choice",
+      "prompt": "What would end things for you fastest?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Feeling trapped",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "b",
+          "label": "Different ideas about money or children",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "c",
+          "label": "Being ignored",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "d",
+          "label": "No desire left between us",
+          "value": 1,
+          "dimension": "eros"
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "type": "single_choice",
+      "prompt": "Pick a perfect Saturday together:",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "A party where we both know half the room",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "b",
+          "label": "Groceries, cooking, an old series",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "c",
+          "label": "Doing the thing they've been looking forward to",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "d",
+          "label": "Looking at apartments and making plans",
+          "value": 1,
+          "dimension": "pragma"
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "type": "single_choice",
+      "prompt": "A friend asks what your partner is like. You start with...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "How gorgeous they are",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "b",
+          "label": "How reliable and sorted they are",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "c",
+          "label": "How well we know each other",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "d",
+          "label": "How much fun they are",
+          "value": 1,
+          "dimension": "ludus"
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "type": "single_choice",
+      "prompt": "Your partner gets a dream job in another city. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Help them pack, whatever it costs me",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "b",
+          "label": "Panic that this is the end",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "c",
+          "label": "Make a list of what would have to work",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "d",
+          "label": "Book the first weekend together already",
+          "value": 1,
+          "dimension": "eros"
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "type": "single_choice",
+      "prompt": "What does jealousy look like in you?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "It rarely shows up. Nobody owns anybody",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "b",
+          "label": "Strong. I notice everything",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "c",
+          "label": "Low. We've trusted each other for years",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "d",
+          "label": "I keep it to myself so they don't feel guilty",
+          "value": 1,
+          "dimension": "agape"
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "type": "single_choice",
+      "prompt": "How soon do you know that it's serious?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Within days",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "b",
+          "label": "Immediately, and then I doubt it every day",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "c",
+          "label": "I try not to ask that question",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "d",
+          "label": "Only when I look back",
+          "value": 1,
+          "dimension": "storge"
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "type": "single_choice",
+      "prompt": "What is the best compliment from a partner?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "\"You make my life work\"",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "b",
+          "label": "\"Nobody has ever been this good to me\"",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "c",
+          "label": "\"I still get butterflies when you walk in\"",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "d",
+          "label": "\"I can't live without you\"",
+          "value": 1,
+          "dimension": "mania"
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "type": "single_choice",
+      "prompt": "You have a real fight. Afterward you...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Make tea and talk it through like old friends",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "b",
+          "label": "Apologize first, even when I wasn't wrong",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "c",
+          "label": "Crack a joke and move on",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "d",
+          "label": "Work out how to avoid the same fight next time",
+          "value": 1,
+          "dimension": "pragma"
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "type": "single_choice",
+      "prompt": "An old flame gets in touch. You...",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "Flirt a little, it's harmless",
+          "value": 1,
+          "dimension": "ludus"
+        },
+        {
+          "id": "b",
+          "label": "Feel the old electricity at once",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "c",
+          "label": "Think about it for weeks",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "d",
+          "label": "Remember exactly why it didn't work",
+          "value": 1,
+          "dimension": "pragma"
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "type": "single_choice",
+      "prompt": "What do you believe about love?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "It means putting the other person first",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "b",
+          "label": "It is friendship that has caught fire",
+          "value": 1,
+          "dimension": "storge"
+        },
+        {
+          "id": "c",
+          "label": "You know it when you feel it",
+          "value": 1,
+          "dimension": "eros"
+        },
+        {
+          "id": "d",
+          "label": "It should stay light",
+          "value": 1,
+          "dimension": "ludus"
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "type": "single_choice",
+      "prompt": "What do your exes say about you?",
+      "shuffleOptions": true,
+      "options": [
+        {
+          "id": "a",
+          "label": "\"It was intense\"",
+          "value": 1,
+          "dimension": "mania"
+        },
+        {
+          "id": "b",
+          "label": "\"Always had a plan\"",
+          "value": 1,
+          "dimension": "pragma"
+        },
+        {
+          "id": "c",
+          "label": "\"Gave too much\"",
+          "value": 1,
+          "dimension": "agape"
+        },
+        {
+          "id": "d",
+          "label": "\"We're still friends\"",
+          "value": 1,
+          "dimension": "storge"
+        }
+      ]
+    }
+  ]
+}

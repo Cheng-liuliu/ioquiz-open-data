@@ -412,6 +412,16 @@
       "file": "tests/how-long-would-you-survive-without-your-phone.json"
     },
     {
+      "slug": "how-many-people-have-a-crush-on-you-quiz",
+      "title": "How Many People Have a Crush on You?",
+      "url": "https://ioquiz.com/tests/how-many-people-have-a-crush-on-you-quiz",
+      "category": "Love & Relationships",
+      "itemCount": 14,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/how-many-people-have-a-crush-on-you-quiz.json"
+    },
+    {
       "slug": "how-rich-could-you-become",
       "title": "How Rich Will I Be?",
       "url": "https://ioquiz.com/tests/how-rich-could-you-become",
@@ -532,6 +542,16 @@
       "file": "tests/love-language.json"
     },
     {
+      "slug": "love-styles-test",
+      "title": "Love Styles Test",
+      "url": "https://ioquiz.com/tests/love-styles-test",
+      "category": "Love & Relationships",
+      "itemCount": 15,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/love-styles-test.json"
+    },
+    {
       "slug": "masculine-archetype-quiz",
       "title": "Masculine Archetype Quiz",
       "url": "https://ioquiz.com/tests/masculine-archetype-quiz",
@@ -642,6 +662,16 @@
       "file": "tests/political-spectrum-quiz.json"
     },
     {
+      "slug": "purity-test",
+      "title": "Purity Test",
+      "url": "https://ioquiz.com/tests/purity-test",
+      "category": "Fun Quizzes",
+      "itemCount": 100,
+      "format": "sum_choices",
+      "license": "CC-BY-4.0",
+      "file": "tests/purity-test.json"
+    },
+    {
       "slug": "science-quiz",
       "title": "Science Quiz",
       "url": "https://ioquiz.com/tests/science-quiz",
@@ -650,6 +680,16 @@
       "format": "correct_answers",
       "license": "CC-BY-4.0",
       "file": "tests/science-quiz.json"
+    },
+    {
+      "slug": "social-anxiety-test",
+      "title": "Social Anxiety Test",
+      "url": "https://ioquiz.com/tests/social-anxiety-test",
+      "category": "Mental Health",
+      "itemCount": 20,
+      "format": "likert_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/social-anxiety-test.json"
     },
     {
       "slug": "social-intelligence",
@@ -802,6 +842,16 @@
       "file": "tests/genius-type-quiz.json"
     },
     {
+      "slug": "what-will-your-year-look-like",
+      "title": "What Will Your 2027 Look Like?",
+      "url": "https://ioquiz.com/tests/what-will-your-year-look-like",
+      "category": "Fun Quizzes",
+      "itemCount": 12,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/what-will-your-year-look-like.json"
+    },
+    {
       "slug": "life-at-40-quiz",
       "title": "What Will Your Life Look Like at 40?",
       "url": "https://ioquiz.com/tests/life-at-40-quiz",
@@ -810,6 +860,16 @@
       "format": "choice_dimensions",
       "license": "CC-BY-4.0",
       "file": "tests/life-at-40-quiz.json"
+    },
+    {
+      "slug": "flirting-style-quiz",
+      "title": "What's Your Flirting Style?",
+      "url": "https://ioquiz.com/tests/flirting-style-quiz",
+      "category": "Love & Relationships",
+      "itemCount": 12,
+      "format": "choice_dimensions",
+      "license": "CC-BY-4.0",
+      "file": "tests/flirting-style-quiz.json"
     },
     {
       "slug": "which-chinese-philosophy-are-you",

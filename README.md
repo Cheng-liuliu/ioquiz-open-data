@@ -1,6 +1,6 @@
 # ioquiz open data: free personality test and quiz questions
 
-Every question behind the 89 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **2,845 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
+Every question behind the 95 free questionnaires and quizzes on [ioquiz.com](https://ioquiz.com): **3,018 questions** with answer options, scoring keys (dimensions and reverse-keyed items), correct answers and explanations for knowledge quizzes, and the source of each item.
 
 **Want to take the tests instead of reading them?** Every test in this repository runs free on [ioquiz.com](https://ioquiz.com/tests), with instant results, no sign-up and no email. Each row below links to its online version.
 
@@ -10,7 +10,7 @@ Every question behind the 89 free questionnaires and quizzes on [ioquiz.com](htt
 | --- | --- |
 | [`tests/<slug>.json`](tests) | One file per test: title, link to the online test, license, item source, scoring key and every question |
 | [`index.json`](index.json) | A list of all tests with question counts, formats and licenses |
-| [`all-questions.csv`](all-questions.csv) | All 2,845 questions in one flat table, for spreadsheets and quick analysis |
+| [`all-questions.csv`](all-questions.csv) | All 3,018 questions in one flat table, for spreadsheets and quick analysis |
 
 Only the questions are published here. Result descriptions, articles and artwork stay on [ioquiz.com](https://ioquiz.com). The brain games on the site generate their puzzles in code, so they have no fixed question list and are not included; you can [play them on ioquiz.com](https://ioquiz.com/categories/brain-games).
 
@@ -103,9 +103,11 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Masculine Archetype Quiz](tests/masculine-archetype-quiz.json) | 32 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/masculine-archetype-quiz) |
 | [Mental Age Test](tests/mental-age.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/mental-age) |
 | [Minimalist or Maximalist Quiz](tests/minimalist-maximalist.json) | 36 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/minimalist-maximalist) |
+| [Purity Test](tests/purity-test.json) | 100 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/purity-test) |
 | [Travel Personality Quiz](tests/travel-personality.json) | 36 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/travel-personality) |
 | [What Chapter of Life Am I In?](tests/what-chapter-of-life-am-i-in.json) | 16 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/what-chapter-of-life-am-i-in) |
 | [What Kind of Life Will I Have?](tests/life-destiny-quiz.json) | 14 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-destiny-quiz) |
+| [What Will Your 2027 Look Like?](tests/what-will-your-year-look-like.json) | 12 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/what-will-your-year-look-like) |
 | [What Will Your Life Look Like at 40?](tests/life-at-40-quiz.json) | 14 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/life-at-40-quiz) |
 | [Which Decade Do I Belong In?](tests/which-decade-do-i-belong-in.json) | 36 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-decade-do-i-belong-in) |
 | [Which Tarot Card Are You?](tests/which-tarot-card-are-you.json) | 22 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/which-tarot-card-are-you) |
@@ -140,12 +142,15 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Am I a Red Flag or a Green Flag?](tests/green-flag.json) | 36 | Rating scale, one score | CC-BY-4.0 + Public-Domain | [Take the free test](https://ioquiz.com/tests/green-flag) |
 | [Attachment Style Test](tests/attachment-style.json) | 40 | Rating scale, several scores | CC-BY-4.0 + Public-Domain | [Take the free test](https://ioquiz.com/tests/attachment-style) |
 | [Does My Partner Love Me Quiz](tests/does-my-partner-love-me-quiz.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/does-my-partner-love-me-quiz) |
+| [How Many People Have a Crush on You?](tests/how-many-people-have-a-crush-on-you-quiz.json) | 14 | Multiple choice, points | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/how-many-people-have-a-crush-on-you-quiz) |
 | [Is He a Red Flag?](tests/is-he-a-red-flag.json) | 28 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/is-he-a-red-flag) |
 | [Is My Partner a Red Flag?](tests/is-my-partner-a-red-flag.json) | 28 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/is-my-partner-a-red-flag) |
 | [Is She a Red Flag?](tests/is-she-a-red-flag.json) | 28 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/is-she-a-red-flag) |
 | [Love Language Test](tests/love-language.json) | 50 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/love-language) |
+| [Love Styles Test](tests/love-styles-test.json) | 15 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/love-styles-test) |
 | [True Friendship Test](tests/true-friendship-test.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/true-friendship-test) |
 | [What Kind of Friend Are You?](tests/friendship-style.json) | 36 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/friendship-style) |
+| [What's Your Flirting Style?](tests/flirting-style-quiz.json) | 12 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/flirting-style-quiz) |
 | [Why Am I Still Single? Quiz](tests/why-am-i-still-single-quiz.json) | 12 | Multiple choice, type result | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/why-am-i-still-single-quiz) |
 
 ### Mental Health
@@ -160,6 +165,7 @@ The mental health tests are screening and self-reflection tools, not diagnoses. 
 | [Executive Function Test](tests/executive-function-test.json) | 36 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/executive-function-test) |
 | [Loneliness Test](tests/loneliness-test.json) | 20 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/loneliness-test) |
 | [OCD Test](tests/ocd-test.json) | 24 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/ocd-test) |
+| [Social Anxiety Test](tests/social-anxiety-test.json) | 20 | Rating scale, several scores | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/social-anxiety-test) |
 | [Stress Level Test](tests/stress-level-self-check.json) | 20 | Rating scale, one score | CC-BY-4.0 | [Take the free test](https://ioquiz.com/tests/stress-level-self-check) |
 
 ### Money
