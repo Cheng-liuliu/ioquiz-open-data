@@ -384,7 +384,7 @@
     {
       "id": "p21",
       "type": "single_choice",
-      "prompt": "Slept in the same bed as a date",
+      "prompt": "Had sex",
       "topic": "Getting close",
       "options": [
         {
@@ -402,7 +402,7 @@
     {
       "id": "p22",
       "type": "single_choice",
-      "prompt": "Made out for over an hour",
+      "prompt": "Had a one-night stand",
       "topic": "Getting close",
       "options": [
         {
@@ -420,7 +420,7 @@
     {
       "id": "p23",
       "type": "single_choice",
-      "prompt": "Had a hickey",
+      "prompt": "Had a friend with benefits",
       "topic": "Getting close",
       "options": [
         {
@@ -438,7 +438,7 @@
     {
       "id": "p24",
       "type": "single_choice",
-      "prompt": "Kissed someone in a movie theater",
+      "prompt": "Hooked up with an ex",
       "topic": "Getting close",
       "options": [
         {
@@ -456,7 +456,7 @@
     {
       "id": "p25",
       "type": "single_choice",
-      "prompt": "Sent a flirty photo",
+      "prompt": "Sent a nude",
       "topic": "Getting close",
       "options": [
         {
@@ -492,7 +492,7 @@
     {
       "id": "p27",
       "type": "single_choice",
-      "prompt": "Had sex",
+      "prompt": "Had sex in a car",
       "topic": "Getting close",
       "options": [
         {
@@ -510,7 +510,7 @@
     {
       "id": "p28",
       "type": "single_choice",
-      "prompt": "Had a friend with benefits",
+      "prompt": "Faked it in bed",
       "topic": "Getting close",
       "options": [
         {
@@ -528,7 +528,7 @@
     {
       "id": "p29",
       "type": "single_choice",
-      "prompt": "Been walked in on",
+      "prompt": "Been walked in on during sex",
       "topic": "Getting close",
       "options": [
         {
@@ -546,7 +546,7 @@
     {
       "id": "p30",
       "type": "single_choice",
-      "prompt": "Snuck someone into your room",
+      "prompt": "Had a threesome",
       "topic": "Getting close",
       "options": [
         {
